@@ -1,0 +1,462 @@
+{
+  "mechanisms": [
+    {
+      "type": "Flipper",
+      "id": "flip_l",
+      "side": "Left",
+      "pivot": [
+        0.155,
+        0.145,
+        0.0
+      ],
+      "length": 0.057,
+      "base_radius": 0.011,
+      "tip_radius": 0.006,
+      "height": 0.025,
+      "rest_angle_rad": -0.49,
+      "active_angle_rad": 0.56,
+      "inertia": 0.00012,
+      "max_torque": 2.35,
+      "torque_curve": [
+        [
+          0.0,
+          0.78
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          1.24
+        ]
+      ],
+      "return_spring_k": 0.95,
+      "damping": 0.02,
+      "stop_restitution": 0.18,
+      "stop_stiffness": 85.0,
+      "eos_angle_fraction": 0.9,
+      "material_id": "mat_flipper_rubber",
+      "coil_id": "coil_flip_l",
+      "eos_switch_id": "sw_flip_l_eos",
+      "button_input": "Left",
+      "hold_lock_max_s": null,
+      "color_hint": [
+        0.12,
+        0.85,
+        0.85,
+        1.0
+      ]
+    },
+    {
+      "type": "Flipper",
+      "id": "flip_r",
+      "side": "Right",
+      "pivot": [
+        0.315,
+        0.145,
+        0.0
+      ],
+      "length": 0.057,
+      "base_radius": 0.011,
+      "tip_radius": 0.006,
+      "height": 0.025,
+      "rest_angle_rad": 3.631593,
+      "active_angle_rad": 2.581593,
+      "inertia": 0.00012,
+      "max_torque": 2.35,
+      "torque_curve": [
+        [
+          0.0,
+          0.78
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          1.24
+        ]
+      ],
+      "return_spring_k": 0.95,
+      "damping": 0.02,
+      "stop_restitution": 0.18,
+      "stop_stiffness": 85.0,
+      "eos_angle_fraction": 0.9,
+      "material_id": "mat_flipper_rubber",
+      "coil_id": "coil_flip_r",
+      "eos_switch_id": "sw_flip_r_eos",
+      "button_input": "Right",
+      "hold_lock_max_s": null,
+      "color_hint": [
+        0.12,
+        0.85,
+        0.85,
+        1.0
+      ]
+    },
+    {
+      "type": "Slingshot",
+      "id": "sling_l",
+      "vertices": [
+        [
+          0.093,
+          0.34,
+          0.0
+        ],
+        [
+          0.15,
+          0.217,
+          0.0
+        ],
+        [
+          0.093,
+          0.255,
+          0.0
+        ]
+      ],
+      "kick_dir": [
+        0.907,
+        0.42,
+        0.0
+      ],
+      "post_radius": 0.006,
+      "height": 0.026,
+      "deflection_threshold_m": 0.0005,
+      "kick_impulse": 0.25,
+      "switch_delay_ms": 2.5,
+      "dispersion_rad": 0.035,
+      "material_id": "mat_rubber",
+      "switch_id": "sw_sling_l",
+      "coil_id": "coil_sling_l"
+    },
+    {
+      "type": "Slingshot",
+      "id": "sling_r",
+      "vertices": [
+        [
+          0.377,
+          0.34,
+          0.0
+        ],
+        [
+          0.32,
+          0.217,
+          0.0
+        ],
+        [
+          0.377,
+          0.255,
+          0.0
+        ]
+      ],
+      "kick_dir": [
+        -0.907,
+        0.42,
+        0.0
+      ],
+      "post_radius": 0.006,
+      "height": 0.026,
+      "deflection_threshold_m": 0.0005,
+      "kick_impulse": 0.25,
+      "switch_delay_ms": 2.5,
+      "dispersion_rad": 0.035,
+      "material_id": "mat_rubber",
+      "switch_id": "sw_sling_r",
+      "coil_id": "coil_sling_r"
+    },
+    {
+      "type": "Flipper",
+      "id": "flip_upper_r",
+      "side": "UpperRight",
+      "pivot": [
+        0.415,
+        0.565,
+        0.0
+      ],
+      "length": 0.046,
+      "base_radius": 0.0095,
+      "tip_radius": 0.0055,
+      "height": 0.025,
+      "rest_angle_rad": 3.601593,
+      "active_angle_rad": 2.601593,
+      "inertia": 8e-05,
+      "max_torque": 1.85,
+      "torque_curve": [
+        [
+          0.0,
+          0.8
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          1.2
+        ]
+      ],
+      "return_spring_k": 0.75,
+      "damping": 0.018,
+      "stop_restitution": 0.18,
+      "stop_stiffness": 75.0,
+      "eos_angle_fraction": 0.9,
+      "material_id": "mat_flipper_rubber",
+      "coil_id": "coil_flip_upper_r",
+      "eos_switch_id": "sw_flip_upper_eos",
+      "button_input": "Right",
+      "hold_lock_max_s": null,
+      "color_hint": [
+        1.0,
+        0.55,
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "type": "PopBumper",
+      "id": "pop_coral_top",
+      "center": [
+        0.353,
+        0.855,
+        0.0
+      ],
+      "radius": 0.022,
+      "height": 0.032,
+      "impulse_min": 0.26,
+      "impulse_max": 0.32,
+      "dispersion_rad": 0.12,
+      "impulse_threshold": 0.02,
+      "cooldown_ms": 25.0,
+      "material_id": "mat_rubber",
+      "switch_id": "sw_pop_1",
+      "coil_id": "coil_pop_1"
+    },
+    {
+      "type": "PopBumper",
+      "id": "pop_coral_l",
+      "center": [
+        0.31,
+        0.78,
+        0.0
+      ],
+      "radius": 0.022,
+      "height": 0.032,
+      "impulse_min": 0.26,
+      "impulse_max": 0.32,
+      "dispersion_rad": 0.12,
+      "impulse_threshold": 0.02,
+      "cooldown_ms": 25.0,
+      "material_id": "mat_rubber",
+      "switch_id": "sw_pop_2",
+      "coil_id": "coil_pop_2"
+    },
+    {
+      "type": "PopBumper",
+      "id": "pop_coral_r",
+      "center": [
+        0.396,
+        0.78,
+        0.0
+      ],
+      "radius": 0.022,
+      "height": 0.032,
+      "impulse_min": 0.26,
+      "impulse_max": 0.32,
+      "dispersion_rad": 0.12,
+      "impulse_threshold": 0.02,
+      "cooldown_ms": 25.0,
+      "material_id": "mat_rubber",
+      "switch_id": "sw_pop_3",
+      "coil_id": "coil_pop_3"
+    },
+    {
+      "type": "VerticalSpinner",
+      "id": "vspin_kelp",
+      "pivot": [
+        0.0225,
+        0.65,
+        0.022
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "width": 0.032,
+      "height": 0.026,
+      "inertia": 1.2e-06,
+      "pivot_friction": 0.002,
+      "material_id": "mat_metal",
+      "switch_id": "sw_spinner_kelp"
+    },
+    {
+      "type": "DropTarget",
+      "id": "drop_pearl_1",
+      "pos": [
+        0.064,
+        0.44,
+        0.015
+      ],
+      "normal": [
+        0.96,
+        -0.28,
+        0.0
+      ],
+      "width": 0.026,
+      "height": 0.028,
+      "thickness": 0.006,
+      "impulse_threshold": 0.035,
+      "bank_id": "bank_reef_drops",
+      "initially_dropped": false,
+      "material_id": "mat_plastic",
+      "switch_id": "sw_drop_1",
+      "reset_coil_id": "coil_drop_reset"
+    },
+    {
+      "type": "DropTarget",
+      "id": "drop_pearl_2",
+      "pos": [
+        0.068,
+        0.482,
+        0.015
+      ],
+      "normal": [
+        0.96,
+        -0.28,
+        0.0
+      ],
+      "width": 0.026,
+      "height": 0.028,
+      "thickness": 0.006,
+      "impulse_threshold": 0.035,
+      "bank_id": "bank_reef_drops",
+      "initially_dropped": false,
+      "material_id": "mat_plastic",
+      "switch_id": "sw_drop_2",
+      "reset_coil_id": "coil_drop_reset"
+    },
+    {
+      "type": "DropTarget",
+      "id": "drop_pearl_3",
+      "pos": [
+        0.072,
+        0.524,
+        0.015
+      ],
+      "normal": [
+        0.96,
+        -0.28,
+        0.0
+      ],
+      "width": 0.026,
+      "height": 0.028,
+      "thickness": 0.006,
+      "impulse_threshold": 0.035,
+      "bank_id": "bank_reef_drops",
+      "initially_dropped": false,
+      "material_id": "mat_plastic",
+      "switch_id": "sw_drop_3",
+      "reset_coil_id": "coil_drop_reset"
+    },
+    {
+      "type": "CaptiveBall",
+      "id": "captive_pearl",
+      "mode": {
+        "kind": "Lane",
+        "start": [
+          0.215,
+          0.485,
+          0.0135
+        ],
+        "end": [
+          0.215,
+          0.56,
+          0.0135
+        ]
+      },
+      "ball_radius": 0.0135,
+      "ball_mass": 0.08,
+      "restitution": 0.9,
+      "material_id": "mat_metal",
+      "switch_id": "sw_captive_pearl"
+    },
+    {
+      "type": "OneWayGate",
+      "id": "gate_shooter_exit",
+      "pivot": [
+        0.4927,
+        0.775,
+        0.014
+      ],
+      "width": 0.042,
+      "height": 0.026,
+      "allow_dir": [
+        -0.25,
+        0.968,
+        0.0
+      ],
+      "spring_k": 0.05,
+      "inertia": 5e-07,
+      "material_id": "mat_metal",
+      "switch_id": "sw_shooter_gate"
+    },
+    {
+      "type": "Plunger",
+      "id": "plunger_main",
+      "pos": [
+        0.4927,
+        0.06,
+        0.0135
+      ],
+      "dir": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "max_pull_m": 0.075,
+      "spring_k": 950.0,
+      "tip_mass": 0.045,
+      "tip_radius": 0.009,
+      "damping": 0.5,
+      "noise_std": 0.01,
+      "material_id": "mat_rubber",
+      "shooter_lane_switch_id": "sw_shooter_lane",
+      "auto_plunge_coil_id": "coil_auto_plunge"
+    },
+    {
+      "type": "Trough",
+      "id": "trough_main",
+      "capacity": 4,
+      "drain_zone_min": [
+        0.15,
+        -0.03,
+        -0.02
+      ],
+      "drain_zone_max": [
+        0.32,
+        0.055,
+        0.05
+      ],
+      "eject_pos": [
+        0.4927,
+        0.095,
+        0.0135
+      ],
+      "eject_vel": [
+        0.0,
+        0.35,
+        0.0
+      ],
+      "eject_coil_id": "coil_trough_eject",
+      "jam_switch_id": "sw_trough_jam",
+      "slot_switch_ids": [
+        "sw_trough_1",
+        "sw_trough_2",
+        "sw_trough_3",
+        "sw_trough_4"
+      ]
+    }
+  ]
+}

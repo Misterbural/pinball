@@ -1,0 +1,1761 @@
+{
+  "switches": [
+    {
+      "id": "sw_flip_l_eos",
+      "number": 1,
+      "name": "Left Flipper EOS",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_flip_r_eos",
+      "number": 2,
+      "name": "Right Flipper EOS",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_flip_mini_eos",
+      "number": 3,
+      "name": "Mini Flip-Lock EOS",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_flip_orca_eos",
+      "number": 4,
+      "name": "Orca Upper Flipper EOS",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_jam",
+      "number": 5,
+      "name": "Trough Jam",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_1",
+      "number": 6,
+      "name": "Trough Slot 1",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_2",
+      "number": 7,
+      "name": "Trough Slot 2",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_3",
+      "number": 8,
+      "name": "Trough Slot 3",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_4",
+      "number": 9,
+      "name": "Trough Slot 4",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_5",
+      "number": 10,
+      "name": "Trough Slot 5",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_6",
+      "number": 11,
+      "name": "Trough Slot 6",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_shooter_lane",
+      "number": 12,
+      "name": "Shooter Lane",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_shooter_gate",
+      "number": 13,
+      "name": "Shooter Exit Gate",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_outlane_l",
+      "number": 14,
+      "name": "Left Outlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_inlane_l",
+      "number": 15,
+      "name": "Left Inlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_inlane_r",
+      "number": 16,
+      "name": "Right Inlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_outlane_r",
+      "number": 17,
+      "name": "Right Outlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_sling_l",
+      "number": 18,
+      "name": "Left Slingshot",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_sling_r",
+      "number": 19,
+      "name": "Right Slingshot",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_post_l_up",
+      "number": 20,
+      "name": "Left Inlane Post Up",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_post_l_down",
+      "number": 21,
+      "name": "Left Inlane Post Down",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_post_r_up",
+      "number": 22,
+      "name": "Right Inlane Post Up",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_post_r_down",
+      "number": 23,
+      "name": "Right Inlane Post Down",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_life_ring",
+      "number": 24,
+      "name": "Life Ring Target",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_left_bank_1",
+      "number": 25,
+      "name": "Left Bank Bottom",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_left_bank_2",
+      "number": 26,
+      "name": "Left Bank Middle",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_left_bank_3",
+      "number": 27,
+      "name": "Left Bank Top",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_spinner_left",
+      "number": 28,
+      "name": "Left Orbit Spinner",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_left_orbit",
+      "number": 29,
+      "name": "Left Orbit Sensor",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_right_orbit",
+      "number": 30,
+      "name": "Right Orbit Sensor",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_harpoon_lane",
+      "number": 31,
+      "name": "Harpoon Lane",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_harpoon_gate",
+      "number": 32,
+      "name": "Harpoon Gate",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_mini_lane",
+      "number": 33,
+      "name": "Mini-Flipper Lane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_tower_1",
+      "number": 34,
+      "name": "Shark Tower 1",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_tower_2",
+      "number": 35,
+      "name": "Shark Tower 2",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_tower_3",
+      "number": 36,
+      "name": "Shark Tower 3",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_fin_left",
+      "number": 37,
+      "name": "Chum Fin Left Limit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_fin_right",
+      "number": 38,
+      "name": "Chum Fin Right Limit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_fin_hit",
+      "number": 39,
+      "name": "Chum Fin Moving Hit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_fin_drop",
+      "number": 40,
+      "name": "Fin Drop Target",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_chum_bucket",
+      "number": 41,
+      "name": "Chum Bucket Newton",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_boat_bash",
+      "number": 42,
+      "name": "Ben Gardner Boat Captive",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_shark_down",
+      "number": 43,
+      "name": "Pop-Up Shark Low",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_shark_up",
+      "number": 44,
+      "name": "Pop-Up Shark High",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_shark_hit",
+      "number": 45,
+      "name": "Pop-Up Shark Hit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_reel_spinner",
+      "number": 46,
+      "name": "Horizontal Reel Spinner",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_great_white_opto",
+      "number": 47,
+      "name": "Great White Optical Rotary",
+      "debounce_ms": 0.5,
+      "latency_ms": 0.5,
+      "normally_closed": true
+    },
+    {
+      "id": "sw_wave_ramp_enter",
+      "number": 48,
+      "name": "Wave Ramp Entry",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_wave_ramp_exit",
+      "number": 49,
+      "name": "Wave Ramp Exit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_center_ramp_enter",
+      "number": 50,
+      "name": "Center Ramp Entry",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_center_ramp_exit",
+      "number": 51,
+      "name": "Center Ramp Exit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_quints_ramp_enter",
+      "number": 52,
+      "name": "Quint's Shack Ramp Entry",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_quints_ramp_exit",
+      "number": 53,
+      "name": "Quint's Shack Ramp Exit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_orca_wheel",
+      "number": 54,
+      "name": "Orca Ship's Wheel Spinner",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_orca_radio",
+      "number": 55,
+      "name": "Orca Radio Target",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_lookout_tower",
+      "number": 56,
+      "name": "Lookout Tower Ramp",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_pop_1",
+      "number": 57,
+      "name": "Upper Pop Bumper 1",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_pop_2",
+      "number": 58,
+      "name": "Upper Pop Bumper 2",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_top_lane_1",
+      "number": 59,
+      "name": "Top Mini-Lane Left",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_top_lane_2",
+      "number": 60,
+      "name": "Top Mini-Lane Right",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    }
+  ],
+  "coils": [
+    {
+      "id": "coil_flip_l",
+      "number": 1,
+      "name": "Left Flipper",
+      "pulse_ms": 34.0,
+      "hold_pwm": 0.2,
+      "max_force": 45.0,
+      "min_off_ms": 5.0
+    },
+    {
+      "id": "coil_flip_r",
+      "number": 2,
+      "name": "Right Flipper",
+      "pulse_ms": 34.0,
+      "hold_pwm": 0.2,
+      "max_force": 45.0,
+      "min_off_ms": 5.0
+    },
+    {
+      "id": "coil_flip_mini_r",
+      "number": 3,
+      "name": "Mini Flip-Lock Flipper",
+      "pulse_ms": 28.0,
+      "hold_pwm": 0.32,
+      "max_force": 35.0,
+      "min_off_ms": 5.0
+    },
+    {
+      "id": "coil_flip_orca",
+      "number": 4,
+      "name": "Orca Upper Flipper",
+      "pulse_ms": 28.0,
+      "hold_pwm": 0.2,
+      "max_force": 35.0,
+      "min_off_ms": 5.0
+    },
+    {
+      "id": "coil_trough_eject",
+      "number": 5,
+      "name": "Trough Eject",
+      "pulse_ms": 28.0,
+      "hold_pwm": 0.0,
+      "max_force": 28.0,
+      "min_off_ms": 100.0
+    },
+    {
+      "id": "coil_auto_plunge",
+      "number": 6,
+      "name": "Auto Plunger",
+      "pulse_ms": 32.0,
+      "hold_pwm": 0.0,
+      "max_force": 42.0,
+      "min_off_ms": 100.0
+    },
+    {
+      "id": "coil_sling_l",
+      "number": 7,
+      "name": "Left Slingshot",
+      "pulse_ms": 22.0,
+      "hold_pwm": 0.0,
+      "max_force": 30.0,
+      "min_off_ms": 20.0
+    },
+    {
+      "id": "coil_sling_r",
+      "number": 8,
+      "name": "Right Slingshot",
+      "pulse_ms": 22.0,
+      "hold_pwm": 0.0,
+      "max_force": 30.0,
+      "min_off_ms": 20.0
+    },
+    {
+      "id": "coil_pop_1",
+      "number": 9,
+      "name": "Upper Pop Bumper 1",
+      "pulse_ms": 20.0,
+      "hold_pwm": 0.0,
+      "max_force": 34.0,
+      "min_off_ms": 25.0
+    },
+    {
+      "id": "coil_pop_2",
+      "number": 10,
+      "name": "Upper Pop Bumper 2",
+      "pulse_ms": 20.0,
+      "hold_pwm": 0.0,
+      "max_force": 34.0,
+      "min_off_ms": 25.0
+    },
+    {
+      "id": "coil_post_l",
+      "number": 11,
+      "name": "Left Inlane Drop Post",
+      "pulse_ms": 30.0,
+      "hold_pwm": 0.25,
+      "max_force": 18.0,
+      "min_off_ms": 15.0
+    },
+    {
+      "id": "coil_post_r",
+      "number": 12,
+      "name": "Right Inlane Drop Post",
+      "pulse_ms": 30.0,
+      "hold_pwm": 0.25,
+      "max_force": 18.0,
+      "min_off_ms": 15.0
+    },
+    {
+      "id": "coil_left_bank_reset",
+      "number": 13,
+      "name": "Left 3-Bank Reset",
+      "pulse_ms": 40.0,
+      "hold_pwm": 0.0,
+      "max_force": 28.0,
+      "min_off_ms": 60.0
+    },
+    {
+      "id": "coil_fin_reset",
+      "number": 14,
+      "name": "Fin Drop Target Reset",
+      "pulse_ms": 35.0,
+      "hold_pwm": 0.0,
+      "max_force": 24.0,
+      "min_off_ms": 50.0
+    },
+    {
+      "id": "coil_knocker",
+      "number": 15,
+      "name": "Cabinet Knocker",
+      "pulse_ms": 30.0,
+      "hold_pwm": 0.0,
+      "max_force": 40.0,
+      "min_off_ms": 200.0
+    },
+    {
+      "id": "coil_diverter_orca",
+      "number": 16,
+      "name": "Orca Diverter",
+      "pulse_ms": 30.0,
+      "hold_pwm": 0.3,
+      "max_force": 15.0,
+      "min_off_ms": 20.0
+    },
+    {
+      "id": "coil_kickback_l",
+      "number": 17,
+      "name": "Life Ring Gate Coil",
+      "pulse_ms": 25.0,
+      "hold_pwm": 0.0,
+      "max_force": 28.0,
+      "min_off_ms": 80.0
+    },
+    {
+      "id": "coil_flash_relay",
+      "number": 18,
+      "name": "Aux Strobe Relay",
+      "pulse_ms": 20.0,
+      "hold_pwm": 0.0,
+      "max_force": 10.0,
+      "min_off_ms": 30.0
+    }
+  ],
+  "lamps": [
+    {
+      "id": "lamp_shoot_again",
+      "number": 1,
+      "name": "Shoot Again",
+      "pos": [
+        0.235,
+        0.195,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.18,
+        0.1
+      ]
+    },
+    {
+      "id": "lamp_machete_2x",
+      "number": 2,
+      "name": "Machete 2X+",
+      "pos": [
+        0.235,
+        0.255,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.72,
+        0.12
+      ]
+    },
+    {
+      "id": "lamp_inlane_l",
+      "number": 3,
+      "name": "Left Inlane",
+      "pos": [
+        0.067,
+        0.275,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.85,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_inlane_r",
+      "number": 4,
+      "name": "Right Inlane",
+      "pos": [
+        0.403,
+        0.275,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.85,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_life_ring",
+      "number": 5,
+      "name": "Life Ring",
+      "pos": [
+        0.024,
+        0.335,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.3,
+        0.12
+      ]
+    },
+    {
+      "id": "lamp_flip_lock",
+      "number": 6,
+      "name": "Flip-Lock 20s",
+      "pos": [
+        0.405,
+        0.425,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.65,
+        0.1
+      ]
+    },
+    {
+      "id": "lamp_quickshot_lane",
+      "number": 7,
+      "name": "Quickshot Lane",
+      "pos": [
+        0.446,
+        0.46,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.88,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_quickshot_fin",
+      "number": 8,
+      "name": "Quickshot Fin",
+      "pos": [
+        0.23,
+        0.43,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.25,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_chum_line",
+      "number": 9,
+      "name": "Chum Line",
+      "pos": [
+        0.23,
+        0.455,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.18,
+        0.18
+      ]
+    },
+    {
+      "id": "lamp_fin_lit",
+      "number": 10,
+      "name": "Fin Jackpot",
+      "pos": [
+        0.23,
+        0.508,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.35,
+        0.1
+      ]
+    },
+    {
+      "id": "lamp_barrel_1",
+      "number": 11,
+      "name": "Barrel 1",
+      "pos": [
+        0.195,
+        0.315,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.82,
+        0.18
+      ]
+    },
+    {
+      "id": "lamp_barrel_2",
+      "number": 12,
+      "name": "Barrel 2",
+      "pos": [
+        0.235,
+        0.315,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.82,
+        0.18
+      ]
+    },
+    {
+      "id": "lamp_barrel_3",
+      "number": 13,
+      "name": "Barrel 3",
+      "pos": [
+        0.275,
+        0.315,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.82,
+        0.18
+      ]
+    },
+    {
+      "id": "lamp_enc_night",
+      "number": 14,
+      "name": "Night Swim",
+      "pos": [
+        0.185,
+        0.355,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.15,
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_enc_panic",
+      "number": 15,
+      "name": "Beach Panic",
+      "pos": [
+        0.21,
+        0.37,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.5,
+        0.1
+      ]
+    },
+    {
+      "id": "lamp_enc_scars",
+      "number": 16,
+      "name": "Scars",
+      "pos": [
+        0.235,
+        0.382,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.9,
+        0.15,
+        0.2
+      ]
+    },
+    {
+      "id": "lamp_enc_pond",
+      "number": 17,
+      "name": "Pond Attack",
+      "pos": [
+        0.26,
+        0.37,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.25,
+        0.85,
+        0.65
+      ]
+    },
+    {
+      "id": "lamp_enc_raft",
+      "number": 18,
+      "name": "Raft Attack",
+      "pos": [
+        0.285,
+        0.355,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.25,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_bounty_mako",
+      "number": 19,
+      "name": "Bounty Mako",
+      "pos": [
+        0.175,
+        0.415,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.8,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_bounty_thresher",
+      "number": 20,
+      "name": "Bounty Thresher",
+      "pos": [
+        0.205,
+        0.425,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.9,
+        0.7
+      ]
+    },
+    {
+      "id": "lamp_bounty_hammer",
+      "number": 21,
+      "name": "Bounty Hammerhead",
+      "pos": [
+        0.235,
+        0.405,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.75,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_bounty_tiger",
+      "number": 22,
+      "name": "Bounty Tiger",
+      "pos": [
+        0.265,
+        0.425,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "id": "lamp_bounty_gw",
+      "number": 23,
+      "name": "Bounty Great White",
+      "pos": [
+        0.295,
+        0.415,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.12,
+        0.12
+      ]
+    },
+    {
+      "id": "lamp_beach_amity",
+      "number": 24,
+      "name": "Amity Beach",
+      "pos": [
+        0.165,
+        0.505,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.85,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_beach_south",
+      "number": 25,
+      "name": "South Beach",
+      "pos": [
+        0.185,
+        0.525,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.85,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_beach_harbor",
+      "number": 26,
+      "name": "Harbor Beach",
+      "pos": [
+        0.285,
+        0.525,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.85,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_beach_cove",
+      "number": 27,
+      "name": "Cove Beach",
+      "pos": [
+        0.305,
+        0.505,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.85,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_beach_pier",
+      "number": 28,
+      "name": "Pier Beach",
+      "pos": [
+        0.325,
+        0.485,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.85,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_ff_1",
+      "number": 29,
+      "name": "Fish Finder 1",
+      "pos": [
+        0.088,
+        0.442,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.15,
+        0.95,
+        0.55
+      ]
+    },
+    {
+      "id": "lamp_ff_2",
+      "number": 30,
+      "name": "Fish Finder 2",
+      "pos": [
+        0.093,
+        0.482,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.15,
+        0.95,
+        0.55
+      ]
+    },
+    {
+      "id": "lamp_ff_3",
+      "number": 31,
+      "name": "Fish Finder 3",
+      "pos": [
+        0.098,
+        0.522,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.15,
+        0.95,
+        0.55
+      ]
+    },
+    {
+      "id": "lamp_ff_lit",
+      "number": 32,
+      "name": "Fish Finder Lit",
+      "pos": [
+        0.446,
+        0.515,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        1.0,
+        0.45
+      ]
+    },
+    {
+      "id": "lamp_arrow_left_orbit",
+      "number": 33,
+      "name": "Left Orbit Arrow",
+      "pos": [
+        0.024,
+        0.54,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.3,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_arrow_harpoon",
+      "number": 34,
+      "name": "Harpoon Arrow",
+      "pos": [
+        0.067,
+        0.61,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.95,
+        0.3
+      ]
+    },
+    {
+      "id": "lamp_arrow_wave",
+      "number": 35,
+      "name": "Wave Ramp Arrow",
+      "pos": [
+        0.11,
+        0.61,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.8,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_arrow_chum",
+      "number": 36,
+      "name": "Chum Bucket Arrow",
+      "pos": [
+        0.175,
+        0.545,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.25,
+        0.2
+      ]
+    },
+    {
+      "id": "lamp_arrow_boat",
+      "number": 37,
+      "name": "Boat Bash Arrow",
+      "pos": [
+        0.246,
+        0.56,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.5,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_arrow_center",
+      "number": 38,
+      "name": "Center Ramp Arrow",
+      "pos": [
+        0.195,
+        0.66,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.85,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_arrow_reel",
+      "number": 39,
+      "name": "Reel Spinner Arrow",
+      "pos": [
+        0.335,
+        0.495,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.78,
+        0.2
+      ]
+    },
+    {
+      "id": "lamp_arrow_quints",
+      "number": 40,
+      "name": "Quint's Shack Arrow",
+      "pos": [
+        0.405,
+        0.545,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.62,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_arrow_right_orbit",
+      "number": 41,
+      "name": "Right Orbit Arrow",
+      "pos": [
+        0.446,
+        0.59,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.3,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_arrow_gw_opto",
+      "number": 42,
+      "name": "Great White Opto",
+      "pos": [
+        0.162,
+        0.62,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.15,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_orca_wheel",
+      "number": 43,
+      "name": "Orca Wheel",
+      "pos": [
+        0.325,
+        0.81,
+        0.069
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.85,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_orca_radio",
+      "number": 44,
+      "name": "Orca Radio",
+      "pos": [
+        0.275,
+        0.885,
+        0.069
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.25,
+        0.95,
+        0.6
+      ]
+    },
+    {
+      "id": "lamp_orca_lookout",
+      "number": 45,
+      "name": "Lookout Tower",
+      "pos": [
+        0.335,
+        0.855,
+        0.069
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.35,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_orca_quint",
+      "number": 46,
+      "name": "Quint Combo",
+      "pos": [
+        0.385,
+        0.85,
+        0.069
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.75,
+        0.2
+      ]
+    },
+    {
+      "id": "lamp_top_lane_1",
+      "number": 47,
+      "name": "Top Lane L",
+      "pos": [
+        0.284,
+        0.945,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.25,
+        0.85,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_top_lane_2",
+      "number": 48,
+      "name": "Top Lane R",
+      "pos": [
+        0.346,
+        0.945,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.25,
+        0.85,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_wiz_4th",
+      "number": 49,
+      "name": "Wizard 4th Of July",
+      "pos": [
+        0.195,
+        0.28,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "lamp_wiz_gw_mb",
+      "number": 50,
+      "name": "Wizard Great White",
+      "pos": [
+        0.215,
+        0.28,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_wiz_scc",
+      "number": 51,
+      "name": "Wizard Super Cast",
+      "pos": [
+        0.255,
+        0.28,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.95,
+        0.6
+      ]
+    },
+    {
+      "id": "lamp_wiz_say_ah",
+      "number": 52,
+      "name": "Wizard Say Ah",
+      "pos": [
+        0.275,
+        0.28,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.55,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_flash_boat",
+      "number": 53,
+      "name": "Boat Flasher",
+      "pos": [
+        0.246,
+        0.695,
+        0.045
+      ],
+      "kind": "Flasher",
+      "rise_ms": 5.0,
+      "default_color": [
+        1.0,
+        0.3,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_flash_fin",
+      "number": 54,
+      "name": "Fin Flasher",
+      "pos": [
+        0.23,
+        0.49,
+        0.045
+      ],
+      "kind": "Flasher",
+      "rise_ms": 5.0,
+      "default_color": [
+        1.0,
+        0.15,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_flash_quints",
+      "number": 55,
+      "name": "Quint's Shack Flasher",
+      "pos": [
+        0.415,
+        0.72,
+        0.125
+      ],
+      "kind": "Flasher",
+      "rise_ms": 5.0,
+      "default_color": [
+        1.0,
+        0.75,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_flash_orca",
+      "number": 56,
+      "name": "Orca Beacon Flasher",
+      "pos": [
+        0.335,
+        0.96,
+        0.125
+      ],
+      "kind": "Flasher",
+      "rise_ms": 5.0,
+      "default_color": [
+        1.0,
+        0.95,
+        0.85
+      ]
+    },
+    {
+      "id": "lamp_gi_lower_l",
+      "number": 57,
+      "name": "GI Lower Left",
+      "pos": [
+        0.08,
+        0.24,
+        0.055
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.92,
+        0.96,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_lower_r",
+      "number": 58,
+      "name": "GI Lower Right",
+      "pos": [
+        0.39,
+        0.24,
+        0.055
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.92,
+        0.96,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_mid_l",
+      "number": 59,
+      "name": "GI Mid Left",
+      "pos": [
+        0.08,
+        0.56,
+        0.055
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.92,
+        0.96,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_mid_r",
+      "number": 60,
+      "name": "GI Mid Right",
+      "pos": [
+        0.39,
+        0.56,
+        0.055
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.92,
+        0.96,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_upper_l",
+      "number": 61,
+      "name": "GI Upper Left",
+      "pos": [
+        0.11,
+        0.82,
+        0.06
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.9,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_upper_r",
+      "number": 62,
+      "name": "GI Upper Right",
+      "pos": [
+        0.38,
+        0.82,
+        0.06
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.9,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_orca",
+      "number": 63,
+      "name": "GI Orca Deck",
+      "pos": [
+        0.33,
+        0.85,
+        0.125
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        1.0,
+        0.92,
+        0.78
+      ]
+    },
+    {
+      "id": "lamp_gi_apron",
+      "number": 64,
+      "name": "GI Apron",
+      "pos": [
+        0.235,
+        0.08,
+        0.045
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.9,
+        0.95,
+        1.0
+      ]
+    }
+  ],
+  "motors": [
+    {
+      "id": "motor_chum_fin",
+      "number": 1,
+      "name": "Chum Line Fin Motor",
+      "max_speed": 0.25,
+      "max_force": 22.0
+    },
+    {
+      "id": "motor_popup_shark",
+      "number": 2,
+      "name": "Pop-Up Shark Motor",
+      "max_speed": 0.25,
+      "max_force": 24.0
+    }
+  ],
+  "shaker": {
+    "id": "shaker_main",
+    "number": 1,
+    "name": "Stern Cabinet Shaker",
+    "max_amplitude": 1.0,
+    "frequency_hz": 24.0
+  }
+}

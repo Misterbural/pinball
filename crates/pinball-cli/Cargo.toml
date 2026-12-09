@@ -1,0 +1,13 @@
+[package]
+name = "pinball-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Headless CLI for trajectory evaluation, scripted rule scenarios, bot stress testing, and replay verification"
+
+[dependencies]
+pinball-schema.workspace = true
+pinball-core.workspace = true
+pinball-rules.workspace = true
+serde.workspace = true
+serde_json.workspace = true

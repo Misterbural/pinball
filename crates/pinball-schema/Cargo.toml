@@ -1,0 +1,10 @@
+[package]
+name = "pinball-schema"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Data-driven table format, physics math primitives, virtual hardware, snapshot, and replay schemas"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

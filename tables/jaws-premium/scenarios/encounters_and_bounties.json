@@ -1,0 +1,158 @@
+{
+  "id": "sc_encounters_and_bounties",
+  "name": "Shark Encounter Fin Jackpot + Machete Boost + Regenerating Bounty Capture",
+  "tournament": false,
+  "num_players": 1,
+  "steps": [
+    {
+      "dt_ms": 50,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 80,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": false
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_boat_bash",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_boat_bash",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_wave_ramp_enter",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_wave_ramp_exit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_fin_hit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_reel_spinner",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_reel_spinner",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_reel_spinner",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_center_ramp_enter",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_center_ramp_exit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_harpoon_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_fin_hit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shark_hit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_great_white_opto",
+        "closed": true
+      }
+    }
+  ],
+  "expectations": {
+    "min_score": 15000000,
+    "active_modes": [
+      "mode_shark_encounters",
+      "mode_bounty_hunts"
+    ],
+    "inactive_modes": [
+      "mode_enc_night_swim",
+      "mode_bounty_mako"
+    ],
+    "flags_set": [
+      "enc_night_swim_complete",
+      "bounty_mako_complete"
+    ],
+    "counters": {
+      "encounters_completed": 1.0,
+      "bounties_captured": 1.0
+    },
+    "balls_in_play": 2,
+    "current_ball": 1,
+    "current_player": 1
+  }
+}

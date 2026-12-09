@@ -1,0 +1,85 @@
+{
+  "id": "sc_beaches_and_quickshot",
+  "name": "Beaches Rescue + Hurry-Up + Quickshot Fin Combo",
+  "tournament": false,
+  "num_players": 1,
+  "steps": [
+    {
+      "dt_ms": 50,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 80,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": false
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_tower_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_tower_2",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_tower_3",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_mini_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 300,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_fin_hit",
+        "closed": true
+      }
+    }
+  ],
+  "expectations": {
+    "min_score": 3900000,
+    "active_modes": [
+      "mode_beaches",
+      "mode_beach_hurryup"
+    ],
+    "inactive_modes": [
+      "mode_quickshot"
+    ],
+    "flags_set": [
+      "beach_1_closed"
+    ],
+    "counters": {
+      "swimmers_rescued": 3.0,
+      "beaches_closed": 1.0,
+      "quickshot_count": 1.0
+    },
+    "balls_in_play": 1,
+    "current_ball": 1,
+    "current_player": 1
+  }
+}

@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pinball-schema",
+    "crates/pinball-core",
+    "crates/pinball-rules",
+    "crates/pinball-ffi",
+    "crates/pinball-wasm",
+    "crates/pinball-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+pinball-schema = { path = "crates/pinball-schema" }
+pinball-core = { path = "crates/pinball-core" }
+pinball-rules = { path = "crates/pinball-rules" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"

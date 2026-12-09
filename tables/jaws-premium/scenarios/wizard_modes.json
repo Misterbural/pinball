@@ -1,0 +1,248 @@
+{
+  "id": "sc_wizard_modes",
+  "name": "Wizard Mode Unlock: 5 Fish Finder Awards -> Super Cast 'n' Catch",
+  "tournament": false,
+  "num_players": 1,
+  "steps": [
+    {
+      "dt_ms": 50,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 80,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": false
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_pop_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_2",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_3",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_mini_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_2",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_3",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_mini_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_2",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_3",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_mini_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_2",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_3",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_mini_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 22200,
+      "action": {
+        "type": "WaitMs",
+        "ms": 0
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_2",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_left_bank_3",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_mini_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_quints_ramp_enter",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_quints_ramp_exit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_lookout_tower",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shark_hit",
+        "closed": true
+      }
+    }
+  ],
+  "expectations": {
+    "min_score": 25000000,
+    "active_modes": [
+      "mode_wizard_scc"
+    ],
+    "inactive_modes": [],
+    "flags_set": [
+      "fish_finder_5_complete",
+      "wiz_scc_unlocked"
+    ],
+    "counters": {
+      "fish_finder_awards": 5.0
+    },
+    "balls_in_play": 4,
+    "current_ball": 1,
+    "current_player": 1
+  }
+}

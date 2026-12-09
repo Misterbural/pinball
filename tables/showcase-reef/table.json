@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "id": "showcase_reef",
+    "name": "Coral Drift",
+    "version": "1.0.0",
+    "description": "100% original ocean-reef showcase pinball machine demonstrating 3 flippers, dual ramps, 3 pop bumpers, 3-bank drop targets, captive pearl, video mode, and 3-ball Tidal Surge multiball.",
+    "is_showcase": true,
+    "author": "Pinball Sim Contributors",
+    "reference_code_version": "1.0.0",
+    "legal_notice": "Original public showcase table (PI-3); zero third-party IP."
+  },
+  "files": {
+    "geometry": "geometry.json",
+    "mechanisms": "mechanisms.json",
+    "wiring": "wiring.json",
+    "rules": "rules.json"
+  }
+}

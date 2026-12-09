@@ -1,0 +1,108 @@
+{
+  "id": "sc_coral_basic_flow",
+  "name": "Coral Drift Skill Shot, Drop Bank And Tidal Surge Multiball",
+  "tournament": false,
+  "num_players": 1,
+  "steps": [
+    {
+      "dt_ms": 50,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 100,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": false
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_top_lane_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_drop_1",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_drop_2",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_drop_3",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_tide_enter",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 250,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_tide_exit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_spiral_enter",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 250,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_spiral_exit",
+        "closed": true
+      }
+    }
+  ],
+  "expectations": {
+    "min_score": 2500000,
+    "active_modes": [
+      "mode_reef_base",
+      "mode_tidal_surge"
+    ],
+    "inactive_modes": [
+      "mode_skill_shot"
+    ],
+    "flags_set": [
+      "reef_drops_complete",
+      "tidal_surge_lit"
+    ],
+    "counters": {
+      "pearl_drops_hit": 3.0
+    },
+    "balls_in_play": 4,
+    "current_ball": 1,
+    "current_player": 1
+  }
+}

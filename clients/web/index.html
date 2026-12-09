@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinball Simulation Workbench — 10 kHz Precision Client</title>
+    <meta
+      name="description"
+      content="Real-time 3D WebAssembly pinball physics simulator with 10 kHz deterministic stepping, procedural PBR rendering, LCD backbox, audio synthesis, and technical training workshop."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <!-- Standalone Pop-Out LCD View (?view=lcd) -->
+    <div id="popout-lcd-shell" class="popout-lcd-shell hidden">
+      <header class="popout-header">
+        <div class="brand-cluster">
+          <span class="status-led active" id="popout-sync-led"></span>
+          <span class="mono-label" id="popout-table-title">BACKBOX LCD LINK</span>
+        </div>
+        <div class="popout-actions">
+          <span class="telemetry-chip mono" id="popout-sync-status">WAITING FOR BROADCAST</span>
+          <button type="button" class="btn-ghost btn-sm" id="popout-fullscreen-btn">
+            Fullscreen
+          </button>
+        </div>
+      </header>
+      <main class="popout-canvas-wrap">
+        <canvas id="popout-lcd-canvas" width="1280" height="360"></canvas>
+      </main>
+    </div>
+
+    <!-- Main Workbench Application Shell -->
+    <div id="app-shell" class="app-shell">
+      <!-- Top Telemetry & Cabinet Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="brand-mark">
+            <span class="brand-pip"></span>
+            <h1 class="app-title">PINBALL<span class="title-dim">//10KHZ</span></h1>
+          </div>
+          <div class="divider-v"></div>
+          <div class="table-badge" id="active-table-badge">
+            <span class="status-led" id="wasm-status-led"></span>
+            <span id="active-table-name" class="mono">INITIALIZING</span>
+          </div>
+          <span id="sim-phase-badge" class="phase-badge mono">OFFLINE</span>
+        </div>
+
+        <div class="topbar-center">
+          <div class="telemetry-strip mono">
+            <span class="telem-item">
+              <span class="telem-k">FPS</span>
+              <span class="telem-v" id="telem-fps">--</span>
+            </span>
+            <span class="telem-item">
+              <span class="telem-k">TICK</span>
+              <span class="telem-v" id="telem-tick">0</span>
+            </span>
+            <span class="telem-item">
+              <span class="telem-k">|V|</span>
+              <span class="telem-v" id="telem-speed">0.00 m/s</span>
+            </span>
+            <span class="telem-item">
+              <span class="telem-k">SPIN</span>
+              <span class="telem-v" id="telem-spin">0 rad/s</span>
+            </span>
+            <span class="telem-item">
+              <span class="telem-k">PAD</span>
+              <span class="telem-v" id="telem-gamepad">NONE</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button
+            type="button"
+            class="btn-instrument"
+            id="audio-mute-btn"
+            title="Toggle Audio"
+          >
+            Audio: <span id="audio-state-label">INIT</span>
+          </button>
+          <button
+            type="button"
+            class="btn-instrument"
+            id="toggle-lcd-dock-btn"
+            title="Toggle Backbox LCD Panel"
+          >
+            LCD Dock
+          </button>
+          <button
+            type="button"
+            class="btn-instrument btn-amber"
+            id="popout-lcd-btn"
+            title="Open Secondary Multi-Screen LCD Window"
+          >
+            Pop-Out LCD
+          </button>
+          <button
+            type="button"
+            class="btn-instrument"
+            id="toggle-drawer-btn"
+            aria-expanded="true"
+            title="Collapse or Expand Workbench Drawer"
+          >
+            Workbench ▸
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Workspace: >= 75% Playfield Stage + Collapsible Workbench Drawer -->
+      <div class="workspace" id="workspace">
+        <section class="playfield-stage" id="playfield-stage">
+          <!-- Integrated Backbox LCD Display Dock -->
+          <div class="lcd-dock" id="lcd-dock">
+            <div class="lcd-bezel">
+              <canvas id="backbox-lcd-canvas" width="1280" height="320"></canvas>
+            </div>
+          </div>
+
+          <!-- 3D Playfield Viewport -->
+          <div class="viewport-wrap" id="viewport-wrap">
+            <canvas id="playfield-canvas"></canvas>
+
+            <!-- Graceful WASM / Table Status Banner -->
+            <div class="status-overlay hidden" id="engine-status-banner">
+              <div class="status-card">
+                <div class="status-card-header">
+                  <span class="status-led warn"></span>
+                  <strong id="status-banner-title">Runtime Status</strong>
+                </div>
+                <p id="status-banner-message" class="status-banner-body"></p>
+                <div class="status-banner-actions">
+                  <button type="button" class="btn-instrument btn-cyan" id="retry-load-btn">
+                    Retry Fetch
+                  </button>
+                  <label class="btn-instrument" for="local-bundle-input">
+                    Load Local bundle.json
+                    <input
+                      type="file"
+                      id="local-bundle-input"
+                      accept=".json,application/json"
+                      class="sr-only"
+                    />
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Placement Mode Hint Pill -->
+            <div class="placement-banner hidden mono" id="placement-mode-banner">
+              CLICK PLAYFIELD TO PLACE BALL · DRAG TO SET VELOCITY VECTOR · ESC TO CANCEL
+            </div>
+
+            <!-- Bottom Overlay HUD: Live Inputs & Quick Camera/Pause Controls -->
+            <div class="viewport-hud">
+              <div class="hud-inputs" id="hud-input-pills">
+                <span class="input-pill mono" id="hud-left-flip">L-FLIP</span>
+                <span class="input-pill mono" id="hud-right-flip">R-FLIP</span>
+                <span class="input-pill mono" id="hud-action">ACTION</span>
+                <span class="input-pill mono" id="hud-plunge">PLUNGE</span>
+                <span class="input-pill mono hidden" id="hud-tilt-warn">TILT WARN</span>
+              </div>
+
+              <div class="hud-quick-actions">
+                <button type="button" class="hud-btn mono" id="hud-cam-standing" data-preset="standing">
+                  1.80m
+                </button>
+                <button type="button" class="hud-btn mono" id="hud-cam-topdown" data-preset="topdown">
+                  TOP
+                </button>
+                <button type="button" class="hud-btn mono" id="hud-cam-orbit" data-preset="orbit">
+                  ORBIT
+                </button>
+                <button type="button" class="hud-btn mono" id="hud-cam-cabinet" data-preset="cabinet">
+                  4K CAB
+                </button>
+                <button type="button" class="hud-btn mono" id="hud-debug-btn">
+                  DEBUG
+                </button>
+                <button type="button" class="hud-btn mono" id="hud-pause-btn">
+                  PAUSE
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Collapsible Right Workbench Drawer -->
+        <aside class="workbench-drawer" id="workbench-drawer">
+          <nav class="drawer-tabs" role="tablist" aria-label="Workbench Sections">
+            <button type="button" class="tab-btn active" role="tab" data-tab="play" id="tab-play">
+              Play
+            </button>
+            <button type="button" class="tab-btn" role="tab" data-tab="training" id="tab-training">
+              Training
+            </button>
+            <button type="button" class="tab-btn" role="tab" data-tab="workshop" id="tab-workshop">
+              Workshop
+            </button>
+            <button type="button" class="tab-btn" role="tab" data-tab="tuning" id="tab-tuning">
+              Tuning
+            </button>
+            <button type="button" class="tab-btn" role="tab" data-tab="replay" id="tab-replay">
+              Replay
+            </button>
+            <button type="button" class="tab-btn" role="tab" data-tab="service" id="tab-service">
+              Service
+            </button>
+          </nav>
+
+          <div class="drawer-body" id="drawer-body">
+            <!-- TAB 1: PLAY -->
+            <div class="tab-pane active" id="pane-play" data-pane="play">
+              <div class="panel-section">
+                <h2 class="section-title">Table & Match Setup</h2>
+                <div class="form-row">
+                  <label for="table-select">Table Package</label>
+                  <select id="table-select" class="ctrl-select">
+                    <option value="showcase-reef">Coral Drift (showcase-reef)</option>
+                    <option value="jaws-premium">Greybox Reference (jaws-premium)</option>
+                    <option value="test-bench">Test Bench (test-bench)</option>
+                  </select>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-row">
+                    <label for="players-select">Players</label>
+                    <select id="players-select" class="ctrl-select">
+                      <option value="1" selected>1 Player</option>
+                      <option value="2">2 Players</option>
+                      <option value="3">3 Players</option>
+                      <option value="4">4 Players</option>
+                    </select>
+                  </div>
+                  <div class="form-row">
+                    <label for="preset-select">Rules Preset</label>
+                    <select id="preset-select" class="ctrl-select">
+                      <option value="factory" selected>Factory</option>
+                      <option value="tournament">Tournament</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="btn-row-split">
+                  <button type="button" class="btn-primary btn-amber" id="btn-start-game">
+                    Start Game (1)
+                  </button>
+                  <button type="button" class="btn-instrument" id="btn-extra-ball">
+                    Extra Ball (2)
+                  </button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Cabinet Actuators</h2>
+                <div class="actuator-grid">
+                  <button type="button" class="btn-actuator" id="btn-left-flipper">
+                    Left Flipper
+                  </button>
+                  <button type="button" class="btn-actuator" id="btn-right-flipper">
+                    Right Flipper
+                  </button>
+                  <button type="button" class="btn-actuator btn-cyan-outline" id="btn-action">
+                    Action Button
+                  </button>
+                  <button type="button" class="btn-actuator btn-amber-outline" id="btn-plunge">
+                    Hold Plunger
+                  </button>
+                </div>
+                <div class="nudge-row">
+                  <button type="button" class="btn-instrument btn-sm" id="btn-nudge-left">
+                    ◂ Nudge L
+                  </button>
+                  <button type="button" class="btn-instrument btn-sm" id="btn-nudge-fwd">
+                    ▴ Nudge Fwd
+                  </button>
+                  <button type="button" class="btn-instrument btn-sm" id="btn-nudge-right">
+                    Nudge R ▸
+                  </button>
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="nudge-strength-slider">Keyboard Nudge Impulse</label>
+                    <span class="mono val-readout" id="nudge-strength-val">1.35</span>
+                  </div>
+                  <input
+                    type="range"
+                    id="nudge-strength-slider"
+                    min="0.5"
+                    max="3.0"
+                    step="0.05"
+                    value="1.35"
+                  />
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <div class="section-head-inline">
+                  <h2 class="section-title">Keybindings</h2>
+                  <button type="button" class="btn-link" id="btn-reset-keys">Reset Defaults</button>
+                </div>
+                <div class="keymap-list" id="keymap-list"></div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Gamepad Analog & Rumble</h2>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="gamepad-deadzone-slider">Nudge Stick Deadzone</label>
+                    <span class="mono val-readout" id="gamepad-deadzone-val">0.24</span>
+                  </div>
+                  <input
+                    type="range"
+                    id="gamepad-deadzone-slider"
+                    min="0.05"
+                    max="0.60"
+                    step="0.01"
+                    value="0.24"
+                  />
+                </div>
+                <label class="check-row">
+                  <input type="checkbox" id="gamepad-rumble-chk" checked />
+                  <span>Enable Coil / Nudge / Shaker Rumble</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- TAB 2: TRAINING -->
+            <div class="tab-pane" id="pane-training" data-pane="training">
+              <div class="panel-section">
+                <h2 class="section-title">Ball Placement & Shot Loop</h2>
+                <div class="btn-row-split">
+                  <button type="button" class="btn-primary btn-cyan" id="btn-click-place">
+                    Click Playfield to Place
+                  </button>
+                  <button type="button" class="btn-instrument" id="btn-reset-ball">
+                    Reset Ball
+                  </button>
+                </div>
+
+                <div class="vec-grid">
+                  <div class="vec-group">
+                    <span class="vec-label mono">POS (m)</span>
+                    <input type="number" step="0.005" id="place-x" value="0.250" aria-label="Position X" />
+                    <input type="number" step="0.005" id="place-y" value="0.450" aria-label="Position Y" />
+                    <input type="number" step="0.005" id="place-z" value="0.0135" aria-label="Position Z" />
+                  </div>
+                  <div class="vec-group">
+                    <span class="vec-label mono">VEL (m/s)</span>
+                    <input type="number" step="0.1" id="place-vx" value="0.0" aria-label="Velocity X" />
+                    <input type="number" step="0.1" id="place-vy" value="-1.4" aria-label="Velocity Y" />
+                    <input type="number" step="0.1" id="place-vz" value="0.0" aria-label="Velocity Z" />
+                  </div>
+                </div>
+
+                <div class="btn-row-split">
+                  <button type="button" class="btn-instrument" id="btn-place-manual">
+                    Apply PlaceBall
+                  </button>
+                  <button type="button" class="btn-instrument btn-amber-outline" id="btn-loop-shot">
+                    Loop Last Shot: OFF
+                  </button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Time & Frame Stepping</h2>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="slowmo-slider">Simulation Time Scale</label>
+                    <span class="mono val-readout" id="slowmo-val">1.00x</span>
+                  </div>
+                  <input
+                    type="range"
+                    id="slowmo-slider"
+                    min="0.10"
+                    max="1.00"
+                    step="0.05"
+                    value="1.00"
+                  />
+                </div>
+                <div class="btn-row-3">
+                  <button type="button" class="btn-instrument" id="btn-pause-sim">Pause</button>
+                  <button type="button" class="btn-instrument" id="btn-step-1ms">Step 1ms</button>
+                  <button type="button" class="btn-instrument" id="btn-step-16ms">Step 16ms</button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Direct Mode Launcher</h2>
+                <div class="form-row">
+                  <label for="mode-select">Rule Mode</label>
+                  <select id="mode-select" class="ctrl-select">
+                    <option value="">No modes loaded</option>
+                  </select>
+                </div>
+                <button type="button" class="btn-primary btn-amber" id="btn-launch-mode">
+                  Launch Selected Mode
+                </button>
+              </div>
+            </div>
+
+            <!-- TAB 3: WORKSHOP -->
+            <div class="tab-pane" id="pane-workshop" data-pane="workshop">
+              <div class="panel-section">
+                <h2 class="section-title">7-Technique Pinball Workshop</h2>
+                <p class="section-desc">
+                  Practice tournament flipper & nudge fundamentals with live deterministic pass/fail verification.
+                </p>
+                <div class="drill-grid" id="workshop-drill-list"></div>
+                <button type="button" class="btn-primary btn-cyan" id="btn-setup-drill">
+                  Setup & Start Selected Drill
+                </button>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Drill Telemetry</h2>
+                <div class="workshop-card" id="workshop-telemetry-card">
+                  <div class="ws-row">
+                    <span class="ws-key">Active Drill</span>
+                    <span class="mono" id="ws-drill-id">—</span>
+                  </div>
+                  <div class="ws-row">
+                    <span class="ws-key">Status</span>
+                    <span class="status-pill mono" id="ws-status">READY</span>
+                  </div>
+                  <div class="ws-row">
+                    <span class="ws-key">Attempts / Passes</span>
+                    <span class="mono" id="ws-counts">0 / 0</span>
+                  </div>
+                  <div class="ws-row">
+                    <span class="ws-key">Success Rate</span>
+                    <span class="mono val-highlight" id="ws-rate">0.0%</span>
+                  </div>
+                  <p class="ws-message mono" id="ws-message">Select a technique above to begin.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 4: TUNING & CAMERA -->
+            <div class="tab-pane" id="pane-tuning" data-pane="tuning">
+              <div class="panel-section">
+                <h2 class="section-title">Machine Physics Tuning</h2>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="tune-slope">Playfield Slope</label>
+                    <span class="mono val-readout" id="tune-slope-val">6.5°</span>
+                  </div>
+                  <input type="range" id="tune-slope" min="6.0" max="7.5" step="0.1" value="6.5" />
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="tune-wear">Rubber Wear (0 fresh · 1 worn)</label>
+                    <span class="mono val-readout" id="tune-wear-val">0%</span>
+                  </div>
+                  <input type="range" id="tune-wear" min="0.0" max="1.0" step="0.05" value="0.0" />
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="tune-flip-power">Flipper Coil Power</label>
+                    <span class="mono val-readout" id="tune-flip-power-val">100%</span>
+                  </div>
+                  <input type="range" id="tune-flip-power" min="0.5" max="1.5" step="0.05" value="1.0" />
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="tune-wax">Playfield Wax Level</label>
+                    <span class="mono val-readout" id="tune-wax-val">50%</span>
+                  </div>
+                  <input type="range" id="tune-wax" min="0.0" max="1.0" step="0.05" value="0.5" />
+                </div>
+                <label class="check-row">
+                  <input type="checkbox" id="tune-shaker" checked />
+                  <span>Shaker Perturbation (PH-16)</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" id="tune-glass-phys" checked />
+                  <span>Top Glass Physics Ceiling (PH-12)</span>
+                </label>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Camera & Rendering</h2>
+                <div class="preset-btn-grid">
+                  <button type="button" class="btn-instrument active" data-cam-btn="standing">
+                    Standing 1.80m
+                  </button>
+                  <button type="button" class="btn-instrument" data-cam-btn="topdown">
+                    Top-Down
+                  </button>
+                  <button type="button" class="btn-instrument" data-cam-btn="orbit">
+                    Free Orbit
+                  </button>
+                  <button type="button" class="btn-instrument" data-cam-btn="cabinet">
+                    Cabinet 4K Ortho
+                  </button>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="cam-fov">Field of View (FOV)</label>
+                    <span class="mono val-readout" id="cam-fov-val">44°</span>
+                  </div>
+                  <input type="range" id="cam-fov" min="30" max="75" step="1" value="44" />
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="cam-eye-height">Standing Eye Height</label>
+                    <span class="mono val-readout" id="cam-eye-height-val">1.80 m</span>
+                  </div>
+                  <input type="range" id="cam-eye-height" min="1.50" max="2.00" step="0.01" value="1.80" />
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="cam-pitch">Camera Pitch Offset</label>
+                    <span class="mono val-readout" id="cam-pitch-val">0.0°</span>
+                  </div>
+                  <input type="range" id="cam-pitch" min="-15" max="15" step="0.5" value="0" />
+                </div>
+
+                <label class="check-row">
+                  <input type="checkbox" id="render-glass-reflections" checked />
+                  <span>Playfield Glass Reflections (RD-5)</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" id="render-motion-blur" />
+                  <span>Subtle Ball Motion Trail (RD-4)</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" id="render-debug-overlay" />
+                  <span>3D Physics Vector & Contact Overlay (UX-12)</span>
+                </label>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Audio Mixer (AU-4)</h2>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="audio-mech">Mechanical (Roll / Impacts / Coils)</label>
+                    <span class="mono val-readout" id="audio-mech-val">85%</span>
+                  </div>
+                  <input type="range" id="audio-mech" min="0" max="1" step="0.01" value="0.85" />
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="audio-music">Music Bus</label>
+                    <span class="mono val-readout" id="audio-music-val">65%</span>
+                  </div>
+                  <input type="range" id="audio-music" min="0" max="1" step="0.01" value="0.65" />
+                </div>
+                <div class="slider-row">
+                  <div class="slider-header">
+                    <label for="audio-voice">Voice / Callouts</label>
+                    <span class="mono val-readout" id="audio-voice-val">85%</span>
+                  </div>
+                  <input type="range" id="audio-voice" min="0" max="1" step="0.01" value="0.85" />
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 5: REPLAY -->
+            <div class="tab-pane" id="pane-replay" data-pane="replay">
+              <div class="panel-section">
+                <h2 class="section-title">Deterministic Replay (PH-3, UX-11)</h2>
+                <div class="workshop-card">
+                  <div class="ws-row">
+                    <span class="ws-key">Replay State</span>
+                    <span class="status-pill mono" id="replay-state-badge">IDLE</span>
+                  </div>
+                  <div class="ws-row">
+                    <span class="ws-key">Progress / Events</span>
+                    <span class="mono" id="replay-detail-text">0</span>
+                  </div>
+                  <div class="ws-row">
+                    <span class="ws-key">State Hash</span>
+                    <span class="mono" id="replay-hash-text">0x0</span>
+                  </div>
+                </div>
+                <div class="btn-row-split">
+                  <button type="button" class="btn-primary btn-cyan" id="btn-replay-start">
+                    Start Replay
+                  </button>
+                  <button type="button" class="btn-instrument" id="btn-replay-stop">
+                    Stop Replay
+                  </button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Import / Export Log</h2>
+                <div class="btn-row-split">
+                  <button type="button" class="btn-instrument btn-amber-outline" id="btn-replay-export">
+                    Export .json
+                  </button>
+                  <label class="btn-instrument" for="replay-import-input">
+                    Import .json
+                    <input
+                      type="file"
+                      id="replay-import-input"
+                      accept=".json,application/json"
+                      class="sr-only"
+                    />
+                  </label>
+                </div>
+                <p class="section-desc" id="replay-io-status">
+                  Replays record tick-accurate inputs and verify bit-identical determinism under any camera preset.
+                </p>
+              </div>
+            </div>
+
+            <!-- TAB 6: SERVICE -->
+            <div class="tab-pane" id="pane-service" data-pane="service">
+              <div class="panel-section">
+                <div class="section-head-inline">
+                  <h2 class="section-title">Fault Alerts & Operator Controls</h2>
+                  <button type="button" class="btn-instrument btn-sm" id="btn-service-key">
+                    Service Key
+                  </button>
+                </div>
+                <div class="fault-list" id="service-fault-list">
+                  <div class="empty-note mono">No active mechanism faults.</div>
+                </div>
+                <div class="btn-row-split">
+                  <button type="button" class="btn-instrument btn-sm" id="btn-service-drain">
+                    Drain Active Ball
+                  </button>
+                  <button type="button" class="btn-instrument btn-sm" id="btn-service-reset">
+                    Reset Ball to Shooter
+                  </button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Coil Driver Test (Click to Pulse)</h2>
+                <div class="matrix-list" id="service-coil-list"></div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Switch Matrix (Live · Click to Trigger)</h2>
+                <div class="matrix-list" id="service-switch-list"></div>
+              </div>
+
+              <div class="panel-section">
+                <h2 class="section-title">Lamp Matrix (Live · Click to Toggle)</h2>
+                <div class="matrix-list" id="service-lamp-list"></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

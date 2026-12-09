@@ -1,0 +1,6885 @@
+{
+  "general": {
+    "balls_per_game": 3,
+    "max_players": 4,
+    "ball_save_s": 12.0,
+    "extra_balls_enabled": true,
+    "max_extra_balls_per_ball": 2,
+    "tilt_warnings": 2,
+    "tilt_bob_sensitivity": 1.0,
+    "match_feature_enabled": true,
+    "match_probability": 0.1,
+    "bonus_base": 50000
+  },
+  "presets": [
+    {
+      "id": "factory",
+      "name": "Factory Default",
+      "is_tournament": false,
+      "overrides": {}
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "is_tournament": true,
+      "overrides": {
+        "balls_per_game": 3,
+        "ball_save_s": 4.0,
+        "extra_balls_enabled": false,
+        "tilt_warnings": 2,
+        "match_feature_enabled": false
+      }
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "machete",
+      "name": "Machete Multiplier",
+      "initial_value": 2.0,
+      "min_value": 2.0,
+      "max_value": 8.0,
+      "permanent_persistent_across_balls": true,
+      "reset_on_ball_end": false,
+      "reset_on_mode_fail": false,
+      "temporary_duration_s": null,
+      "excluded_modes": [
+        "mode_wizard_4th_july",
+        "mode_wizard_final"
+      ],
+      "excluded_scoring_tags": [
+        "bonus",
+        "skill_shot"
+      ]
+    },
+    {
+      "id": "quickshot",
+      "name": "Quickshot Multiplier",
+      "initial_value": 1.0,
+      "min_value": 1.0,
+      "max_value": 7.0,
+      "permanent_persistent_across_balls": false,
+      "reset_on_ball_end": true,
+      "reset_on_mode_fail": true,
+      "temporary_duration_s": null,
+      "excluded_modes": [],
+      "excluded_scoring_tags": [
+        "bonus"
+      ]
+    },
+    {
+      "id": "feeding_frenzy",
+      "name": "Feeding Frenzy",
+      "initial_value": 1.0,
+      "min_value": 1.0,
+      "max_value": 3.0,
+      "permanent_persistent_across_balls": false,
+      "reset_on_ball_end": true,
+      "reset_on_mode_fail": false,
+      "temporary_duration_s": 25.0,
+      "excluded_modes": [],
+      "excluded_scoring_tags": [
+        "bonus",
+        "skill_shot"
+      ]
+    },
+    {
+      "id": "bonus_mult",
+      "name": "Bonus Multiplier",
+      "initial_value": 1.0,
+      "min_value": 1.0,
+      "max_value": 12.0,
+      "permanent_persistent_across_balls": false,
+      "reset_on_ball_end": true,
+      "reset_on_mode_fail": false,
+      "temporary_duration_s": null,
+      "excluded_modes": [],
+      "excluded_scoring_tags": []
+    }
+  ],
+  "switch_events": [
+    {
+      "switch_id": "sw_shooter_lane",
+      "on_close": false,
+      "on_open": true,
+      "event_name": "ev_ball_plunged",
+      "min_interval_ms": 200.0
+    },
+    {
+      "switch_id": "sw_sling_l",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_sling_l",
+      "min_interval_ms": 25.0
+    },
+    {
+      "switch_id": "sw_sling_r",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_sling_r",
+      "min_interval_ms": 25.0
+    },
+    {
+      "switch_id": "sw_pop_1",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_pop_1_hit",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_pop_2",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_pop_2_hit",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_top_lane_1",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_top_lane_1",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_top_lane_2",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_top_lane_2",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_inlane_l",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_inlane_l",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_inlane_r",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_inlane_r",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_outlane_l",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_outlane_l",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_life_ring",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_life_ring_target",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_mini_lane",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_mini_lane",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_left_bank_1",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_left_bank_1",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_left_bank_2",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_left_bank_2",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_left_bank_3",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_left_bank_3",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_tower_1",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_tower_1",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_tower_2",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_tower_2",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_tower_3",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_tower_3",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_fin_hit",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_fin_hit",
+      "min_interval_ms": 60.0
+    },
+    {
+      "switch_id": "sw_fin_drop",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_fin_drop",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_chum_bucket",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_chum_bucket",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_boat_bash",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_boat_bash",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_shark_hit",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_popup_shark_hit",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_reel_spinner",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_reel_spin",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_spinner_left",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_left_spin",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_great_white_opto",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_gw_opto",
+      "min_interval_ms": 40.0
+    },
+    {
+      "switch_id": "sw_harpoon_lane",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_harpoon_shot",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_orca_wheel",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_orca_wheel_spin",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_orca_radio",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_orca_radio",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_lookout_tower",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_lookout_tower",
+      "min_interval_ms": 80.0
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_left_orbit",
+      "name": "Left Orbit",
+      "switches": [
+        "sw_spinner_left",
+        "sw_left_orbit"
+      ],
+      "window_s": 1.8,
+      "cancel_switches": [],
+      "event_name": "ev_shot_left_orbit",
+      "tags": [
+        "orbit"
+      ]
+    },
+    {
+      "id": "shot_right_orbit",
+      "name": "Right Orbit",
+      "switches": [
+        "sw_right_orbit"
+      ],
+      "window_s": 1.5,
+      "cancel_switches": [],
+      "event_name": "ev_shot_right_orbit",
+      "tags": [
+        "orbit"
+      ]
+    },
+    {
+      "id": "shot_wave_ramp",
+      "name": "Wave Ramp",
+      "switches": [
+        "sw_wave_ramp_enter",
+        "sw_wave_ramp_exit"
+      ],
+      "window_s": 2.5,
+      "cancel_switches": [],
+      "event_name": "ev_shot_wave_ramp",
+      "tags": [
+        "ramp"
+      ]
+    },
+    {
+      "id": "shot_center_ramp",
+      "name": "Center Ramp",
+      "switches": [
+        "sw_center_ramp_enter",
+        "sw_center_ramp_exit"
+      ],
+      "window_s": 2.5,
+      "cancel_switches": [],
+      "event_name": "ev_shot_center_ramp",
+      "tags": [
+        "ramp"
+      ]
+    },
+    {
+      "id": "shot_quints_ramp",
+      "name": "Quint's Shack Ramp",
+      "switches": [
+        "sw_quints_ramp_enter",
+        "sw_quints_ramp_exit"
+      ],
+      "window_s": 2.8,
+      "cancel_switches": [],
+      "event_name": "ev_shot_quints_ramp",
+      "tags": [
+        "ramp",
+        "orca"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "id": "seq_secret_skill_1",
+      "name": "Secret Skill Shot Orbit",
+      "steps": [
+        "ev_ball_plunged",
+        "ev_shot_left_orbit"
+      ],
+      "window_s": 4.5,
+      "reset_on_miss": false,
+      "event_name": "ev_skill_secret_1"
+    },
+    {
+      "id": "seq_secret_skill_2",
+      "name": "Secret Skill Shot Wave",
+      "steps": [
+        "ev_ball_plunged",
+        "ev_mini_lane",
+        "ev_shot_wave_ramp"
+      ],
+      "window_s": 6.0,
+      "reset_on_miss": false,
+      "event_name": "ev_skill_secret_2"
+    },
+    {
+      "id": "seq_super_secret_skill",
+      "name": "Super Secret Orca Skill",
+      "steps": [
+        "ev_ball_plunged",
+        "ev_shot_quints_ramp",
+        "ev_lookout_tower"
+      ],
+      "window_s": 7.0,
+      "reset_on_miss": false,
+      "event_name": "ev_skill_super_secret"
+    },
+    {
+      "id": "seq_quint_combo",
+      "name": "Quint Combo",
+      "steps": [
+        "ev_shot_quints_ramp",
+        "ev_lookout_tower"
+      ],
+      "window_s": 6.0,
+      "reset_on_miss": false,
+      "event_name": "ev_quint_combo"
+    }
+  ],
+  "modes": [
+    {
+      "id": "mode_base",
+      "name": "Amity Island Base",
+      "priority": 10,
+      "start_events": [
+        "ev_ball_started"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_top_lane_1",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "feeding_frenzy",
+              "delta": 0.5,
+              "temporary_s": 25.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_top_lane_2",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "feeding_frenzy",
+              "delta": 0.5,
+              "temporary_s": 25.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_life_ring_target",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "life_ring_lit",
+              "value": true
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 4.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_outlane_l",
+          "condition": {
+            "type": "FlagSet",
+            "flag": "life_ring_lit"
+          },
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "life_ring_lit",
+              "value": false
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 6.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "LIFE RING SAVE",
+              "subtitle": "BALL SAVED",
+              "duration_s": 2.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fliplock_active",
+          "condition": {
+            "type": "BallsInPlayAtLeast",
+            "count": 2
+          },
+          "actions": [
+            {
+              "type": "StartMode",
+              "mode_id": "mode_fliplock_mb"
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_quickshot_complete",
+          "condition": {
+            "type": "All",
+            "conditions": [
+              {
+                "type": "CounterAtLeast",
+                "counter_id": "quickshot_count",
+                "value": 3.0
+              },
+              {
+                "type": "FlagUnset",
+                "flag": "quickshot_3_eb"
+              }
+            ]
+          },
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "quickshot_3_eb",
+              "value": true
+            },
+            {
+              "type": "AwardExtraBall",
+              "count": 1
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_sling_l",
+          "base_points": 5000,
+          "multiplier_ids": [
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_sling_r",
+          "base_points": 5000,
+          "multiplier_ids": [
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_pop_1_hit",
+          "base_points": 15000,
+          "multiplier_ids": [
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_pop_2_hit",
+          "base_points": 15000,
+          "multiplier_ids": [
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_left_spin",
+          "base_points": 12000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "spinner"
+          ]
+        },
+        {
+          "on_event": "ev_reel_spin",
+          "base_points": 18000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "spinner"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 150000,
+          "multiplier_ids": [
+            "machete",
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "orbit"
+          ]
+        },
+        {
+          "on_event": "ev_shot_right_orbit",
+          "base_points": 150000,
+          "multiplier_ids": [
+            "machete",
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "orbit"
+          ]
+        },
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 250000,
+          "multiplier_ids": [
+            "machete",
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "ramp"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 250000,
+          "multiplier_ids": [
+            "machete",
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "ramp"
+          ]
+        },
+        {
+          "on_event": "ev_shot_quints_ramp",
+          "base_points": 300000,
+          "multiplier_ids": [
+            "machete",
+            "feeding_frenzy"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "ramp"
+          ]
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "base_points": 200000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_chum_bucket",
+          "base_points": 100000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_boat_bash",
+          "base_points": 120000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_amity_gi",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": null
+    },
+    {
+      "id": "mode_skill_shot",
+      "name": "Skill Shots",
+      "priority": 250,
+      "start_events": [
+        "ev_ball_plunged",
+        "ev_start_skill_shot"
+      ],
+      "stop_events": [
+        "ev_skill_shot_done",
+        "ev_skill_secret_1",
+        "ev_skill_secret_2",
+        "ev_skill_super_secret",
+        "ev_skill_shot_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_skill_shot",
+          "duration_s": 8.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_skill_shot_expired",
+          "reset_events": []
+        }
+      ],
+      "counters": [
+        {
+          "id": "skill_attempts",
+          "initial": 3.0,
+          "min": 0.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": false,
+          "on_zero_event": "ev_skill_shot_expired",
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_pop_1_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 1500000,
+              "multiplier_ids": [],
+              "tags": [
+                "skill_shot"
+              ]
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 5.0
+            },
+            {
+              "type": "SetFlag",
+              "flag": "skill_shot_made",
+              "value": true
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SKILL SHOT LVL 1",
+              "subtitle": "1,500,000 + BALL SAVE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_skill_shot_done"
+            }
+          ],
+          "consume_event": true
+        },
+        {
+          "on_event": "ev_pop_2_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 1500000,
+              "multiplier_ids": [],
+              "tags": [
+                "skill_shot"
+              ]
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 5.0
+            },
+            {
+              "type": "SetFlag",
+              "flag": "skill_shot_made",
+              "value": true
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SKILL SHOT LVL 1",
+              "subtitle": "1,500,000 + BALL SAVE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_skill_shot_done"
+            }
+          ],
+          "consume_event": true
+        },
+        {
+          "on_event": "ev_mini_lane",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 2500000,
+              "multiplier_ids": [],
+              "tags": [
+                "skill_shot"
+              ]
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 6.0
+            },
+            {
+              "type": "SetFlag",
+              "flag": "skill_shot_made",
+              "value": true
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SKILL SHOT LVL 2",
+              "subtitle": "2,500,000 + BALL SAVE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_skill_shot_done"
+            }
+          ],
+          "consume_event": true
+        },
+        {
+          "on_event": "ev_left_bank_1",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 3500000,
+              "multiplier_ids": [],
+              "tags": [
+                "skill_shot"
+              ]
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 8.0
+            },
+            {
+              "type": "SetFlag",
+              "flag": "skill_shot_made",
+              "value": true
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SKILL SHOT LVL 3",
+              "subtitle": "3,500,000 + BALL SAVE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_skill_shot_done"
+            }
+          ],
+          "consume_event": true
+        }
+      ],
+      "scoring": [],
+      "light_shows": [
+        {
+          "show_id": "show_skill_shot",
+          "on_event": "ev_skill_shot_done",
+          "while_active": false
+        }
+      ],
+      "script": null
+    },
+    {
+      "id": "mode_secret_skill_1",
+      "name": "Secret Skill Shot 1",
+      "priority": 255,
+      "start_events": [
+        "ev_skill_secret_1"
+      ],
+      "stop_events": [
+        "ev_secret_skill_1_done",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [],
+      "scoring": [],
+      "light_shows": [],
+      "script": "score(5000000); flag(\"secret_skill_shot_made\", true); banner(\"SECRET SKILL SHOT\", \"5,000,000\"); emit(\"ev_secret_skill_1_done\")"
+    },
+    {
+      "id": "mode_secret_skill_2",
+      "name": "Secret Skill Shot 2",
+      "priority": 255,
+      "start_events": [
+        "ev_skill_secret_2"
+      ],
+      "stop_events": [
+        "ev_secret_skill_2_done",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [],
+      "scoring": [],
+      "light_shows": [],
+      "script": "score(7500000); flag(\"secret_skill_shot_made\", true); banner(\"SECRET SKILL SHOT 2\", \"7,500,000\"); emit(\"ev_secret_skill_2_done\")"
+    },
+    {
+      "id": "mode_super_secret_skill",
+      "name": "Super Secret Skill Shot",
+      "priority": 255,
+      "start_events": [
+        "ev_skill_super_secret"
+      ],
+      "stop_events": [
+        "ev_super_secret_done",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [],
+      "scoring": [],
+      "light_shows": [],
+      "script": "score(15000000); flag(\"super_secret_skill_made\", true); banner(\"SUPER SECRET SKILL\", \"15,000,000\"); emit(\"ev_super_secret_done\")"
+    },
+    {
+      "id": "mode_quint_combo",
+      "name": "Quint Combo Bonus",
+      "priority": 175,
+      "start_events": [
+        "ev_quint_combo"
+      ],
+      "stop_events": [
+        "ev_quint_combo_done",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [],
+      "scoring": [],
+      "light_shows": [],
+      "script": "score(3000000); flag(\"quint_combo_scored\", true); banner(\"QUINT COMBO!\", \"3,000,000\"); emit(\"ev_quint_combo_done\")"
+    },
+    {
+      "id": "mode_shark_encounters",
+      "name": "Shark Encounters",
+      "priority": 150,
+      "start_events": [
+        "ev_ball_started",
+        "ev_start_encounters"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [
+        {
+          "id": "boat_hits",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 99.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": null
+        },
+        {
+          "id": "encounters_completed",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 5.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_all_encounters_complete"
+        }
+      ],
+      "state_machines": [
+        {
+          "id": "sm_encounter_seq",
+          "initial_state": "qualify_night_swim",
+          "states": [
+            "qualify_night_swim",
+            "qualify_beach_panic",
+            "qualify_scars",
+            "qualify_pond",
+            "qualify_raft",
+            "all_done"
+          ],
+          "transitions": [
+            {
+              "from": "qualify_night_swim",
+              "event": "ev_boat_bash",
+              "condition": {
+                "type": "CounterAtLeast",
+                "counter_id": "boat_hits",
+                "value": 1.0
+              },
+              "to": "qualify_beach_panic",
+              "actions": [
+                {
+                  "type": "EmitEvent",
+                  "event_name": "ev_start_enc_night_swim"
+                }
+              ]
+            },
+            {
+              "from": "qualify_beach_panic",
+              "event": "ev_boat_bash",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "enc_night_swim_complete"
+              },
+              "to": "qualify_scars",
+              "actions": [
+                {
+                  "type": "EmitEvent",
+                  "event_name": "ev_start_enc_beach_panic"
+                }
+              ]
+            },
+            {
+              "from": "qualify_scars",
+              "event": "ev_boat_bash",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "enc_beach_panic_complete"
+              },
+              "to": "qualify_pond",
+              "actions": [
+                {
+                  "type": "EmitEvent",
+                  "event_name": "ev_start_enc_scars"
+                }
+              ]
+            },
+            {
+              "from": "qualify_pond",
+              "event": "ev_boat_bash",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "enc_scars_complete"
+              },
+              "to": "qualify_raft",
+              "actions": [
+                {
+                  "type": "EmitEvent",
+                  "event_name": "ev_start_enc_pond_attack"
+                }
+              ]
+            },
+            {
+              "from": "qualify_raft",
+              "event": "ev_boat_bash",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "enc_pond_attack_complete"
+              },
+              "to": "all_done",
+              "actions": [
+                {
+                  "type": "EmitEvent",
+                  "event_name": "ev_start_enc_raft_attack"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "on_event": "ev_boat_bash",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "boat_hits",
+              "delta": 1.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_all_encounters_complete",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "all_encounters_complete",
+              "value": true
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": null
+    },
+    {
+      "id": "mode_enc_night_swim",
+      "name": "Night Swim",
+      "priority": 200,
+      "start_events": [
+        "ev_start_enc_night_swim"
+      ],
+      "stop_events": [
+        "ev_enc_night_swim_done",
+        "ev_enc_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_mode_enc_night_swim",
+          "duration_s": 45.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_enc_expired",
+          "reset_events": [
+            "ev_shot_wave_ramp",
+            "ev_shot_center_ramp"
+          ]
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 5000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_night_swim_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "NIGHT SWIM COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_night_swim_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 5000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_night_swim_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "NIGHT SWIM COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_night_swim_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 600000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "base_points": 650000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_encounter_pulse",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"NIGHT SWIM\", \"SHOOT LIT SHOTS THEN FIN\")"
+    },
+    {
+      "id": "mode_enc_beach_panic",
+      "name": "Beach Panic",
+      "priority": 200,
+      "start_events": [
+        "ev_start_enc_beach_panic"
+      ],
+      "stop_events": [
+        "ev_enc_beach_panic_done",
+        "ev_enc_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_mode_enc_beach_panic",
+          "duration_s": 45.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_enc_expired",
+          "reset_events": [
+            "ev_shot_wave_ramp",
+            "ev_shot_center_ramp"
+          ]
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 6000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_beach_panic_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BEACH PANIC COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_beach_panic_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 6000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_beach_panic_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BEACH PANIC COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_beach_panic_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 600000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "base_points": 650000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_encounter_pulse",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"BEACH PANIC\", \"SHOOT LIT SHOTS THEN FIN\")"
+    },
+    {
+      "id": "mode_enc_scars",
+      "name": "Scars",
+      "priority": 200,
+      "start_events": [
+        "ev_start_enc_scars"
+      ],
+      "stop_events": [
+        "ev_enc_scars_done",
+        "ev_enc_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_mode_enc_scars",
+          "duration_s": 45.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_enc_expired",
+          "reset_events": [
+            "ev_shot_wave_ramp",
+            "ev_shot_center_ramp"
+          ]
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 7500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_scars_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SCARS COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_scars_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 7500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_scars_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SCARS COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_scars_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 600000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "base_points": 650000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_encounter_pulse",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"SCARS\", \"SHOOT LIT SHOTS THEN FIN\")"
+    },
+    {
+      "id": "mode_enc_pond_attack",
+      "name": "Pond Attack",
+      "priority": 200,
+      "start_events": [
+        "ev_start_enc_pond_attack"
+      ],
+      "stop_events": [
+        "ev_enc_pond_attack_done",
+        "ev_enc_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_mode_enc_pond_attack",
+          "duration_s": 45.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_enc_expired",
+          "reset_events": [
+            "ev_shot_wave_ramp",
+            "ev_shot_center_ramp"
+          ]
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 8500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_pond_attack_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "POND ATTACK COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_pond_attack_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 8500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_pond_attack_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "POND ATTACK COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_pond_attack_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 600000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "base_points": 650000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_encounter_pulse",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"POND ATTACK\", \"SHOOT LIT SHOTS THEN FIN\")"
+    },
+    {
+      "id": "mode_enc_raft_attack",
+      "name": "Raft Attack",
+      "priority": 200,
+      "start_events": [
+        "ev_start_enc_raft_attack"
+      ],
+      "stop_events": [
+        "ev_enc_raft_attack_done",
+        "ev_enc_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_mode_enc_raft_attack",
+          "duration_s": 45.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_enc_expired",
+          "reset_events": [
+            "ev_shot_wave_ramp",
+            "ev_shot_center_ramp"
+          ]
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 10000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_raft_attack_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "RAFT ATTACK COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_raft_attack_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 10000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "encounter",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "machete",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "SetFlag",
+              "flag": "enc_raft_attack_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "encounters_completed",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "RAFT ATTACK COMPLETE",
+              "subtitle": "FIN JACKPOT +1X MACHETE",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_enc_raft_attack_done"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "MotorMoveTo",
+                "motor_id": "motor_chum_fin",
+                "target_pos": 0.2
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 350.0,
+                "intensity": 0.8
+              }
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 600000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "base_points": 650000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "encounter"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_encounter_pulse",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"RAFT ATTACK\", \"SHOOT LIT SHOTS THEN FIN\")"
+    },
+    {
+      "id": "mode_beaches",
+      "name": "Amity Beaches",
+      "priority": 120,
+      "start_events": [
+        "ev_ball_started",
+        "ev_start_beaches"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [
+        {
+          "id": "swimmers_rescued",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 15.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_all_swimmers_rescued"
+        },
+        {
+          "id": "beaches_closed",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 5.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_5th_beach_closed"
+        },
+        {
+          "id": "beach_swimmers_step",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_beach_closed"
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_tower_1",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "swimmers_rescued",
+              "delta": 1.0
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "beach_swimmers_step",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 100000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "beach"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_tower_2",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "swimmers_rescued",
+              "delta": 1.0
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "beach_swimmers_step",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 100000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "beach"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_tower_3",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "swimmers_rescued",
+              "delta": 1.0
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "beach_swimmers_step",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 100000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "beach"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_beach_closed",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetCounter",
+              "counter_id": "beach_swimmers_step",
+              "value": 0.0
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "beaches_closed",
+              "delta": 1.0
+            },
+            {
+              "type": "SetFlag",
+              "flag": "beach_1_closed",
+              "value": true
+            },
+            {
+              "type": "StartMode",
+              "mode_id": "mode_beach_hurryup"
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_tower_1",
+          "condition": {
+            "type": "All",
+            "conditions": [
+              {
+                "type": "CounterAtLeast",
+                "counter_id": "swimmers_rescued",
+                "value": 8.0
+              },
+              {
+                "type": "FlagUnset",
+                "flag": "beach_8_swimmers_eb"
+              }
+            ]
+          },
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "beach_8_swimmers_eb",
+              "value": true
+            },
+            {
+              "type": "AwardExtraBall",
+              "count": 1
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_5th_beach_closed",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "all_beaches_closed",
+              "value": true
+            },
+            {
+              "type": "StartMultiball",
+              "multiball_id": "mb_rescue_search"
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "RESCUE MULTIBALL",
+              "subtitle": "ALL 5 BEACHES CLOSED",
+              "duration_s": 3.0
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": null
+    },
+    {
+      "id": "mode_beach_hurryup",
+      "name": "Beach Close Hurry-Up",
+      "priority": 220,
+      "start_events": [
+        "ev_start_beach_hurryup"
+      ],
+      "stop_events": [
+        "ev_beach_hurryup_collected",
+        "ev_beach_hurryup_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_hurryup",
+          "duration_s": 20.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_beach_hurryup_expired",
+          "reset_events": []
+        }
+      ],
+      "counters": [
+        {
+          "id": "beach_hurryup_pts",
+          "initial": 3000000.0,
+          "min": 500000.0,
+          "max": 3000000.0,
+          "drain_per_sec": 125000.0,
+          "regen_per_sec": null,
+          "persist_per_player": false,
+          "on_zero_event": null,
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 2000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "hurry_up"
+              ]
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BEACH CLOSED!",
+              "subtitle": "HURRY-UP COLLECTED",
+              "duration_s": 2.0
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_beach_hurryup_collected"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": "banner(\"BEACH HURRY-UP\", \"SHOOT WAVE RAMP\")"
+    },
+    {
+      "id": "mode_bounty_hunts",
+      "name": "Bounty Hunts",
+      "priority": 160,
+      "start_events": [
+        "ev_ball_started",
+        "ev_start_bounties"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [
+        {
+          "id": "reel_spins",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": false,
+          "on_zero_event": null,
+          "on_max_event": "ev_bounty_qualified"
+        },
+        {
+          "id": "bounties_captured",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 5.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_all_bounties_captured"
+        }
+      ],
+      "state_machines": [
+        {
+          "id": "sm_bounty_tier",
+          "initial_state": "mako",
+          "states": [
+            "mako",
+            "thresher",
+            "hammerhead",
+            "tiger",
+            "great_white",
+            "done"
+          ],
+          "transitions": [
+            {
+              "from": "mako",
+              "event": "ev_bounty_qualified",
+              "condition": null,
+              "to": "thresher",
+              "actions": [
+                {
+                  "type": "SetCounter",
+                  "counter_id": "reel_spins",
+                  "value": 0.0
+                },
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_bounty_hunt"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_bounty_mako"
+                }
+              ]
+            },
+            {
+              "from": "thresher",
+              "event": "ev_bounty_qualified",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "bounty_mako_complete"
+              },
+              "to": "hammerhead",
+              "actions": [
+                {
+                  "type": "SetCounter",
+                  "counter_id": "reel_spins",
+                  "value": 0.0
+                },
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_bounty_hunt"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_bounty_thresher"
+                }
+              ]
+            },
+            {
+              "from": "hammerhead",
+              "event": "ev_bounty_qualified",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "bounty_thresher_complete"
+              },
+              "to": "tiger",
+              "actions": [
+                {
+                  "type": "SetCounter",
+                  "counter_id": "reel_spins",
+                  "value": 0.0
+                },
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_bounty_hunt"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_bounty_hammerhead"
+                }
+              ]
+            },
+            {
+              "from": "tiger",
+              "event": "ev_bounty_qualified",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "bounty_hammerhead_complete"
+              },
+              "to": "great_white",
+              "actions": [
+                {
+                  "type": "SetCounter",
+                  "counter_id": "reel_spins",
+                  "value": 0.0
+                },
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_bounty_hunt"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_bounty_tiger"
+                }
+              ]
+            },
+            {
+              "from": "great_white",
+              "event": "ev_bounty_qualified",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "bounty_tiger_complete"
+              },
+              "to": "done",
+              "actions": [
+                {
+                  "type": "SetCounter",
+                  "counter_id": "reel_spins",
+                  "value": 0.0
+                },
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_bounty_hunt"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_bounty_great_white"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "on_event": "ev_reel_spin",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "reel_spins",
+              "delta": 1.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_all_bounties_captured",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "all_bounties_captured",
+              "value": true
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": null
+    },
+    {
+      "id": "mode_bounty_mako",
+      "name": "Bounty: Mako",
+      "priority": 210,
+      "start_events": [
+        "ev_start_bounty_mako"
+      ],
+      "stop_events": [
+        "ev_bounty_mako_done",
+        "ev_bounty_mb_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [
+        {
+          "id": "shark_hp",
+          "initial": 100.0,
+          "min": 0.0,
+          "max": 100.0,
+          "drain_per_sec": null,
+          "regen_per_sec": 2.0,
+          "persist_per_player": false,
+          "on_zero_event": "ev_bounty_shark_captured",
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_center_ramp",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_gw_opto",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_bounty_shark_captured",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 8000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "SetFlag",
+              "flag": "bounty_mako_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "bounties_captured",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BOUNTY: MAKO CAPTURED",
+              "subtitle": "BOUNTY COLLECTED",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_bounty_mako_done"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [
+        {
+          "show_id": "show_bounty_hunt",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"BOUNTY: MAKO\", \"DRAIN SHARK HP TO CAPTURE\")"
+    },
+    {
+      "id": "mode_bounty_thresher",
+      "name": "Bounty: Thresher",
+      "priority": 210,
+      "start_events": [
+        "ev_start_bounty_thresher"
+      ],
+      "stop_events": [
+        "ev_bounty_thresher_done",
+        "ev_bounty_mb_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [
+        {
+          "id": "shark_hp",
+          "initial": 125.0,
+          "min": 0.0,
+          "max": 125.0,
+          "drain_per_sec": null,
+          "regen_per_sec": 2.5,
+          "persist_per_player": false,
+          "on_zero_event": "ev_bounty_shark_captured",
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_center_ramp",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_gw_opto",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_bounty_shark_captured",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 10000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "SetFlag",
+              "flag": "bounty_thresher_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "bounties_captured",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BOUNTY: THRESHER CAPTURED",
+              "subtitle": "BOUNTY COLLECTED",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_bounty_thresher_done"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [
+        {
+          "show_id": "show_bounty_hunt",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"BOUNTY: THRESHER\", \"DRAIN SHARK HP TO CAPTURE\")"
+    },
+    {
+      "id": "mode_bounty_hammerhead",
+      "name": "Bounty: Hammerhead",
+      "priority": 210,
+      "start_events": [
+        "ev_start_bounty_hammerhead"
+      ],
+      "stop_events": [
+        "ev_bounty_hammerhead_done",
+        "ev_bounty_mb_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [
+        {
+          "id": "shark_hp",
+          "initial": 150.0,
+          "min": 0.0,
+          "max": 150.0,
+          "drain_per_sec": null,
+          "regen_per_sec": 3.0,
+          "persist_per_player": false,
+          "on_zero_event": "ev_bounty_shark_captured",
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_center_ramp",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_gw_opto",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_bounty_shark_captured",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 12000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "SetFlag",
+              "flag": "bounty_hammerhead_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "bounties_captured",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BOUNTY: HAMMERHEAD CAPTURED",
+              "subtitle": "BOUNTY COLLECTED",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_bounty_hammerhead_done"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [
+        {
+          "show_id": "show_bounty_hunt",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"BOUNTY: HAMMERHEAD\", \"DRAIN SHARK HP TO CAPTURE\")"
+    },
+    {
+      "id": "mode_bounty_tiger",
+      "name": "Bounty: Tiger",
+      "priority": 210,
+      "start_events": [
+        "ev_start_bounty_tiger"
+      ],
+      "stop_events": [
+        "ev_bounty_tiger_done",
+        "ev_bounty_mb_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [
+        {
+          "id": "shark_hp",
+          "initial": 175.0,
+          "min": 0.0,
+          "max": 175.0,
+          "drain_per_sec": null,
+          "regen_per_sec": 3.5,
+          "persist_per_player": false,
+          "on_zero_event": "ev_bounty_shark_captured",
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_center_ramp",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_gw_opto",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_bounty_shark_captured",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 15000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "SetFlag",
+              "flag": "bounty_tiger_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "bounties_captured",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BOUNTY: TIGER CAPTURED",
+              "subtitle": "BOUNTY COLLECTED",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_bounty_tiger_done"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [
+        {
+          "show_id": "show_bounty_hunt",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"BOUNTY: TIGER\", \"DRAIN SHARK HP TO CAPTURE\")"
+    },
+    {
+      "id": "mode_bounty_great_white",
+      "name": "Bounty: Great White",
+      "priority": 210,
+      "start_events": [
+        "ev_start_bounty_great_white"
+      ],
+      "stop_events": [
+        "ev_bounty_gw_done",
+        "ev_bounty_mb_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [
+        {
+          "id": "shark_hp",
+          "initial": 200.0,
+          "min": 0.0,
+          "max": 200.0,
+          "drain_per_sec": null,
+          "regen_per_sec": 4.0,
+          "persist_per_player": false,
+          "on_zero_event": "ev_bounty_shark_captured",
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_center_ramp",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_harpoon_shot",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_gw_opto",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "shark_hp",
+              "delta": -25.0
+            },
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_bounty_shark_captured",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 25000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "bounty",
+                "jackpot"
+              ]
+            },
+            {
+              "type": "SetFlag",
+              "flag": "bounty_gw_complete",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "bounties_captured",
+              "delta": 1.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "BOUNTY: GREAT WHITE CAPTURED",
+              "subtitle": "BOUNTY COLLECTED",
+              "duration_s": 2.5
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_bounty_gw_done"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [
+        {
+          "show_id": "show_bounty_hunt",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"BOUNTY: GREAT WHITE\", \"DRAIN SHARK HP TO CAPTURE\")"
+    },
+    {
+      "id": "mode_jaws_multiball_prog",
+      "name": "Jaws Multiball Progress",
+      "priority": 140,
+      "start_events": [
+        "ev_ball_started",
+        "ev_start_jaws_prog"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [
+        {
+          "id": "chum_hits",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 2.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_chum_line_lit"
+        },
+        {
+          "id": "barrels_attached",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_3_barrels_attached"
+        },
+        {
+          "id": "jaws_mb_level",
+          "initial": 1.0,
+          "min": 1.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [
+        {
+          "id": "sm_jaws_mb_stage",
+          "initial_state": "chum_water",
+          "states": [
+            "chum_water",
+            "fin_raised",
+            "barrels_ready",
+            "mb_lit",
+            "mb_running"
+          ],
+          "transitions": [
+            {
+              "from": "chum_water",
+              "event": "ev_chum_line_lit",
+              "condition": null,
+              "to": "fin_raised",
+              "actions": [
+                {
+                  "type": "DisplayBanner",
+                  "title": "CHUM LINE LIT",
+                  "subtitle": "SHOOT RAISED SHARK FIN",
+                  "duration_s": 2.0
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "MotorMoveTo",
+                    "motor_id": "motor_chum_fin",
+                    "target_pos": 0.9
+                  }
+                }
+              ]
+            },
+            {
+              "from": "fin_raised",
+              "event": "ev_3_barrels_attached",
+              "condition": null,
+              "to": "mb_lit",
+              "actions": [
+                {
+                  "type": "SetFlag",
+                  "flag": "jaws_mb_lit",
+                  "value": true
+                },
+                {
+                  "type": "DisplayBanner",
+                  "title": "3 BARRELS ATTACHED",
+                  "subtitle": "FEED INLANE FOR JAWS MB",
+                  "duration_s": 2.5
+                }
+              ]
+            },
+            {
+              "from": "mb_lit",
+              "event": "ev_inlane_l",
+              "condition": {
+                "type": "CounterAtMost",
+                "counter_id": "jaws_mb_level",
+                "value": 1.0
+              },
+              "to": "mb_running",
+              "actions": [
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_jaws_1"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_jaws_multiball"
+                },
+                {
+                  "type": "SetFlag",
+                  "flag": "jaws_mb_1_played",
+                  "value": true
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "MotorMoveTo",
+                    "motor_id": "motor_popup_shark",
+                    "target_pos": 1.0
+                  }
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "DropPostSet",
+                    "mechanism_id": "post_inlane_l",
+                    "up": false
+                  }
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "DropPostSet",
+                    "mechanism_id": "post_inlane_r",
+                    "up": false
+                  }
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "jaws_mb_level",
+                  "delta": 1.0
+                }
+              ]
+            },
+            {
+              "from": "mb_lit",
+              "event": "ev_inlane_r",
+              "condition": {
+                "type": "CounterAtMost",
+                "counter_id": "jaws_mb_level",
+                "value": 1.0
+              },
+              "to": "mb_running",
+              "actions": [
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_jaws_1"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_jaws_multiball"
+                },
+                {
+                  "type": "SetFlag",
+                  "flag": "jaws_mb_1_played",
+                  "value": true
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "MotorMoveTo",
+                    "motor_id": "motor_popup_shark",
+                    "target_pos": 1.0
+                  }
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "DropPostSet",
+                    "mechanism_id": "post_inlane_l",
+                    "up": false
+                  }
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "DropPostSet",
+                    "mechanism_id": "post_inlane_r",
+                    "up": false
+                  }
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "jaws_mb_level",
+                  "delta": 1.0
+                }
+              ]
+            },
+            {
+              "from": "mb_lit",
+              "event": "ev_inlane_l",
+              "condition": {
+                "type": "All",
+                "conditions": [
+                  {
+                    "type": "CounterAtLeast",
+                    "counter_id": "jaws_mb_level",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "CounterAtMost",
+                    "counter_id": "jaws_mb_level",
+                    "value": 2.0
+                  }
+                ]
+              },
+              "to": "mb_running",
+              "actions": [
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_jaws_2"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_jaws_multiball"
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "jaws_mb_level",
+                  "delta": 1.0
+                }
+              ]
+            },
+            {
+              "from": "mb_lit",
+              "event": "ev_inlane_l",
+              "condition": {
+                "type": "CounterAtLeast",
+                "counter_id": "jaws_mb_level",
+                "value": 3.0
+              },
+              "to": "mb_running",
+              "actions": [
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_jaws_3"
+                },
+                {
+                  "type": "StartMode",
+                  "mode_id": "mode_jaws_multiball"
+                }
+              ]
+            },
+            {
+              "from": "mb_running",
+              "event": "ev_jaws_mb_ended",
+              "condition": null,
+              "to": "chum_water",
+              "actions": [
+                {
+                  "type": "SetCounter",
+                  "counter_id": "chum_hits",
+                  "value": 0.0
+                },
+                {
+                  "type": "SetCounter",
+                  "counter_id": "barrels_attached",
+                  "value": 0.0
+                },
+                {
+                  "type": "SetFlag",
+                  "flag": "jaws_mb_lit",
+                  "value": false
+                },
+                {
+                  "type": "Hardware",
+                  "command": {
+                    "type": "MotorMoveTo",
+                    "motor_id": "motor_popup_shark",
+                    "target_pos": 0.0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "on_event": "ev_chum_bucket",
+          "condition": {
+            "type": "StateIs",
+            "mode_id": "mode_jaws_multiball_prog",
+            "machine_id": "sm_jaws_mb_stage",
+            "state": "chum_water"
+          },
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "chum_hits",
+              "delta": 1.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_hit",
+          "condition": {
+            "type": "StateIs",
+            "mode_id": "mode_jaws_multiball_prog",
+            "machine_id": "sm_jaws_mb_stage",
+            "state": "fin_raised"
+          },
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "barrels_attached",
+              "delta": 1.0
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "DropPostSet",
+                "mechanism_id": "post_inlane_l",
+                "up": true
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "DropPostSet",
+                "mechanism_id": "post_inlane_r",
+                "up": true
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "condition": {
+            "type": "StateIs",
+            "mode_id": "mode_jaws_multiball_prog",
+            "machine_id": "sm_jaws_mb_stage",
+            "state": "fin_raised"
+          },
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "barrels_attached",
+              "delta": 1.0
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "DropPostSet",
+                "mechanism_id": "post_inlane_l",
+                "up": true
+              }
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "DropPostSet",
+                "mechanism_id": "post_inlane_r",
+                "up": true
+              }
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": null
+    },
+    {
+      "id": "mode_jaws_multiball",
+      "name": "Jaws Multiball",
+      "priority": 260,
+      "start_events": [
+        "ev_start_jaws_multiball"
+      ],
+      "stop_events": [
+        "ev_jaws_mb_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [
+        "ev_start_enc_night_swim"
+      ],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 3500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "super_jackpot"
+              ]
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SHARK SUPER JACKPOT!",
+              "subtitle": "3,500,000 X MACHETE",
+              "duration_s": 2.5
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 1500000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "jackpot"
+              ]
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "FIN JACKPOT!",
+              "subtitle": "1,500,000 X MACHETE",
+              "duration_s": 2.0
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 1000000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "jackpot"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 1000000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "jackpot"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 800000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "jackpot"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_jaws_multiball",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"JAWS MULTIBALL\", \"HIT SHARK & RAMPS FOR JACKPOTS\")"
+    },
+    {
+      "id": "mode_fish_finder",
+      "name": "Fish Finder",
+      "priority": 130,
+      "start_events": [
+        "ev_ball_started",
+        "ev_start_fish_finder"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [
+        {
+          "id": "left_bank_hits",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": false,
+          "on_zero_event": null,
+          "on_max_event": "ev_left_bank_cleared"
+        },
+        {
+          "id": "fish_finder_awards",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 5.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_fish_finder_5_complete"
+        }
+      ],
+      "state_machines": [
+        {
+          "id": "sm_fish_finder_award",
+          "initial_state": "award_1",
+          "states": [
+            "award_1",
+            "award_2",
+            "award_3",
+            "award_4",
+            "award_5",
+            "done"
+          ],
+          "transitions": [
+            {
+              "from": "award_1",
+              "event": "ev_mini_lane",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "fish_finder_qualified"
+              },
+              "to": "award_2",
+              "actions": [
+                {
+                  "type": "SetFlag",
+                  "flag": "fish_finder_qualified",
+                  "value": false
+                },
+                {
+                  "type": "SetFlag",
+                  "flag": "fish_finder_1_awarded",
+                  "value": true
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "fish_finder_awards",
+                  "delta": 1.0
+                },
+                {
+                  "type": "AddScore",
+                  "points": 1000000,
+                  "multiplier_ids": [
+                    "machete"
+                  ],
+                  "tags": [
+                    "fish_finder"
+                  ]
+                },
+                {
+                  "type": "DisplayBanner",
+                  "title": "FISH FINDER 1/5",
+                  "subtitle": "SUPER BUOYS LIT",
+                  "duration_s": 2.0
+                }
+              ]
+            },
+            {
+              "from": "award_2",
+              "event": "ev_mini_lane",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "fish_finder_qualified"
+              },
+              "to": "award_3",
+              "actions": [
+                {
+                  "type": "SetFlag",
+                  "flag": "fish_finder_qualified",
+                  "value": false
+                },
+                {
+                  "type": "SetFlag",
+                  "flag": "life_ring_lit",
+                  "value": true
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "fish_finder_awards",
+                  "delta": 1.0
+                },
+                {
+                  "type": "AddScore",
+                  "points": 1500000,
+                  "multiplier_ids": [
+                    "machete"
+                  ],
+                  "tags": [
+                    "fish_finder"
+                  ]
+                },
+                {
+                  "type": "DisplayBanner",
+                  "title": "FISH FINDER 2/5",
+                  "subtitle": "SUPER LIFE RING",
+                  "duration_s": 2.0
+                }
+              ]
+            },
+            {
+              "from": "award_3",
+              "event": "ev_mini_lane",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "fish_finder_qualified"
+              },
+              "to": "award_4",
+              "actions": [
+                {
+                  "type": "SetFlag",
+                  "flag": "fish_finder_qualified",
+                  "value": false
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "fish_finder_awards",
+                  "delta": 1.0
+                },
+                {
+                  "type": "AddScore",
+                  "points": 2000000,
+                  "multiplier_ids": [
+                    "machete"
+                  ],
+                  "tags": [
+                    "fish_finder"
+                  ]
+                },
+                {
+                  "type": "DisplayBanner",
+                  "title": "FISH FINDER 3/5",
+                  "subtitle": "CAST 'N' CATCH",
+                  "duration_s": 2.0
+                }
+              ]
+            },
+            {
+              "from": "award_4",
+              "event": "ev_mini_lane",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "fish_finder_qualified"
+              },
+              "to": "award_5",
+              "actions": [
+                {
+                  "type": "SetFlag",
+                  "flag": "fish_finder_qualified",
+                  "value": false
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "fish_finder_awards",
+                  "delta": 1.0
+                },
+                {
+                  "type": "AddScore",
+                  "points": 2500000,
+                  "multiplier_ids": [
+                    "machete"
+                  ],
+                  "tags": [
+                    "fish_finder"
+                  ]
+                },
+                {
+                  "type": "StartVideoMode",
+                  "video_mode_id": "vm_shark_hunter"
+                }
+              ]
+            },
+            {
+              "from": "award_5",
+              "event": "ev_mini_lane",
+              "condition": {
+                "type": "FlagSet",
+                "flag": "fish_finder_qualified"
+              },
+              "to": "done",
+              "actions": [
+                {
+                  "type": "SetFlag",
+                  "flag": "fish_finder_qualified",
+                  "value": false
+                },
+                {
+                  "type": "AddCounter",
+                  "counter_id": "fish_finder_awards",
+                  "delta": 1.0
+                },
+                {
+                  "type": "AddScore",
+                  "points": 3000000,
+                  "multiplier_ids": [
+                    "machete"
+                  ],
+                  "tags": [
+                    "fish_finder"
+                  ]
+                },
+                {
+                  "type": "StartMultiball",
+                  "multiball_id": "mb_night_search"
+                },
+                {
+                  "type": "DisplayBanner",
+                  "title": "FISH FINDER 5/5",
+                  "subtitle": "NIGHT SEARCH MULTIBALL",
+                  "duration_s": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "on_event": "ev_left_bank_1",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "left_bank_hits",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 75000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": []
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_left_bank_2",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "left_bank_hits",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 75000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": []
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_left_bank_3",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "left_bank_hits",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 75000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": []
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_left_bank_cleared",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetCounter",
+              "counter_id": "left_bank_hits",
+              "value": 0.0
+            },
+            {
+              "type": "SetFlag",
+              "flag": "fish_finder_qualified",
+              "value": true
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "FISH FINDER LIT",
+              "subtitle": "SHOOT MINI-FLIPPER LANE",
+              "duration_s": 2.0
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "DropTargetReset",
+                "bank_id": "bank_left_3",
+                "target_ids": []
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_fish_finder_5_complete",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "fish_finder_5_complete",
+              "value": true
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": null
+    },
+    {
+      "id": "mode_quickshot",
+      "name": "Quickshot",
+      "priority": 240,
+      "start_events": [
+        "ev_mini_lane",
+        "ev_start_quickshot"
+      ],
+      "stop_events": [
+        "ev_quickshot_complete",
+        "ev_quickshot_timeout",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [
+        {
+          "id": "t_quickshot",
+          "duration_s": 6.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_quickshot_timeout",
+          "reset_events": []
+        }
+      ],
+      "counters": [
+        {
+          "id": "quickshot_count",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 99.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_fin_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "quickshot_scored",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "quickshot_count",
+              "delta": 1.0
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "quickshot",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "QUICKSHOT!",
+              "subtitle": "MULTIPLIER INCREASED",
+              "duration_s": 2.0
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_quickshot_complete"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 250.0,
+                "intensity": 0.7
+              }
+            }
+          ],
+          "consume_event": true
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "quickshot_scored",
+              "value": true
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "quickshot_count",
+              "delta": 1.0
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "quickshot",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "QUICKSHOT!",
+              "subtitle": "MULTIPLIER INCREASED",
+              "duration_s": 2.0
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_quickshot_complete"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "ShakerPulse",
+                "duration_ms": 250.0,
+                "intensity": 0.7
+              }
+            }
+          ],
+          "consume_event": true
+        },
+        {
+          "on_event": "ev_quickshot_timeout",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetMultiplier",
+              "multiplier_id": "quickshot",
+              "value": 1.0
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_fin_hit",
+          "base_points": 3000000,
+          "multiplier_ids": [
+            "quickshot"
+          ],
+          "counter_bonus_id": "swimmers_rescued",
+          "counter_bonus_points": 200000,
+          "tags": [
+            "quickshot"
+          ]
+        },
+        {
+          "on_event": "ev_fin_drop",
+          "base_points": 3000000,
+          "multiplier_ids": [
+            "quickshot"
+          ],
+          "counter_bonus_id": "swimmers_rescued",
+          "counter_bonus_points": 200000,
+          "tags": [
+            "quickshot"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_quickshot",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"QUICKSHOT LIT!\", \"SHOOT FIN IN 6 SECONDS\")"
+    },
+    {
+      "id": "mode_fliplock_mb",
+      "name": "Flip-Lock Hold Bonus",
+      "priority": 180,
+      "start_events": [
+        "ev_start_fliplock_mb"
+      ],
+      "stop_events": [
+        "ev_fliplock_released",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_fliplock",
+          "duration_s": 20.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_fliplock_released",
+          "reset_events": []
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [],
+      "scoring": [
+        {
+          "on_event": "ev_harpoon_shot",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "fliplock"
+          ]
+        },
+        {
+          "on_event": "ev_left_bank_1",
+          "base_points": 350000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "fliplock"
+          ]
+        }
+      ],
+      "light_shows": [],
+      "script": "banner(\"FLIP-LOCK ACTIVE\", \"20S MINI-FLIPPER HOLD\")"
+    },
+    {
+      "id": "mode_orca",
+      "name": "Orca Upper Deck",
+      "priority": 170,
+      "start_events": [
+        "ev_shot_quints_ramp",
+        "ev_orca_wheel_spin",
+        "ev_lookout_tower",
+        "ev_start_orca"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [
+        {
+          "id": "orca_wheel_spins",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 10.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_wheel_award"
+        },
+        {
+          "id": "orca_tower_shots",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 8.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": "ev_orca_8th_tower_say_ah"
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_orca_wheel_spin",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "orca_wheel_spins",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 250000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "orca"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_wheel_award",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetCounter",
+              "counter_id": "orca_wheel_spins",
+              "value": 0.0
+            },
+            {
+              "type": "AddScore",
+              "points": 2000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "orca"
+              ]
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "WHEEL AWARD",
+              "subtitle": "2,000,000 X MACHETE",
+              "duration_s": 2.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_orca_radio",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 750000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "orca"
+              ]
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "bonus_mult",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "ORCA RADIO",
+              "subtitle": "+1X BONUS MULTIPLIER",
+              "duration_s": 2.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_lookout_tower",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "orca_tower_shots",
+              "delta": 1.0
+            },
+            {
+              "type": "AddScore",
+              "points": 1000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "orca"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_quint_combo",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "quint_combo_scored",
+              "value": true
+            },
+            {
+              "type": "AddScore",
+              "points": 3000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "orca",
+                "combo"
+              ]
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "QUINT COMBO!",
+              "subtitle": "3,000,000 X MACHETE",
+              "duration_s": 2.5
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_orca_8th_tower_say_ah",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AwardExtraBall",
+              "count": 1
+            },
+            {
+              "type": "SetFlag",
+              "flag": "orca_8th_tower_complete",
+              "value": true
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": null
+    },
+    {
+      "id": "mode_wizard_4th_july",
+      "name": "4th Of July",
+      "priority": 310,
+      "start_events": [
+        "ev_wiz_4th_july_unlocked",
+        "ev_start_wizard_4th_july"
+      ],
+      "stop_events": [
+        "ev_wiz_4th_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_4th",
+          "duration_s": 45.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_wiz_4th_ended",
+          "reset_events": []
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_wiz_4th_ended",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "wiz_4th_played",
+              "value": true
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 2500000,
+          "multiplier_ids": [],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "wizard"
+          ]
+        },
+        {
+          "on_event": "ev_shot_center_ramp",
+          "base_points": 2500000,
+          "multiplier_ids": [],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "wizard"
+          ]
+        },
+        {
+          "on_event": "ev_shot_quints_ramp",
+          "base_points": 3000000,
+          "multiplier_ids": [],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "wizard"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_wizard_fireworks",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"4TH OF JULY\", \"WIZARD MULTIBALL\")"
+    },
+    {
+      "id": "mode_wizard_gw_mb",
+      "name": "Great White Multiball",
+      "priority": 320,
+      "start_events": [
+        "ev_wiz_gw_mb_unlocked",
+        "ev_start_wizard_gw_mb"
+      ],
+      "stop_events": [
+        "ev_wiz_gw_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 8000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "wizard",
+                "super_jackpot"
+              ]
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_gw_opto",
+          "base_points": 4000000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "wizard"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_jaws_multiball",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"GREAT WHITE MULTIBALL\", \"5-BALL SHARK HUNT\")"
+    },
+    {
+      "id": "mode_wizard_scc",
+      "name": "Super Cast 'n' Catch",
+      "priority": 330,
+      "start_events": [
+        "ev_wiz_scc_unlocked",
+        "ev_start_wizard_scc"
+      ],
+      "stop_events": [
+        "ev_wiz_scc_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_lookout_tower",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 6000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "wizard",
+                "jackpot"
+              ]
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 10000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "wizard",
+                "super_jackpot"
+              ]
+            },
+            {
+              "type": "SetFlag",
+              "flag": "wiz_scc_unlocked",
+              "value": true
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [],
+      "light_shows": [
+        {
+          "show_id": "show_wizard_fireworks",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"SUPER CAST N CATCH\", \"4-BALL WIZARD FRENZY\"); flag(\"wiz_scc_unlocked\", true)"
+    },
+    {
+      "id": "mode_wizard_say_ah",
+      "name": "Say Ah!",
+      "priority": 340,
+      "start_events": [
+        "ev_wiz_say_ah_unlocked",
+        "ev_start_wizard_say_ah"
+      ],
+      "stop_events": [
+        "ev_wiz_say_ah_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 12000000,
+              "multiplier_ids": [
+                "machete"
+              ],
+              "tags": [
+                "wizard",
+                "super_jackpot"
+              ]
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_lookout_tower",
+          "base_points": 5000000,
+          "multiplier_ids": [
+            "machete"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "wizard"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_jaws_multiball",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"SAY AH!\", \"ORCA + POP-UP SHARK WIZARD\")"
+    },
+    {
+      "id": "mode_wizard_final",
+      "name": "Smile, You Son of A...",
+      "priority": 400,
+      "start_events": [
+        "ev_wiz_final_unlocked",
+        "ev_start_wizard_final"
+      ],
+      "stop_events": [
+        "ev_wiz_final_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [
+        "ev_start_enc_night_swim",
+        "ev_start_bounty_mako"
+      ],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_popup_shark_hit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 50000000,
+              "multiplier_ids": [],
+              "tags": [
+                "wizard",
+                "super_jackpot"
+              ]
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SMILE, YOU SON OF A...",
+              "subtitle": "50,000,000 SUPER JACKPOT!",
+              "duration_s": 3.0
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_lookout_tower",
+          "base_points": 20000000,
+          "multiplier_ids": [],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "wizard"
+          ]
+        },
+        {
+          "on_event": "ev_shot_wave_ramp",
+          "base_points": 15000000,
+          "multiplier_ids": [],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "wizard"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_wizard_fireworks",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"FINAL WIZARD\", \"6-BALL SHOWDOWN\")"
+    }
+  ],
+  "light_shows": [
+    {
+      "id": "show_amity_gi",
+      "duration_s": 2.0,
+      "looping": true,
+      "priority": 10,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_gi_lower_l",
+              "color": [
+                0.85,
+                0.94,
+                1.0
+              ],
+              "intensity": 0.85,
+              "fade_ms": 200.0
+            },
+            {
+              "lamp_id": "lamp_gi_lower_r",
+              "color": [
+                0.85,
+                0.94,
+                1.0
+              ],
+              "intensity": 0.85,
+              "fade_ms": 200.0
+            }
+          ]
+        },
+        {
+          "time_s": 1.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_gi_orca",
+              "color": [
+                1.0,
+                0.9,
+                0.72
+              ],
+              "intensity": 0.95,
+              "fade_ms": 200.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_skill_shot",
+      "duration_s": 0.8,
+      "looping": false,
+      "priority": 70,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_top_lane_1",
+              "color": [
+                1.0,
+                0.85,
+                0.2
+              ],
+              "intensity": 1.4,
+              "fade_ms": 20.0
+            },
+            {
+              "lamp_id": "lamp_top_lane_2",
+              "color": [
+                1.0,
+                0.85,
+                0.2
+              ],
+              "intensity": 1.4,
+              "fade_ms": 20.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_quickshot",
+      "duration_s": 0.6,
+      "looping": true,
+      "priority": 75,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_quickshot_fin",
+              "color": [
+                1.0,
+                0.2,
+                0.1
+              ],
+              "intensity": 1.5,
+              "fade_ms": 20.0
+            },
+            {
+              "lamp_id": "lamp_flash_fin",
+              "color": [
+                1.0,
+                0.15,
+                0.1
+              ],
+              "intensity": 1.5,
+              "fade_ms": 20.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.3,
+          "lamps": [
+            {
+              "lamp_id": "lamp_quickshot_fin",
+              "color": [
+                1.0,
+                0.2,
+                0.1
+              ],
+              "intensity": 0.2,
+              "fade_ms": 20.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_encounter_pulse",
+      "duration_s": 1.0,
+      "looping": true,
+      "priority": 60,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_arrow_wave",
+              "color": [
+                0.15,
+                0.85,
+                1.0
+              ],
+              "intensity": 1.2,
+              "fade_ms": 50.0
+            },
+            {
+              "lamp_id": "lamp_arrow_center",
+              "color": [
+                0.15,
+                0.85,
+                1.0
+              ],
+              "intensity": 1.2,
+              "fade_ms": 50.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.5,
+          "lamps": [
+            {
+              "lamp_id": "lamp_fin_lit",
+              "color": [
+                1.0,
+                0.25,
+                0.15
+              ],
+              "intensity": 1.4,
+              "fade_ms": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_bounty_hunt",
+      "duration_s": 0.9,
+      "looping": true,
+      "priority": 65,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_arrow_reel",
+              "color": [
+                1.0,
+                0.75,
+                0.15
+              ],
+              "intensity": 1.3,
+              "fade_ms": 30.0
+            },
+            {
+              "lamp_id": "lamp_arrow_gw_opto",
+              "color": [
+                1.0,
+                0.15,
+                0.15
+              ],
+              "intensity": 1.3,
+              "fade_ms": 30.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.45,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_boat",
+              "color": [
+                1.0,
+                0.25,
+                0.1
+              ],
+              "intensity": 1.2,
+              "fade_ms": 30.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_jaws_multiball",
+      "duration_s": 0.8,
+      "looping": true,
+      "priority": 90,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_boat",
+              "color": [
+                1.0,
+                0.2,
+                0.1
+              ],
+              "intensity": 1.6,
+              "fade_ms": 15.0
+            },
+            {
+              "lamp_id": "lamp_barrel_1",
+              "color": [
+                1.0,
+                0.8,
+                0.1
+              ],
+              "intensity": 1.4,
+              "fade_ms": 15.0
+            },
+            {
+              "lamp_id": "lamp_barrel_2",
+              "color": [
+                1.0,
+                0.8,
+                0.1
+              ],
+              "intensity": 1.4,
+              "fade_ms": 15.0
+            },
+            {
+              "lamp_id": "lamp_barrel_3",
+              "color": [
+                1.0,
+                0.8,
+                0.1
+              ],
+              "intensity": 1.4,
+              "fade_ms": 15.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.4,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_fin",
+              "color": [
+                1.0,
+                0.15,
+                0.1
+              ],
+              "intensity": 1.6,
+              "fade_ms": 15.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_wizard_fireworks",
+      "duration_s": 0.6,
+      "looping": true,
+      "priority": 100,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_quints",
+              "color": [
+                1.0,
+                0.25,
+                0.25
+              ],
+              "intensity": 1.8,
+              "fade_ms": 10.0
+            },
+            {
+              "lamp_id": "lamp_flash_orca",
+              "color": [
+                0.25,
+                0.65,
+                1.0
+              ],
+              "intensity": 1.8,
+              "fade_ms": 10.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.3,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_boat",
+              "color": [
+                1.0,
+                0.95,
+                0.85
+              ],
+              "intensity": 1.8,
+              "fade_ms": 10.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "multiballs": [
+    {
+      "id": "mb_jaws_1",
+      "name": "Jaws Multiball 1",
+      "start_events": [
+        "ev_start_jaws_mb_1"
+      ],
+      "ball_count": 3,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [
+        "ev_jaws_add_ball"
+      ],
+      "end_at_ball_count": 1,
+      "end_event": "ev_jaws_mb_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_jaws_2",
+      "name": "Jaws Multiball 2",
+      "start_events": [
+        "ev_start_jaws_mb_2"
+      ],
+      "ball_count": 4,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [
+        "ev_jaws_add_ball"
+      ],
+      "end_at_ball_count": 1,
+      "end_event": "ev_jaws_mb_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_jaws_3",
+      "name": "Jaws Multiball 3",
+      "start_events": [
+        "ev_start_jaws_mb_3"
+      ],
+      "ball_count": 5,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [
+        "ev_jaws_add_ball"
+      ],
+      "end_at_ball_count": 1,
+      "end_event": "ev_jaws_mb_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_rescue_search",
+      "name": "Rescue Search Multiball",
+      "start_events": [
+        "ev_start_rescue_mb"
+      ],
+      "ball_count": 3,
+      "ball_save_s": 12.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_rescue_mb_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_bounty_hunt",
+      "name": "Bounty Hunt Multiball",
+      "start_events": [
+        "ev_start_bounty_mb"
+      ],
+      "ball_count": 2,
+      "ball_save_s": 12.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_bounty_mb_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_night_search",
+      "name": "Night Search Multiball",
+      "start_events": [
+        "ev_start_night_search"
+      ],
+      "ball_count": 3,
+      "ball_save_s": 12.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_night_search_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_wiz_4th",
+      "name": "4th Of July Multiball",
+      "start_events": [
+        "ev_wiz_4th_july_unlocked"
+      ],
+      "ball_count": 4,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_wiz_4th_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_wiz_gw",
+      "name": "Great White Multiball",
+      "start_events": [
+        "ev_wiz_gw_mb_unlocked"
+      ],
+      "ball_count": 5,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_wiz_gw_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_wiz_scc",
+      "name": "Super Cast 'n' Catch",
+      "start_events": [
+        "ev_wiz_scc_unlocked"
+      ],
+      "ball_count": 4,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_wiz_scc_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_wiz_say_ah",
+      "name": "Say Ah! Multiball",
+      "start_events": [
+        "ev_wiz_say_ah_unlocked"
+      ],
+      "ball_count": 4,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_wiz_say_ah_ended",
+      "auto_launch_delay_ms": 400.0
+    },
+    {
+      "id": "mb_wiz_final",
+      "name": "Smile, You Son of A...",
+      "start_events": [
+        "ev_wiz_final_unlocked"
+      ],
+      "ball_count": 6,
+      "ball_save_s": 25.0,
+      "add_a_ball_events": [],
+      "end_at_ball_count": 1,
+      "end_event": "ev_wiz_final_ended",
+      "auto_launch_delay_ms": 350.0
+    }
+  ],
+  "flip_lock": {
+    "enabled": true,
+    "mechanism_id": "flip_mini_r",
+    "trigger_input": "ActionButton",
+    "max_hold_s": 20.0,
+    "cooldown_s": 3.0,
+    "require_ball_in_zone": false,
+    "active_event": "ev_fliplock_active",
+    "release_event": "ev_fliplock_released"
+  },
+  "video_modes": [
+    {
+      "id": "vm_shark_hunter",
+      "title": "SHARK HUNTER",
+      "start_events": [
+        "ev_start_shark_hunter"
+      ],
+      "duration_s": 22.0,
+      "lanes_or_width": 5,
+      "points_per_hit": 250000,
+      "completion_bonus": 2500000,
+      "pause_physical_coils": true,
+      "end_event": "ev_shark_hunter_done"
+    }
+  ],
+  "wizard_requirements": [
+    {
+      "id": "wiz_4th_of_july",
+      "name": "4th of July",
+      "required_events_or_flags": [
+        "all_encounters_complete",
+        "all_beaches_closed"
+      ],
+      "min_completions": {},
+      "unlock_event": "ev_wiz_4th_july_unlocked",
+      "mode_id": "mode_wizard_4th_july"
+    },
+    {
+      "id": "wiz_great_white_mb",
+      "name": "Great White Multiball",
+      "required_events_or_flags": [
+        "all_bounties_captured"
+      ],
+      "min_completions": {},
+      "unlock_event": "ev_wiz_gw_mb_unlocked",
+      "mode_id": "mode_wizard_gw_mb"
+    },
+    {
+      "id": "wiz_super_cast_n_catch",
+      "name": "Super Cast 'n' Catch",
+      "required_events_or_flags": [
+        "fish_finder_5_complete"
+      ],
+      "min_completions": {},
+      "unlock_event": "ev_wiz_scc_unlocked",
+      "mode_id": "mode_wizard_scc"
+    },
+    {
+      "id": "wiz_say_ah",
+      "name": "Say Ah!",
+      "required_events_or_flags": [
+        "orca_8th_tower_complete"
+      ],
+      "min_completions": {},
+      "unlock_event": "ev_wiz_say_ah_unlocked",
+      "mode_id": "mode_wizard_say_ah"
+    },
+    {
+      "id": "wiz_smile_final",
+      "name": "Smile, You Son of A...",
+      "required_events_or_flags": [
+        "wiz_4th_played",
+        "bounty_gw_complete",
+        "wiz_scc_unlocked",
+        "orca_8th_tower_complete"
+      ],
+      "min_completions": {},
+      "unlock_event": "ev_wiz_final_unlocked",
+      "mode_id": "mode_wizard_final"
+    }
+  ],
+  "workshop_drills": [
+    {
+      "id": "drill_cradle",
+      "name": "Flipper Cradle",
+      "technique": "Cradle",
+      "description": "Hold the left flipper raised and trap the rolling inlane ball cleanly at the base.",
+      "ball_spawn_pos": [
+        0.066,
+        0.31,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.145,
+        0.13,
+        0.0
+      ],
+      "target_zone_max": [
+        0.2,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.06,
+      "required_hold_s": 1.5,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_dead_flip",
+      "name": "Dead Flip",
+      "technique": "DeadFlip",
+      "description": "Leave the left flipper down so the incoming ball dead-bounces smoothly across to the right flipper.",
+      "ball_spawn_pos": [
+        0.27,
+        0.37,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        -0.48,
+        -1.25,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.255,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.325,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.45,
+      "required_hold_s": 0.8,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_post_pass",
+      "name": "Post Pass",
+      "technique": "PostPass",
+      "description": "Softly bounce the ball off a lower rubber post across to the opposite flipper.",
+      "ball_spawn_pos": [
+        0.172,
+        0.158,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.05,
+        -0.05,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.265,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.325,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.5,
+      "required_hold_s": 0.8,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_tap_pass",
+      "name": "Tap Pass",
+      "technique": "TapPass",
+      "description": "Tap the left flipper lightly to pop the cradled ball across the center gap to the right flipper.",
+      "ball_spawn_pos": [
+        0.178,
+        0.15,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.06,
+        -0.04,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.265,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.325,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.45,
+      "required_hold_s": 0.7,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_live_catch",
+      "name": "Live Catch",
+      "technique": "LiveCatch",
+      "description": "Time the flipper rise so the bat meets the fast descending ball at apex and absorbs its momentum.",
+      "ball_spawn_pos": [
+        0.19,
+        0.42,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        -0.04,
+        -1.75,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.15,
+        0.13,
+        0.0
+      ],
+      "target_zone_max": [
+        0.215,
+        0.19,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.18,
+      "required_hold_s": 1.0,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_drop_catch",
+      "name": "Drop Catch",
+      "technique": "DropCatch",
+      "description": "Hold the left flipper raised and release right at ball impact to kill bounce and settle the ball.",
+      "ball_spawn_pos": [
+        0.185,
+        0.38,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        -0.02,
+        -1.5,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.145,
+        0.125,
+        0.0
+      ],
+      "target_zone_max": [
+        0.215,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.14,
+      "required_hold_s": 1.0,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_nudge_pass",
+      "name": "Nudge Pass",
+      "technique": "NudgePass",
+      "description": "Use a crisp lateral nudge to save a threatening center/outlane ball onto an active flipper.",
+      "ball_spawn_pos": [
+        0.215,
+        0.22,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.05,
+        -0.85,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.265,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.335,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.5,
+      "required_hold_s": 0.6,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc_skill_shots",
+      "name": "Skill Shots: Standard Pop Bumper & Secret Left Orbit",
+      "tournament": false,
+      "num_players": 1,
+      "steps": [
+        {
+          "dt_ms": 50,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_pop_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 250,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_spinner_left",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_orbit",
+            "closed": true
+          }
+        }
+      ],
+      "expectations": {
+        "min_score": 6500000,
+        "active_modes": [
+          "mode_base"
+        ],
+        "inactive_modes": [
+          "mode_skill_shot"
+        ],
+        "flags_set": [
+          "skill_shot_made",
+          "secret_skill_shot_made"
+        ],
+        "counters": {},
+        "balls_in_play": 1,
+        "current_ball": 1,
+        "current_player": 1
+      }
+    },
+    {
+      "id": "sc_beaches_and_quickshot",
+      "name": "Beaches Rescue + Hurry-Up + Quickshot Fin Combo",
+      "tournament": false,
+      "num_players": 1,
+      "steps": [
+        {
+          "dt_ms": 50,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 80,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_tower_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_tower_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_tower_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_mini_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 300,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_fin_hit",
+            "closed": true
+          }
+        }
+      ],
+      "expectations": {
+        "min_score": 3900000,
+        "active_modes": [
+          "mode_beaches",
+          "mode_beach_hurryup"
+        ],
+        "inactive_modes": [
+          "mode_quickshot"
+        ],
+        "flags_set": [
+          "beach_1_closed"
+        ],
+        "counters": {
+          "swimmers_rescued": 3.0,
+          "beaches_closed": 1.0,
+          "quickshot_count": 1.0
+        },
+        "balls_in_play": 1,
+        "current_ball": 1,
+        "current_player": 1
+      }
+    },
+    {
+      "id": "sc_jaws_multiball",
+      "name": "Jaws Multiball: Chum Water -> Barrels 1/2/3 -> Inlane -> Pop-Up Shark",
+      "tournament": false,
+      "num_players": 1,
+      "steps": [
+        {
+          "dt_ms": 50,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 80,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_chum_bucket",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_chum_bucket",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_fin_hit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_fin_hit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_fin_hit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_inlane_l",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shark_hit",
+            "closed": true
+          }
+        }
+      ],
+      "expectations": {
+        "min_score": 5000000,
+        "active_modes": [
+          "mode_jaws_multiball"
+        ],
+        "inactive_modes": [],
+        "flags_set": [
+          "jaws_mb_1_played"
+        ],
+        "counters": {
+          "barrels_attached": 3.0
+        },
+        "balls_in_play": 3,
+        "current_ball": 1,
+        "current_player": 1
+      }
+    },
+    {
+      "id": "sc_encounters_and_bounties",
+      "name": "Shark Encounter Fin Jackpot + Machete Boost + Regenerating Bounty Capture",
+      "tournament": false,
+      "num_players": 1,
+      "steps": [
+        {
+          "dt_ms": 50,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 80,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_boat_bash",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_boat_bash",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_wave_ramp_enter",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_wave_ramp_exit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_fin_hit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_reel_spinner",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_reel_spinner",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_reel_spinner",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_center_ramp_enter",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_center_ramp_exit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_harpoon_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_fin_hit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shark_hit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_great_white_opto",
+            "closed": true
+          }
+        }
+      ],
+      "expectations": {
+        "min_score": 15000000,
+        "active_modes": [
+          "mode_shark_encounters",
+          "mode_bounty_hunts"
+        ],
+        "inactive_modes": [
+          "mode_enc_night_swim",
+          "mode_bounty_mako"
+        ],
+        "flags_set": [
+          "enc_night_swim_complete",
+          "bounty_mako_complete"
+        ],
+        "counters": {
+          "encounters_completed": 1.0,
+          "bounties_captured": 1.0
+        },
+        "balls_in_play": 2,
+        "current_ball": 1,
+        "current_player": 1
+      }
+    },
+    {
+      "id": "sc_fish_finder_and_orca",
+      "name": "Fish Finder Award + Orca Upper Deck Quint Combo",
+      "tournament": false,
+      "num_players": 1,
+      "steps": [
+        {
+          "dt_ms": 50,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 80,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_pop_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_mini_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_quints_ramp_enter",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_quints_ramp_exit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_orca_wheel",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_orca_radio",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_lookout_tower",
+            "closed": true
+          }
+        }
+      ],
+      "expectations": {
+        "min_score": 5000000,
+        "active_modes": [
+          "mode_fish_finder",
+          "mode_orca"
+        ],
+        "inactive_modes": [],
+        "flags_set": [
+          "fish_finder_1_awarded",
+          "quint_combo_scored"
+        ],
+        "counters": {
+          "fish_finder_awards": 1.0,
+          "orca_tower_shots": 1.0
+        },
+        "balls_in_play": 1,
+        "current_ball": 1,
+        "current_player": 1
+      }
+    },
+    {
+      "id": "sc_wizard_modes",
+      "name": "Wizard Mode Unlock: 5 Fish Finder Awards -> Super Cast 'n' Catch",
+      "tournament": false,
+      "num_players": 1,
+      "steps": [
+        {
+          "dt_ms": 50,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 80,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_pop_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_mini_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_mini_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_mini_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_mini_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 22200,
+          "action": {
+            "type": "WaitMs",
+            "ms": 0
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_left_bank_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 120,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_mini_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_quints_ramp_enter",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_quints_ramp_exit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_lookout_tower",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shark_hit",
+            "closed": true
+          }
+        }
+      ],
+      "expectations": {
+        "min_score": 25000000,
+        "active_modes": [
+          "mode_wizard_scc"
+        ],
+        "inactive_modes": [],
+        "flags_set": [
+          "fish_finder_5_complete",
+          "wiz_scc_unlocked"
+        ],
+        "counters": {
+          "fish_finder_awards": 5.0
+        },
+        "balls_in_play": 4,
+        "current_ball": 1,
+        "current_player": 1
+      }
+    }
+  ]
+}

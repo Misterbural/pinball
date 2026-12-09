@@ -1,0 +1,12 @@
+[package]
+name = "pinball-rules"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Data-driven pinball rules engine, stacked modes, scoring, and light shows"
+
+[dependencies]
+pinball-schema.workspace = true
+pinball-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true

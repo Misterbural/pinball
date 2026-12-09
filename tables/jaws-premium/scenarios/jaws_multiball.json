@@ -1,0 +1,96 @@
+{
+  "id": "sc_jaws_multiball",
+  "name": "Jaws Multiball: Chum Water -> Barrels 1/2/3 -> Inlane -> Pop-Up Shark",
+  "tournament": false,
+  "num_players": 1,
+  "steps": [
+    {
+      "dt_ms": 50,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 80,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shooter_lane",
+        "closed": false
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_chum_bucket",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 120,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_chum_bucket",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_fin_hit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_fin_hit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_fin_hit",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 150,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_inlane_l",
+        "closed": true
+      }
+    },
+    {
+      "dt_ms": 200,
+      "action": {
+        "type": "Switch",
+        "switch_id": "sw_shark_hit",
+        "closed": true
+      }
+    }
+  ],
+  "expectations": {
+    "min_score": 5000000,
+    "active_modes": [
+      "mode_jaws_multiball"
+    ],
+    "inactive_modes": [],
+    "flags_set": [
+      "jaws_mb_1_played"
+    ],
+    "counters": {
+      "barrels_attached": 3.0
+    },
+    "balls_in_play": 3,
+    "current_ball": 1,
+    "current_player": 1
+  }
+}

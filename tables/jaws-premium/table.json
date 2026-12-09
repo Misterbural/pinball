@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "id": "jaws_premium",
+    "name": "Jaws Premium (2024 Greybox)",
+    "version": "1.0.0",
+    "description": "Pure declarative greybox geometry, mechanisms, wiring, and 10-family rules recreation of the 2024 Stern Jaws Premium pinball layout including the elevated Orca mini-playfield, motorized Chum Line fin, and pop-up boat shark.",
+    "is_showcase": false,
+    "author": "Pinball Sim Contributors",
+    "reference_code_version": "Stern 2024 Premium v1.0",
+    "legal_notice": "Private non-distributed greybox data package (PI-1, PI-2). Zero copyrighted artwork, scans, audio, or ROM code."
+  },
+  "files": {
+    "geometry": "geometry.json",
+    "mechanisms": "mechanisms.json",
+    "wiring": "wiring.json",
+    "rules": "rules.json"
+  }
+}

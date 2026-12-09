@@ -1,0 +1,4869 @@
+{
+  "dimensions": {
+    "width": 0.51435,
+    "length": 1.0668,
+    "slope_deg": 6.5,
+    "glass_height": 0.165,
+    "playfield_z": 0.0,
+    "height_map": null
+  },
+  "materials": [
+    {
+      "id": "mat_wood",
+      "e0": 0.48,
+      "k": 0.05,
+      "mu": 0.14,
+      "dispersion": 0.0,
+      "rolling_resistance": 0.003,
+      "surface_kind": "Wood"
+    },
+    {
+      "id": "mat_rubber",
+      "e0": 0.72,
+      "k": 0.14,
+      "mu": 0.55,
+      "dispersion": 0.02,
+      "rolling_resistance": null,
+      "surface_kind": "Rubber"
+    },
+    {
+      "id": "mat_flipper_rubber",
+      "e0": 0.74,
+      "k": 0.14,
+      "mu": 0.72,
+      "dispersion": 0.01,
+      "rolling_resistance": null,
+      "surface_kind": "Rubber"
+    },
+    {
+      "id": "mat_metal",
+      "e0": 0.85,
+      "k": 0.03,
+      "mu": 0.11,
+      "dispersion": 0.005,
+      "rolling_resistance": 0.002,
+      "surface_kind": "Metal"
+    },
+    {
+      "id": "mat_plastic",
+      "e0": 0.65,
+      "k": 0.06,
+      "mu": 0.12,
+      "dispersion": 0.005,
+      "rolling_resistance": 0.0025,
+      "surface_kind": "Plastic"
+    },
+    {
+      "id": "mat_wireform",
+      "e0": 0.82,
+      "k": 0.03,
+      "mu": 0.09,
+      "dispersion": 0.0,
+      "rolling_resistance": 0.0018,
+      "surface_kind": "Wireform"
+    },
+    {
+      "id": "mat_glass",
+      "e0": 0.62,
+      "k": 0.05,
+      "mu": 0.07,
+      "dispersion": 0.0,
+      "rolling_resistance": null,
+      "surface_kind": "Glass"
+    }
+  ],
+  "colliders": [
+    {
+      "id": "col_playfield_wood",
+      "material_id": "mat_wood",
+      "role": "Playfield",
+      "color_hint": [
+        0.14,
+        0.16,
+        0.19,
+        1.0
+      ],
+      "shape": {
+        "type": "Plane",
+        "point": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "bounds_min": [
+          0.0,
+          -0.02,
+          -0.001
+        ],
+        "bounds_max": [
+          0.51435,
+          1.0668,
+          0.001
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_glass",
+      "material_id": "mat_glass",
+      "role": "Glass",
+      "color_hint": [
+        0.85,
+        0.93,
+        1.0,
+        0.08
+      ],
+      "shape": {
+        "type": "Plane",
+        "point": [
+          0.0,
+          0.0,
+          0.165
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "bounds_min": [
+          0.0,
+          0.0,
+          0.164
+        ],
+        "bounds_max": [
+          0.51435,
+          1.0668,
+          0.166
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_wall_left",
+      "material_id": "mat_wood",
+      "role": "Wall",
+      "color_hint": [
+        0.22,
+        0.24,
+        0.28,
+        1.0
+      ],
+      "shape": {
+        "type": "Box",
+        "center": [
+          -0.007,
+          0.5334,
+          0.0825
+        ],
+        "half_extents": [
+          0.01,
+          0.554736,
+          0.0825
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_wall_right",
+      "material_id": "mat_wood",
+      "role": "Wall",
+      "color_hint": [
+        0.22,
+        0.24,
+        0.28,
+        1.0
+      ],
+      "shape": {
+        "type": "Box",
+        "center": [
+          0.52435,
+          0.5334,
+          0.0825
+        ],
+        "half_extents": [
+          0.01,
+          0.554736,
+          0.0825
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_wall_top",
+      "material_id": "mat_wood",
+      "role": "Wall",
+      "color_hint": [
+        0.22,
+        0.24,
+        0.28,
+        1.0
+      ],
+      "shape": {
+        "type": "Box",
+        "center": [
+          0.257175,
+          1.0768,
+          0.0825
+        ],
+        "half_extents": [
+          0.267462,
+          0.01,
+          0.0825
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_wall_bottom",
+      "material_id": "mat_wood",
+      "role": "Wall",
+      "color_hint": [
+        0.22,
+        0.24,
+        0.28,
+        1.0
+      ],
+      "shape": {
+        "type": "Box",
+        "center": [
+          0.257175,
+          -0.03,
+          0.0825
+        ],
+        "half_extents": [
+          0.267462,
+          0.01,
+          0.0825
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_shooter_divider",
+      "material_id": "mat_metal",
+      "role": "ShooterLane",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Box",
+        "center": [
+          0.469,
+          0.4,
+          0.018
+        ],
+        "half_extents": [
+          0.002,
+          0.365,
+          0.018
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_shooter_bottom",
+      "material_id": "mat_rubber",
+      "role": "ShooterLane",
+      "color_hint": [
+        0.2,
+        0.2,
+        0.22,
+        1.0
+      ],
+      "shape": {
+        "type": "Box",
+        "center": [
+          0.4927,
+          0.025,
+          0.018
+        ],
+        "half_extents": [
+          0.022,
+          0.006,
+          0.018
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_0",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.51835,
+          0.811125,
+          0.0135
+        ],
+        "b": [
+          0.516128,
+          0.845019,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_1",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.516128,
+          0.845019,
+          0.0135
+        ],
+        "b": [
+          0.509502,
+          0.878334,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_2",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.509502,
+          0.878334,
+          0.0135
+        ],
+        "b": [
+          0.498583,
+          0.910498,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_3",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.498583,
+          0.910498,
+          0.0135
+        ],
+        "b": [
+          0.48356,
+          0.940962,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_4",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.48356,
+          0.940962,
+          0.0135
+        ],
+        "b": [
+          0.464689,
+          0.969205,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_5",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.464689,
+          0.969205,
+          0.0135
+        ],
+        "b": [
+          0.442293,
+          0.994743,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_6",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.442293,
+          0.994743,
+          0.0135
+        ],
+        "b": [
+          0.416755,
+          1.017139,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_7",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.416755,
+          1.017139,
+          0.0135
+        ],
+        "b": [
+          0.388513,
+          1.03601,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_8",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.388513,
+          1.03601,
+          0.0135
+        ],
+        "b": [
+          0.358048,
+          1.051033,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_9",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.358048,
+          1.051033,
+          0.0135
+        ],
+        "b": [
+          0.325884,
+          1.061952,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_10",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.325884,
+          1.061952,
+          0.0135
+        ],
+        "b": [
+          0.292569,
+          1.068578,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_11",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.292569,
+          1.068578,
+          0.0135
+        ],
+        "b": [
+          0.258675,
+          1.0708,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_12",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.258675,
+          1.0708,
+          0.0135
+        ],
+        "b": [
+          0.224781,
+          1.068578,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_13",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.224781,
+          1.068578,
+          0.0135
+        ],
+        "b": [
+          0.191466,
+          1.061952,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_14",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.191466,
+          1.061952,
+          0.0135
+        ],
+        "b": [
+          0.159302,
+          1.051033,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_15",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.159302,
+          1.051033,
+          0.0135
+        ],
+        "b": [
+          0.128838,
+          1.03601,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_16",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.128838,
+          1.03601,
+          0.0135
+        ],
+        "b": [
+          0.100595,
+          1.017139,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_17",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.100595,
+          1.017139,
+          0.0135
+        ],
+        "b": [
+          0.075057,
+          0.994743,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_18",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.075057,
+          0.994743,
+          0.0135
+        ],
+        "b": [
+          0.052661,
+          0.969205,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_19",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.052661,
+          0.969205,
+          0.0135
+        ],
+        "b": [
+          0.03379,
+          0.940962,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_20",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.03379,
+          0.940962,
+          0.0135
+        ],
+        "b": [
+          0.018767,
+          0.910498,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_21",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.018767,
+          0.910498,
+          0.0135
+        ],
+        "b": [
+          0.007848,
+          0.878334,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_22",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.007848,
+          0.878334,
+          0.0135
+        ],
+        "b": [
+          0.001222,
+          0.845019,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_23",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.001222,
+          0.845019,
+          0.0135
+        ],
+        "b": [
+          -0.001,
+          0.811125,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_0",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.51835,
+          0.811125,
+          0.026
+        ],
+        "b": [
+          0.516128,
+          0.845019,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_1",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.516128,
+          0.845019,
+          0.026
+        ],
+        "b": [
+          0.509502,
+          0.878334,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_2",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.509502,
+          0.878334,
+          0.026
+        ],
+        "b": [
+          0.498583,
+          0.910498,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_3",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.498583,
+          0.910498,
+          0.026
+        ],
+        "b": [
+          0.48356,
+          0.940962,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_4",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.48356,
+          0.940962,
+          0.026
+        ],
+        "b": [
+          0.464689,
+          0.969205,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_5",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.464689,
+          0.969205,
+          0.026
+        ],
+        "b": [
+          0.442293,
+          0.994743,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_6",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.442293,
+          0.994743,
+          0.026
+        ],
+        "b": [
+          0.416755,
+          1.017139,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_7",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.416755,
+          1.017139,
+          0.026
+        ],
+        "b": [
+          0.388513,
+          1.03601,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_8",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.388513,
+          1.03601,
+          0.026
+        ],
+        "b": [
+          0.358048,
+          1.051033,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_9",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.358048,
+          1.051033,
+          0.026
+        ],
+        "b": [
+          0.325884,
+          1.061952,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_10",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.325884,
+          1.061952,
+          0.026
+        ],
+        "b": [
+          0.292569,
+          1.068578,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_11",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.292569,
+          1.068578,
+          0.026
+        ],
+        "b": [
+          0.258675,
+          1.0708,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_12",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.258675,
+          1.0708,
+          0.026
+        ],
+        "b": [
+          0.224781,
+          1.068578,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_13",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.224781,
+          1.068578,
+          0.026
+        ],
+        "b": [
+          0.191466,
+          1.061952,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_14",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.191466,
+          1.061952,
+          0.026
+        ],
+        "b": [
+          0.159302,
+          1.051033,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_15",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.159302,
+          1.051033,
+          0.026
+        ],
+        "b": [
+          0.128838,
+          1.03601,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_16",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.128838,
+          1.03601,
+          0.026
+        ],
+        "b": [
+          0.100595,
+          1.017139,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_17",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.100595,
+          1.017139,
+          0.026
+        ],
+        "b": [
+          0.075057,
+          0.994743,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_18",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.075057,
+          0.994743,
+          0.026
+        ],
+        "b": [
+          0.052661,
+          0.969205,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_19",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.052661,
+          0.969205,
+          0.026
+        ],
+        "b": [
+          0.03379,
+          0.940962,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_20",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.03379,
+          0.940962,
+          0.026
+        ],
+        "b": [
+          0.018767,
+          0.910498,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_21",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.018767,
+          0.910498,
+          0.026
+        ],
+        "b": [
+          0.007848,
+          0.878334,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_22",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.007848,
+          0.878334,
+          0.026
+        ],
+        "b": [
+          0.001222,
+          0.845019,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_23",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.1,
+        0.72,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.001222,
+          0.845019,
+          0.026
+        ],
+        "b": [
+          -0.001,
+          0.811125,
+          0.026
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_l_0",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.55,
+        0.58,
+        0.64,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.003,
+          0.12,
+          0.0135
+        ],
+        "b": [
+          0.165,
+          0.035,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_r_0",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.55,
+        0.58,
+        0.64,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.12,
+          0.0135
+        ],
+        "b": [
+          0.305,
+          0.035,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_l_1",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.55,
+        0.58,
+        0.64,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.003,
+          0.12,
+          0.024
+        ],
+        "b": [
+          0.165,
+          0.035,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_r_1",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.55,
+        0.58,
+        0.64,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.12,
+          0.024
+        ],
+        "b": [
+          0.305,
+          0.035,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_vert_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.045,
+          0.36,
+          0.0135
+        ],
+        "b": [
+          0.045,
+          0.23,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_diag_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.045,
+          0.23,
+          0.0135
+        ],
+        "b": [
+          0.148,
+          0.16,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_vert_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.425,
+          0.36,
+          0.0135
+        ],
+        "b": [
+          0.425,
+          0.23,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_diag_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.425,
+          0.23,
+          0.0135
+        ],
+        "b": [
+          0.322,
+          0.16,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_vert_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.045,
+          0.36,
+          0.024
+        ],
+        "b": [
+          0.045,
+          0.23,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_diag_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.045,
+          0.23,
+          0.024
+        ],
+        "b": [
+          0.148,
+          0.16,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_vert_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.425,
+          0.36,
+          0.024
+        ],
+        "b": [
+          0.425,
+          0.23,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_diag_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.78,
+        0.8,
+        0.85,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.425,
+          0.23,
+          0.024
+        ],
+        "b": [
+          0.322,
+          0.16,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_post_inlane_top_l",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        0.9,
+        0.25,
+        0.2,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.045,
+          0.362,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.0065
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_post_inlane_top_r",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        0.9,
+        0.25,
+        0.2,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.425,
+          0.362,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.0065
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_orbit_guide_l_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.2,
+        0.82,
+        0.86,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.045,
+          0.36,
+          0.0135
+        ],
+        "b": [
+          0.045,
+          0.79,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_flip_feed_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.2,
+        0.82,
+        0.86,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.65,
+          0.0135
+        ],
+        "b": [
+          0.422,
+          0.578,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_orbit_guide_r_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.2,
+        0.82,
+        0.86,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.425,
+          0.36,
+          0.0135
+        ],
+        "b": [
+          0.425,
+          0.52,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_orbit_guide_l_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.2,
+        0.82,
+        0.86,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.045,
+          0.36,
+          0.024
+        ],
+        "b": [
+          0.045,
+          0.79,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_flip_feed_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.2,
+        0.82,
+        0.86,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.65,
+          0.024
+        ],
+        "b": [
+          0.422,
+          0.578,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_orbit_guide_r_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.2,
+        0.82,
+        0.86,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.425,
+          0.36,
+          0.024
+        ],
+        "b": [
+          0.425,
+          0.52,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_pearl_lane_l_0",
+      "material_id": "mat_metal",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.65,
+        0.45,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.193,
+          0.475,
+          0.0135
+        ],
+        "b": [
+          0.193,
+          0.575,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_pearl_lane_r_0",
+      "material_id": "mat_metal",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.65,
+        0.45,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.237,
+          0.475,
+          0.0135
+        ],
+        "b": [
+          0.237,
+          0.575,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_pearl_lane_l_1",
+      "material_id": "mat_metal",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.65,
+        0.45,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.193,
+          0.475,
+          0.022
+        ],
+        "b": [
+          0.193,
+          0.575,
+          0.022
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_pearl_lane_r_1",
+      "material_id": "mat_metal",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.65,
+        0.45,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.237,
+          0.475,
+          0.022
+        ],
+        "b": [
+          0.237,
+          0.575,
+          0.022
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_pearl_lane_back",
+      "material_id": "mat_rubber",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.35,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.193,
+          0.575,
+          0.0135
+        ],
+        "b": [
+          0.237,
+          0.575,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_top_lane_div_l",
+      "material_id": "mat_plastic",
+      "role": "Guide",
+      "color_hint": [
+        0.18,
+        0.85,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.27,
+          0.92,
+          0.0135
+        ],
+        "b": [
+          0.27,
+          0.968,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_top_lane_div_c",
+      "material_id": "mat_plastic",
+      "role": "Guide",
+      "color_hint": [
+        0.18,
+        0.85,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.335,
+          0.92,
+          0.0135
+        ],
+        "b": [
+          0.335,
+          0.968,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_top_lane_div_r",
+      "material_id": "mat_plastic",
+      "role": "Guide",
+      "color_hint": [
+        0.18,
+        0.85,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.4,
+          0.92,
+          0.0135
+        ],
+        "b": [
+          0.4,
+          0.968,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_ramp_lip",
+      "material_id": "mat_metal",
+      "role": "Ramp",
+      "color_hint": [
+        0.86,
+        0.92,
+        0.96,
+        1.0
+      ],
+      "shape": {
+        "type": "TriangleMesh",
+        "vertices": [
+          [
+            0.086,
+            0.63,
+            0.0262
+          ],
+          [
+            0.088,
+            0.63,
+            0.0002
+          ],
+          [
+            0.136,
+            0.63,
+            0.0002
+          ],
+          [
+            0.138,
+            0.63,
+            0.0262
+          ],
+          [
+            0.086,
+            0.657,
+            0.0285
+          ],
+          [
+            0.088,
+            0.657,
+            0.0025
+          ],
+          [
+            0.136,
+            0.657,
+            0.0025
+          ],
+          [
+            0.138,
+            0.657,
+            0.0285
+          ],
+          [
+            0.086,
+            0.684,
+            0.0325
+          ],
+          [
+            0.088,
+            0.684,
+            0.0065
+          ],
+          [
+            0.136,
+            0.684,
+            0.0065
+          ],
+          [
+            0.138,
+            0.684,
+            0.0325
+          ]
+        ],
+        "indices": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            7,
+            6
+          ],
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            4,
+            9,
+            8
+          ],
+          [
+            5,
+            6,
+            10
+          ],
+          [
+            5,
+            10,
+            9
+          ],
+          [
+            6,
+            7,
+            11
+          ],
+          [
+            6,
+            11,
+            10
+          ]
+        ],
+        "double_sided": true
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_ramp_bed",
+      "material_id": "mat_plastic",
+      "role": "Ramp",
+      "color_hint": [
+        0.12,
+        0.78,
+        0.86,
+        0.72
+      ],
+      "shape": {
+        "type": "TriangleMesh",
+        "vertices": [
+          [
+            0.086,
+            0.684,
+            0.0325
+          ],
+          [
+            0.088,
+            0.684,
+            0.0065
+          ],
+          [
+            0.136,
+            0.684,
+            0.0065
+          ],
+          [
+            0.138,
+            0.684,
+            0.0325
+          ],
+          [
+            0.086,
+            0.711,
+            0.038562
+          ],
+          [
+            0.088,
+            0.711,
+            0.012562
+          ],
+          [
+            0.136,
+            0.711,
+            0.012562
+          ],
+          [
+            0.138,
+            0.711,
+            0.038562
+          ],
+          [
+            0.086,
+            0.738,
+            0.044625
+          ],
+          [
+            0.088,
+            0.738,
+            0.018625
+          ],
+          [
+            0.136,
+            0.738,
+            0.018625
+          ],
+          [
+            0.138,
+            0.738,
+            0.044625
+          ],
+          [
+            0.086,
+            0.765,
+            0.050687
+          ],
+          [
+            0.088,
+            0.765,
+            0.024687
+          ],
+          [
+            0.136,
+            0.765,
+            0.024687
+          ],
+          [
+            0.138,
+            0.765,
+            0.050687
+          ],
+          [
+            0.086,
+            0.792,
+            0.05675
+          ],
+          [
+            0.088,
+            0.792,
+            0.03075
+          ],
+          [
+            0.136,
+            0.792,
+            0.03075
+          ],
+          [
+            0.138,
+            0.792,
+            0.05675
+          ],
+          [
+            0.086,
+            0.819,
+            0.062812
+          ],
+          [
+            0.088,
+            0.819,
+            0.036812
+          ],
+          [
+            0.136,
+            0.819,
+            0.036812
+          ],
+          [
+            0.138,
+            0.819,
+            0.062812
+          ],
+          [
+            0.086,
+            0.846,
+            0.068875
+          ],
+          [
+            0.088,
+            0.846,
+            0.042875
+          ],
+          [
+            0.136,
+            0.846,
+            0.042875
+          ],
+          [
+            0.138,
+            0.846,
+            0.068875
+          ],
+          [
+            0.086,
+            0.873,
+            0.074937
+          ],
+          [
+            0.088,
+            0.873,
+            0.048937
+          ],
+          [
+            0.136,
+            0.873,
+            0.048937
+          ],
+          [
+            0.138,
+            0.873,
+            0.074937
+          ],
+          [
+            0.086,
+            0.9,
+            0.081
+          ],
+          [
+            0.088,
+            0.9,
+            0.055
+          ],
+          [
+            0.136,
+            0.9,
+            0.055
+          ],
+          [
+            0.138,
+            0.9,
+            0.081
+          ]
+        ],
+        "indices": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            7,
+            6
+          ],
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            4,
+            9,
+            8
+          ],
+          [
+            5,
+            6,
+            10
+          ],
+          [
+            5,
+            10,
+            9
+          ],
+          [
+            6,
+            7,
+            11
+          ],
+          [
+            6,
+            11,
+            10
+          ],
+          [
+            8,
+            9,
+            13
+          ],
+          [
+            8,
+            13,
+            12
+          ],
+          [
+            9,
+            10,
+            14
+          ],
+          [
+            9,
+            14,
+            13
+          ],
+          [
+            10,
+            11,
+            15
+          ],
+          [
+            10,
+            15,
+            14
+          ],
+          [
+            12,
+            13,
+            17
+          ],
+          [
+            12,
+            17,
+            16
+          ],
+          [
+            13,
+            14,
+            18
+          ],
+          [
+            13,
+            18,
+            17
+          ],
+          [
+            14,
+            15,
+            19
+          ],
+          [
+            14,
+            19,
+            18
+          ],
+          [
+            16,
+            17,
+            21
+          ],
+          [
+            16,
+            21,
+            20
+          ],
+          [
+            17,
+            18,
+            22
+          ],
+          [
+            17,
+            22,
+            21
+          ],
+          [
+            18,
+            19,
+            23
+          ],
+          [
+            18,
+            23,
+            22
+          ],
+          [
+            20,
+            21,
+            25
+          ],
+          [
+            20,
+            25,
+            24
+          ],
+          [
+            21,
+            22,
+            26
+          ],
+          [
+            21,
+            26,
+            25
+          ],
+          [
+            22,
+            23,
+            27
+          ],
+          [
+            22,
+            27,
+            26
+          ],
+          [
+            24,
+            25,
+            29
+          ],
+          [
+            24,
+            29,
+            28
+          ],
+          [
+            25,
+            26,
+            30
+          ],
+          [
+            25,
+            30,
+            29
+          ],
+          [
+            26,
+            27,
+            31
+          ],
+          [
+            26,
+            31,
+            30
+          ],
+          [
+            28,
+            29,
+            33
+          ],
+          [
+            28,
+            33,
+            32
+          ],
+          [
+            29,
+            30,
+            34
+          ],
+          [
+            29,
+            34,
+            33
+          ],
+          [
+            30,
+            31,
+            35
+          ],
+          [
+            30,
+            35,
+            34
+          ]
+        ],
+        "double_sided": true
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_post_l",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        1.0,
+        0.45,
+        0.35,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.082,
+          0.625,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_post_r",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        1.0,
+        0.45,
+        0.35,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.142,
+          0.625,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "WireformRail",
+        "path_a": [
+          [
+            0.121071,
+            0.902822,
+            0.0556
+          ],
+          [
+            0.101336,
+            0.953895,
+            0.052
+          ],
+          [
+            0.062684,
+            0.916863,
+            0.045
+          ],
+          [
+            0.057501,
+            0.790134,
+            0.035
+          ],
+          [
+            0.0575,
+            0.56,
+            0.019
+          ],
+          [
+            0.0575,
+            0.39,
+            0.007
+          ],
+          [
+            0.0575,
+            0.32,
+            0.002
+          ]
+        ],
+        "path_b": [
+          [
+            0.102929,
+            0.897178,
+            0.0556
+          ],
+          [
+            0.094664,
+            0.936105,
+            0.052
+          ],
+          [
+            0.081316,
+            0.913137,
+            0.045
+          ],
+          [
+            0.076499,
+            0.789866,
+            0.035
+          ],
+          [
+            0.0765,
+            0.56,
+            0.019
+          ],
+          [
+            0.0765,
+            0.39,
+            0.007
+          ],
+          [
+            0.0765,
+            0.32,
+            0.002
+          ]
+        ],
+        "wire_radius": 0.0025
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_l_0",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.12871,
+          0.905199,
+          0.0716
+        ],
+        "b": [
+          0.11471,
+          0.950199,
+          0.068
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_r_0",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.09529,
+          0.894801,
+          0.0716
+        ],
+        "b": [
+          0.08129,
+          0.939801,
+          0.068
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_l_1",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.084775,
+          0.956461,
+          0.068
+        ],
+        "b": [
+          0.058775,
+          0.926461,
+          0.061
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_r_1",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.111225,
+          0.933539,
+          0.068
+        ],
+        "b": [
+          0.085225,
+          0.903539,
+          0.061
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_l_2",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.054514,
+          0.915699,
+          0.061
+        ],
+        "b": [
+          0.049514,
+          0.790699,
+          0.051
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_r_2",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.089486,
+          0.914301,
+          0.061
+        ],
+        "b": [
+          0.084486,
+          0.789301,
+          0.051
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_l_3",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.0495,
+          0.79,
+          0.051
+        ],
+        "b": [
+          0.0495,
+          0.56,
+          0.035
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_r_3",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.0845,
+          0.79,
+          0.051
+        ],
+        "b": [
+          0.0845,
+          0.56,
+          0.035
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_l_4",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.0495,
+          0.56,
+          0.035
+        ],
+        "b": [
+          0.0495,
+          0.39,
+          0.023
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_r_4",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.0845,
+          0.56,
+          0.035
+        ],
+        "b": [
+          0.0845,
+          0.39,
+          0.023
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_l_5",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.0495,
+          0.39,
+          0.023
+        ],
+        "b": [
+          0.0495,
+          0.32,
+          0.018
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_tide_wireform_guard_r_5",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.82,
+        0.94,
+        0.98,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.0845,
+          0.39,
+          0.023
+        ],
+        "b": [
+          0.0845,
+          0.32,
+          0.018
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_reef_spiral_lip",
+      "material_id": "mat_metal",
+      "role": "Ramp",
+      "color_hint": [
+        0.88,
+        0.92,
+        0.96,
+        1.0
+      ],
+      "shape": {
+        "type": "TriangleMesh",
+        "vertices": [
+          [
+            0.189,
+            0.68,
+            0.0262
+          ],
+          [
+            0.191,
+            0.68,
+            0.0002
+          ],
+          [
+            0.239,
+            0.68,
+            0.0002
+          ],
+          [
+            0.241,
+            0.68,
+            0.0262
+          ],
+          [
+            0.189,
+            0.71,
+            0.0288
+          ],
+          [
+            0.191,
+            0.71,
+            0.0028
+          ],
+          [
+            0.239,
+            0.71,
+            0.0028
+          ],
+          [
+            0.241,
+            0.71,
+            0.0288
+          ],
+          [
+            0.189,
+            0.745,
+            0.034
+          ],
+          [
+            0.191,
+            0.745,
+            0.008
+          ],
+          [
+            0.239,
+            0.745,
+            0.008
+          ],
+          [
+            0.241,
+            0.745,
+            0.034
+          ]
+        ],
+        "indices": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            7,
+            6
+          ],
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            4,
+            9,
+            8
+          ],
+          [
+            5,
+            6,
+            10
+          ],
+          [
+            5,
+            10,
+            9
+          ],
+          [
+            6,
+            7,
+            11
+          ],
+          [
+            6,
+            11,
+            10
+          ]
+        ],
+        "double_sided": true
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_reef_spiral_bed",
+      "material_id": "mat_plastic",
+      "role": "Ramp",
+      "color_hint": [
+        0.98,
+        0.52,
+        0.38,
+        0.72
+      ],
+      "shape": {
+        "type": "TriangleMesh",
+        "vertices": [
+          [
+            0.189,
+            0.745,
+            0.034
+          ],
+          [
+            0.191,
+            0.745,
+            0.008
+          ],
+          [
+            0.239,
+            0.745,
+            0.008
+          ],
+          [
+            0.241,
+            0.745,
+            0.034
+          ],
+          [
+            0.189023,
+            0.801082,
+            0.05
+          ],
+          [
+            0.191021,
+            0.800999,
+            0.024
+          ],
+          [
+            0.238979,
+            0.799001,
+            0.024
+          ],
+          [
+            0.240977,
+            0.798918,
+            0.05
+          ],
+          [
+            0.194718,
+            0.871068,
+            0.071
+          ],
+          [
+            0.196663,
+            0.870601,
+            0.045
+          ],
+          [
+            0.243337,
+            0.859399,
+            0.045
+          ],
+          [
+            0.245282,
+            0.858932,
+            0.071
+          ],
+          [
+            0.226125,
+            0.942881,
+            0.084
+          ],
+          [
+            0.227577,
+            0.941506,
+            0.058
+          ],
+          [
+            0.262423,
+            0.908494,
+            0.058
+          ],
+          [
+            0.263875,
+            0.907119,
+            0.084
+          ],
+          [
+            0.30723,
+            0.985852,
+            0.088
+          ],
+          [
+            0.307443,
+            0.983863,
+            0.062
+          ],
+          [
+            0.312557,
+            0.936137,
+            0.062
+          ],
+          [
+            0.31277,
+            0.934148,
+            0.088
+          ],
+          [
+            0.400757,
+            0.960681,
+            0.086
+          ],
+          [
+            0.399545,
+            0.95909,
+            0.06
+          ],
+          [
+            0.370455,
+            0.92091,
+            0.06
+          ],
+          [
+            0.369243,
+            0.919319,
+            0.086
+          ],
+          [
+            0.438255,
+            0.891628,
+            0.082
+          ],
+          [
+            0.436466,
+            0.890733,
+            0.056
+          ],
+          [
+            0.393534,
+            0.869267,
+            0.056
+          ],
+          [
+            0.391745,
+            0.868372,
+            0.082
+          ]
+        ],
+        "indices": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            7,
+            6
+          ],
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            4,
+            9,
+            8
+          ],
+          [
+            5,
+            6,
+            10
+          ],
+          [
+            5,
+            10,
+            9
+          ],
+          [
+            6,
+            7,
+            11
+          ],
+          [
+            6,
+            11,
+            10
+          ],
+          [
+            8,
+            9,
+            13
+          ],
+          [
+            8,
+            13,
+            12
+          ],
+          [
+            9,
+            10,
+            14
+          ],
+          [
+            9,
+            14,
+            13
+          ],
+          [
+            10,
+            11,
+            15
+          ],
+          [
+            10,
+            15,
+            14
+          ],
+          [
+            12,
+            13,
+            17
+          ],
+          [
+            12,
+            17,
+            16
+          ],
+          [
+            13,
+            14,
+            18
+          ],
+          [
+            13,
+            18,
+            17
+          ],
+          [
+            14,
+            15,
+            19
+          ],
+          [
+            14,
+            19,
+            18
+          ],
+          [
+            16,
+            17,
+            21
+          ],
+          [
+            16,
+            21,
+            20
+          ],
+          [
+            17,
+            18,
+            22
+          ],
+          [
+            17,
+            22,
+            21
+          ],
+          [
+            18,
+            19,
+            23
+          ],
+          [
+            18,
+            23,
+            22
+          ],
+          [
+            20,
+            21,
+            25
+          ],
+          [
+            20,
+            25,
+            24
+          ],
+          [
+            21,
+            22,
+            26
+          ],
+          [
+            21,
+            26,
+            25
+          ],
+          [
+            22,
+            23,
+            27
+          ],
+          [
+            22,
+            27,
+            26
+          ]
+        ],
+        "double_sided": true
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_post_l",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        1.0,
+        0.45,
+        0.35,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.185,
+          0.675,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_post_r",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        1.0,
+        0.45,
+        0.35,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.245,
+          0.675,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "WireformRail",
+        "path_a": [
+          [
+            0.405866,
+            0.87739,
+            0.0566
+          ],
+          [
+            0.425551,
+            0.809016,
+            0.05
+          ],
+          [
+            0.430501,
+            0.640144,
+            0.036
+          ],
+          [
+            0.420595,
+            0.481338,
+            0.018
+          ],
+          [
+            0.393632,
+            0.381581,
+            0.007
+          ],
+          [
+            0.3935,
+            0.32,
+            0.002
+          ]
+        ],
+        "path_b": [
+          [
+            0.424134,
+            0.88261,
+            0.0566
+          ],
+          [
+            0.444449,
+            0.810984,
+            0.05
+          ],
+          [
+            0.449499,
+            0.639856,
+            0.036
+          ],
+          [
+            0.439405,
+            0.478662,
+            0.018
+          ],
+          [
+            0.412368,
+            0.378419,
+            0.007
+          ],
+          [
+            0.4125,
+            0.32,
+            0.002
+          ]
+        ],
+        "wire_radius": 0.0025
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_l_0",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.398173,
+          0.875192,
+          0.0726
+        ],
+        "b": [
+          0.418173,
+          0.805192,
+          0.066
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_r_0",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.431827,
+          0.884808,
+          0.0726
+        ],
+        "b": [
+          0.451827,
+          0.814808,
+          0.066
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_l_1",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.417508,
+          0.809486,
+          0.066
+        ],
+        "b": [
+          0.422508,
+          0.639486,
+          0.052
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_r_1",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.452492,
+          0.810514,
+          0.066
+        ],
+        "b": [
+          0.457492,
+          0.640514,
+          0.052
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_l_2",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.422534,
+          0.641092,
+          0.052
+        ],
+        "b": [
+          0.412534,
+          0.481092,
+          0.034
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_r_2",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.457466,
+          0.638908,
+          0.052
+        ],
+        "b": [
+          0.447466,
+          0.478908,
+          0.034
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_l_3",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.413105,
+          0.484562,
+          0.034
+        ],
+        "b": [
+          0.386105,
+          0.384562,
+          0.023
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_r_3",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.446895,
+          0.475438,
+          0.034
+        ],
+        "b": [
+          0.419895,
+          0.375438,
+          0.023
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_l_4",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.3855,
+          0.38,
+          0.023
+        ],
+        "b": [
+          0.3855,
+          0.32,
+          0.018
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_spiral_wireform_guard_r_4",
+      "material_id": "mat_wireform",
+      "role": "Wireform",
+      "color_hint": [
+        0.98,
+        0.86,
+        0.78,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.4205,
+          0.38,
+          0.023
+        ],
+        "b": [
+          0.4205,
+          0.32,
+          0.018
+        ],
+        "radius": 0.0022
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_outlane_l",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.022,
+          0.25,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.014,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_outlane_l",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_inlane_l",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.067,
+          0.25,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.014,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_inlane_l",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_inlane_r",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.403,
+          0.25,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.014,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_inlane_r",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_outlane_r",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.448,
+          0.25,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.014,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_outlane_r",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_left_orbit",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.022,
+          0.745,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.015,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_left_orbit",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_right_orbit",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.446,
+          0.68,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.015,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_right_orbit",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_top_lane_1",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.302,
+          0.945,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.014,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_top_lane_1",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_top_lane_2",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.368,
+          0.945,
+          0.001
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.014,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_top_lane_2",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_tide_enter",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.112,
+          0.685,
+          0.008
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.016,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_tide_enter",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_tide_exit",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.112,
+          0.885,
+          0.053
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.016,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_tide_exit",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_spiral_enter",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.215,
+          0.74,
+          0.008
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.016,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_spiral_enter",
+      "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_sens_spiral_exit",
+      "material_id": "mat_wood",
+      "role": "Sensor",
+      "color_hint": null,
+      "shape": {
+        "type": "Disk",
+        "center": [
+          0.408,
+          0.89,
+          0.057
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radius": 0.016,
+        "thickness": 0.002
+      },
+      "is_sensor": true,
+      "switch_id": "sw_spiral_exit",
+      "visible": false,
+      "layer_mask": 4294967295
+    }
+  ]
+}

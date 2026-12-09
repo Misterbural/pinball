@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinball Backbox LCD — Multi-Screen Display</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="popout-lcd-shell" class="popout-lcd-shell">
+      <header class="popout-header">
+        <div class="brand-cluster">
+          <span class="status-led active" id="popout-sync-led"></span>
+          <span class="mono-label" id="popout-table-title">BACKBOX LCD LINK</span>
+        </div>
+        <div class="popout-actions">
+          <span class="telemetry-chip mono" id="popout-sync-status">WAITING FOR BROADCAST</span>
+          <button type="button" class="btn-ghost btn-sm" id="popout-fullscreen-btn">
+            Fullscreen
+          </button>
+        </div>
+      </header>
+      <main class="popout-canvas-wrap">
+        <canvas id="popout-lcd-canvas" width="1280" height="360"></canvas>
+      </main>
+    </div>
+
+    <script type="module">
+      import { LcdDisplay, startPopoutLcdReceiver } from '/src/lcd_display.js';
+
+      const canvas = document.getElementById('popout-lcd-canvas');
+      const titleEl = document.getElementById('popout-table-title');
+      const statusEl = document.getElementById('popout-sync-status');
+      const ledEl = document.getElementById('popout-sync-led');
+      const fsBtn = document.getElementById('popout-fullscreen-btn');
+
+      const display = new LcdDisplay(canvas);
+      startPopoutLcdReceiver(display, ({ tableName, isShowcase, connected }) => {
+        if (tableName) {
+          titleEl.textContent = `${tableName.toUpperCase()} — BACKBOX LCD`;
+        }
+        statusEl.textContent = connected
+          ? isShowcase
+            ? 'LIVE SYNC · SHOWCASE'
+            : 'LIVE SYNC · GREYBOX'
+          : 'WAITING FOR MAIN WINDOW';
+        ledEl.classList.toggle('active', connected);
+      });
+
+      fsBtn.addEventListener('click', () => {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen?.();
+        } else {
+          document.exitFullscreen?.();
+        }
+      });
+    </script>
+  </body>
+</html>

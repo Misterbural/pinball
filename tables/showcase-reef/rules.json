@@ -1,0 +1,1472 @@
+{
+  "general": {
+    "balls_per_game": 3,
+    "max_players": 4,
+    "ball_save_s": 12.0,
+    "extra_balls_enabled": true,
+    "max_extra_balls_per_ball": 2,
+    "tilt_warnings": 2,
+    "tilt_bob_sensitivity": 1.0,
+    "match_feature_enabled": true,
+    "match_probability": 0.1,
+    "bonus_base": 35000
+  },
+  "presets": [
+    {
+      "id": "factory",
+      "name": "Factory Default",
+      "is_tournament": false,
+      "overrides": {}
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "is_tournament": true,
+      "overrides": {
+        "balls_per_game": 3,
+        "ball_save_s": 4.0,
+        "extra_balls_enabled": false,
+        "tilt_warnings": 2,
+        "match_feature_enabled": false
+      }
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "reef_mult",
+      "name": "Current Multiplier",
+      "initial_value": 1.0,
+      "min_value": 1.0,
+      "max_value": 6.0,
+      "permanent_persistent_across_balls": false,
+      "reset_on_ball_end": true,
+      "reset_on_mode_fail": false,
+      "temporary_duration_s": null,
+      "excluded_modes": [],
+      "excluded_scoring_tags": [
+        "bonus",
+        "skill_shot"
+      ]
+    }
+  ],
+  "switch_events": [
+    {
+      "switch_id": "sw_shooter_lane",
+      "on_close": false,
+      "on_open": true,
+      "event_name": "ev_ball_plunged",
+      "min_interval_ms": 200.0
+    },
+    {
+      "switch_id": "sw_pop_1",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_pop_hit",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_pop_2",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_pop_hit",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_pop_3",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_pop_hit",
+      "min_interval_ms": 20.0
+    },
+    {
+      "switch_id": "sw_sling_l",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_sling_hit",
+      "min_interval_ms": 30.0
+    },
+    {
+      "switch_id": "sw_sling_r",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_sling_hit",
+      "min_interval_ms": 30.0
+    },
+    {
+      "switch_id": "sw_spinner_kelp",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_kelp_spin",
+      "min_interval_ms": 25.0
+    },
+    {
+      "switch_id": "sw_drop_1",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_drop_pearl",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_drop_2",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_drop_pearl",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_drop_3",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_drop_pearl",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_captive_pearl",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_captive_pearl",
+      "min_interval_ms": 100.0
+    },
+    {
+      "switch_id": "sw_top_lane_1",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_top_lane",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_top_lane_2",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_top_lane",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_inlane_l",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_inlane",
+      "min_interval_ms": 80.0
+    },
+    {
+      "switch_id": "sw_inlane_r",
+      "on_close": true,
+      "on_open": false,
+      "event_name": "ev_inlane",
+      "min_interval_ms": 80.0
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_tide_ramp",
+      "name": "Tide Ramp",
+      "switches": [
+        "sw_tide_enter",
+        "sw_tide_exit"
+      ],
+      "window_s": 2.5,
+      "cancel_switches": [],
+      "event_name": "ev_shot_tide_ramp",
+      "tags": [
+        "ramp"
+      ]
+    },
+    {
+      "id": "shot_reef_spiral",
+      "name": "Reef Spiral",
+      "switches": [
+        "sw_spiral_enter",
+        "sw_spiral_exit"
+      ],
+      "window_s": 2.8,
+      "cancel_switches": [],
+      "event_name": "ev_shot_reef_spiral",
+      "tags": [
+        "ramp"
+      ]
+    },
+    {
+      "id": "shot_left_orbit",
+      "name": "Left Reef Orbit",
+      "switches": [
+        "sw_left_orbit"
+      ],
+      "window_s": 1.5,
+      "cancel_switches": [],
+      "event_name": "ev_shot_left_orbit",
+      "tags": [
+        "orbit"
+      ]
+    },
+    {
+      "id": "shot_right_orbit",
+      "name": "Right Reef Orbit",
+      "switches": [
+        "sw_right_orbit"
+      ],
+      "window_s": 1.5,
+      "cancel_switches": [],
+      "event_name": "ev_shot_right_orbit",
+      "tags": [
+        "orbit"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "id": "seq_reef_combo",
+      "name": "Tide To Spiral Combo",
+      "steps": [
+        "ev_shot_tide_ramp",
+        "ev_shot_reef_spiral"
+      ],
+      "window_s": 6.0,
+      "reset_on_miss": false,
+      "event_name": "ev_reef_combo"
+    }
+  ],
+  "modes": [
+    {
+      "id": "mode_reef_base",
+      "name": "Coral Drift Base",
+      "priority": 10,
+      "start_events": [
+        "ev_ball_started"
+      ],
+      "stop_events": [
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": true,
+      "timers": [],
+      "counters": [
+        {
+          "id": "pearl_drops_hit",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": false,
+          "on_zero_event": null,
+          "on_max_event": "ev_drops_bank_cleared"
+        },
+        {
+          "id": "dive_count",
+          "initial": 0.0,
+          "min": 0.0,
+          "max": 99.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": true,
+          "on_zero_event": null,
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_drop_pearl",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "pearl_drops_hit",
+              "delta": 1.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_drops_bank_cleared",
+          "condition": null,
+          "actions": [
+            {
+              "type": "SetFlag",
+              "flag": "reef_drops_complete",
+              "value": true
+            },
+            {
+              "type": "SetFlag",
+              "flag": "tidal_surge_lit",
+              "value": true
+            },
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "reef_mult",
+              "delta": 1.0,
+              "temporary_s": null
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "TIDAL SURGE LIT",
+              "subtitle": "SHOOT TIDE RAMP",
+              "duration_s": 2.5
+            },
+            {
+              "type": "StartLightShow",
+              "show_id": "show_dive_lit"
+            },
+            {
+              "type": "Hardware",
+              "command": {
+                "type": "DropTargetReset",
+                "bank_id": "bank_reef_drops",
+                "target_ids": []
+              }
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_shot_tide_ramp",
+          "condition": {
+            "type": "FlagSet",
+            "flag": "tidal_surge_lit"
+          },
+          "actions": [
+            {
+              "type": "StartMultiball",
+              "multiball_id": "mb_tidal_surge"
+            },
+            {
+              "type": "StartMode",
+              "mode_id": "mode_tidal_surge"
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_captive_pearl",
+          "condition": {
+            "type": "ModeInactive",
+            "mode_id": "mode_kelp_dive"
+          },
+          "actions": [
+            {
+              "type": "StartMode",
+              "mode_id": "mode_kelp_dive"
+            },
+            {
+              "type": "AddCounter",
+              "counter_id": "dive_count",
+              "delta": 1.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_reef_combo",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 500000,
+              "multiplier_ids": [
+                "reef_mult"
+              ],
+              "tags": [
+                "combo"
+              ]
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "REEF COMBO",
+              "subtitle": "2X CURRENT",
+              "duration_s": 2.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_top_lane",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AdjustMultiplier",
+              "multiplier_id": "reef_mult",
+              "delta": 0.5,
+              "temporary_s": 20.0
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_sling_hit",
+          "base_points": 7500,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_pop_hit",
+          "base_points": 15000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_kelp_spin",
+          "base_points": 12000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "spinner"
+          ]
+        },
+        {
+          "on_event": "ev_drop_pearl",
+          "base_points": 50000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_captive_pearl",
+          "base_points": 125000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": []
+        },
+        {
+          "on_event": "ev_shot_tide_ramp",
+          "base_points": 250000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "ramp"
+          ]
+        },
+        {
+          "on_event": "ev_shot_reef_spiral",
+          "base_points": 300000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "ramp"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 180000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "orbit"
+          ]
+        },
+        {
+          "on_event": "ev_shot_right_orbit",
+          "base_points": 180000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "orbit"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_attract_wave",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": null
+    },
+    {
+      "id": "mode_skill_shot",
+      "name": "Lagoon Skill Shot",
+      "priority": 250,
+      "start_events": [
+        "ev_ball_plunged"
+      ],
+      "stop_events": [
+        "ev_skill_shot_collected",
+        "ev_skill_shot_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_skill",
+          "duration_s": 6.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_skill_shot_expired",
+          "reset_events": []
+        }
+      ],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_top_lane",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 1000000,
+              "multiplier_ids": [],
+              "tags": [
+                "skill_shot"
+              ]
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 5.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SKILL SHOT",
+              "subtitle": "1,000,000",
+              "duration_s": 2.5
+            },
+            {
+              "type": "StartLightShow",
+              "show_id": "show_skill_shot"
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_skill_shot_collected"
+            }
+          ],
+          "consume_event": true
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 2000000,
+              "multiplier_ids": [],
+              "tags": [
+                "skill_shot"
+              ]
+            },
+            {
+              "type": "ExtendBallSave",
+              "seconds": 7.0
+            },
+            {
+              "type": "DisplayBanner",
+              "title": "SECRET SKILL SHOT",
+              "subtitle": "2,000,000",
+              "duration_s": 2.5
+            },
+            {
+              "type": "StartLightShow",
+              "show_id": "show_skill_shot"
+            },
+            {
+              "type": "EmitEvent",
+              "event_name": "ev_skill_shot_collected"
+            }
+          ],
+          "consume_event": true
+        }
+      ],
+      "scoring": [],
+      "light_shows": [],
+      "script": null
+    },
+    {
+      "id": "mode_kelp_dive",
+      "name": "Kelp Forest Dive",
+      "priority": 140,
+      "start_events": [
+        "ev_start_kelp_dive"
+      ],
+      "stop_events": [
+        "ev_dive_complete",
+        "ev_dive_expired",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [
+        {
+          "id": "t_dive",
+          "duration_s": 35.0,
+          "start_on_mode_start": true,
+          "tick_event": null,
+          "expire_event": "ev_dive_expired",
+          "reset_events": [
+            "ev_shot_tide_ramp"
+          ]
+        }
+      ],
+      "counters": [
+        {
+          "id": "dive_shots_left",
+          "initial": 3.0,
+          "min": 0.0,
+          "max": 3.0,
+          "drain_per_sec": null,
+          "regen_per_sec": null,
+          "persist_per_player": false,
+          "on_zero_event": "ev_dive_complete",
+          "on_max_event": null
+        }
+      ],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_tide_ramp",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "dive_shots_left",
+              "delta": -1.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddCounter",
+              "counter_id": "dive_shots_left",
+              "delta": -1.0
+            }
+          ],
+          "consume_event": false
+        },
+        {
+          "on_event": "ev_dive_complete",
+          "condition": null,
+          "actions": [
+            {
+              "type": "AddScore",
+              "points": 1500000,
+              "multiplier_ids": [
+                "reef_mult"
+              ],
+              "tags": [
+                "dive"
+              ]
+            },
+            {
+              "type": "StartVideoMode",
+              "video_mode_id": "vm_reef_patrol"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_tide_ramp",
+          "base_points": 400000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "dive"
+          ]
+        },
+        {
+          "on_event": "ev_shot_left_orbit",
+          "base_points": 350000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "dive"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_dive_lit",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"KELP DIVE\", \"SHOOT TIDE & ORBIT\")"
+    },
+    {
+      "id": "mode_tidal_surge",
+      "name": "Tidal Surge Multiball",
+      "priority": 220,
+      "start_events": [
+        "ev_start_tidal_surge"
+      ],
+      "stop_events": [
+        "ev_tidal_surge_ended",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [
+        {
+          "on_event": "ev_shot_reef_spiral",
+          "condition": null,
+          "actions": [
+            {
+              "type": "DisplayBanner",
+              "title": "SURGE JACKPOT",
+              "subtitle": "1,000,000",
+              "duration_s": 2.0
+            },
+            {
+              "type": "AddABall",
+              "multiball_id": "mb_tidal_surge"
+            }
+          ],
+          "consume_event": false
+        }
+      ],
+      "scoring": [
+        {
+          "on_event": "ev_shot_tide_ramp",
+          "base_points": 750000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "jackpot"
+          ]
+        },
+        {
+          "on_event": "ev_shot_reef_spiral",
+          "base_points": 1000000,
+          "multiplier_ids": [
+            "reef_mult"
+          ],
+          "counter_bonus_id": null,
+          "counter_bonus_points": 0,
+          "tags": [
+            "jackpot"
+          ]
+        }
+      ],
+      "light_shows": [
+        {
+          "show_id": "show_tidal_surge",
+          "on_event": null,
+          "while_active": true
+        }
+      ],
+      "script": "banner(\"TIDAL SURGE\", \"3-BALL MULTIBALL\")"
+    },
+    {
+      "id": "mode_reef_combo",
+      "name": "Reef Combo Bonus",
+      "priority": 160,
+      "start_events": [
+        "ev_reef_combo"
+      ],
+      "stop_events": [
+        "ev_reef_combo_done",
+        "ev_ball_ended"
+      ],
+      "block_events": [],
+      "persist_per_player": false,
+      "timers": [],
+      "counters": [],
+      "state_machines": [],
+      "rules": [],
+      "scoring": [],
+      "light_shows": [],
+      "script": "score(500000); banner(\"REEF COMBO\", \"2X CURRENT\"); emit(\"ev_reef_combo_done\")"
+    }
+  ],
+  "light_shows": [
+    {
+      "id": "show_attract_wave",
+      "duration_s": 2.4,
+      "looping": true,
+      "priority": 10,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_dive_kelp",
+              "color": [
+                0.1,
+                0.9,
+                0.7
+              ],
+              "intensity": 0.9,
+              "fade_ms": 200.0
+            },
+            {
+              "lamp_id": "lamp_tide_arrow",
+              "color": [
+                0.1,
+                0.9,
+                0.95
+              ],
+              "intensity": 0.8,
+              "fade_ms": 200.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.8,
+          "lamps": [
+            {
+              "lamp_id": "lamp_dive_abyss",
+              "color": [
+                0.2,
+                0.6,
+                1.0
+              ],
+              "intensity": 0.9,
+              "fade_ms": 200.0
+            },
+            {
+              "lamp_id": "lamp_spiral_arrow",
+              "color": [
+                1.0,
+                0.45,
+                0.3
+              ],
+              "intensity": 0.8,
+              "fade_ms": 200.0
+            }
+          ]
+        },
+        {
+          "time_s": 1.6,
+          "lamps": [
+            {
+              "lamp_id": "lamp_dive_biolum",
+              "color": [
+                0.35,
+                1.0,
+                0.95
+              ],
+              "intensity": 0.9,
+              "fade_ms": 200.0
+            },
+            {
+              "lamp_id": "lamp_captive_pearl",
+              "color": [
+                0.95,
+                0.7,
+                1.0
+              ],
+              "intensity": 0.9,
+              "fade_ms": 200.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_dive_lit",
+      "duration_s": 1.2,
+      "looping": true,
+      "priority": 40,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_tide_arrow",
+              "color": [
+                0.1,
+                1.0,
+                0.8
+              ],
+              "intensity": 1.2,
+              "fade_ms": 80.0
+            },
+            {
+              "lamp_id": "lamp_orbit_l",
+              "color": [
+                0.1,
+                1.0,
+                0.8
+              ],
+              "intensity": 1.2,
+              "fade_ms": 80.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.6,
+          "lamps": [
+            {
+              "lamp_id": "lamp_tide_arrow",
+              "color": [
+                0.1,
+                0.4,
+                0.9
+              ],
+              "intensity": 0.3,
+              "fade_ms": 80.0
+            },
+            {
+              "lamp_id": "lamp_orbit_l",
+              "color": [
+                0.1,
+                0.4,
+                0.9
+              ],
+              "intensity": 0.3,
+              "fade_ms": 80.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_tidal_surge",
+      "duration_s": 0.8,
+      "looping": true,
+      "priority": 80,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_lagoon",
+              "color": [
+                0.2,
+                1.0,
+                1.0
+              ],
+              "intensity": 1.5,
+              "fade_ms": 20.0
+            },
+            {
+              "lamp_id": "lamp_tidal_surge",
+              "color": [
+                1.0,
+                0.85,
+                0.2
+              ],
+              "intensity": 1.4,
+              "fade_ms": 20.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.4,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_reef",
+              "color": [
+                1.0,
+                0.5,
+                0.2
+              ],
+              "intensity": 1.5,
+              "fade_ms": 20.0
+            },
+            {
+              "lamp_id": "lamp_flash_lagoon",
+              "color": [
+                0.2,
+                1.0,
+                1.0
+              ],
+              "intensity": 0.1,
+              "fade_ms": 40.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "show_skill_shot",
+      "duration_s": 1.0,
+      "looping": false,
+      "priority": 90,
+      "steps": [
+        {
+          "time_s": 0.0,
+          "lamps": [
+            {
+              "lamp_id": "lamp_top_lane_1",
+              "color": [
+                1.0,
+                0.9,
+                0.2
+              ],
+              "intensity": 1.5,
+              "fade_ms": 15.0
+            },
+            {
+              "lamp_id": "lamp_top_lane_2",
+              "color": [
+                1.0,
+                0.9,
+                0.2
+              ],
+              "intensity": 1.5,
+              "fade_ms": 15.0
+            }
+          ]
+        },
+        {
+          "time_s": 0.5,
+          "lamps": [
+            {
+              "lamp_id": "lamp_flash_lagoon",
+              "color": [
+                0.2,
+                1.0,
+                0.9
+              ],
+              "intensity": 1.2,
+              "fade_ms": 30.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "multiballs": [
+    {
+      "id": "mb_tidal_surge",
+      "name": "Tidal Surge",
+      "start_events": [
+        "ev_start_tidal_surge_mb"
+      ],
+      "ball_count": 3,
+      "ball_save_s": 15.0,
+      "add_a_ball_events": [
+        "ev_tidal_add_ball"
+      ],
+      "end_at_ball_count": 1,
+      "end_event": "ev_tidal_surge_ended",
+      "auto_launch_delay_ms": 400.0
+    }
+  ],
+  "flip_lock": null,
+  "video_modes": [
+    {
+      "id": "vm_reef_patrol",
+      "title": "REEF PATROL",
+      "start_events": [
+        "ev_start_reef_patrol"
+      ],
+      "duration_s": 20.0,
+      "lanes_or_width": 5,
+      "points_per_hit": 150000,
+      "completion_bonus": 1500000,
+      "pause_physical_coils": true,
+      "end_event": "ev_reef_patrol_done"
+    }
+  ],
+  "wizard_requirements": [
+    {
+      "id": "wiz_coral_crown",
+      "name": "Coral Crown",
+      "required_events_or_flags": [
+        "reef_drops_complete",
+        "ev_tidal_surge_ended"
+      ],
+      "min_completions": {
+        "mode_kelp_dive": 1
+      },
+      "unlock_event": "ev_coral_crown_ready",
+      "mode_id": null
+    }
+  ],
+  "workshop_drills": [
+    {
+      "id": "drill_cradle",
+      "name": "Flipper Cradle",
+      "technique": "Cradle",
+      "description": "Hold the left flipper raised and trap the rolling inlane ball cleanly at the base.",
+      "ball_spawn_pos": [
+        0.066,
+        0.31,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.145,
+        0.13,
+        0.0
+      ],
+      "target_zone_max": [
+        0.2,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.06,
+      "required_hold_s": 1.5,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_dead_flip",
+      "name": "Dead Flip",
+      "technique": "DeadFlip",
+      "description": "Leave the left flipper down so the incoming ball dead-bounces smoothly across to the right flipper.",
+      "ball_spawn_pos": [
+        0.27,
+        0.37,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        -0.48,
+        -1.25,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.255,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.325,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.45,
+      "required_hold_s": 0.8,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_post_pass",
+      "name": "Post Pass",
+      "technique": "PostPass",
+      "description": "Softly bounce the ball off a lower rubber post across to the opposite flipper.",
+      "ball_spawn_pos": [
+        0.172,
+        0.158,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.05,
+        -0.05,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.265,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.325,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.5,
+      "required_hold_s": 0.8,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_tap_pass",
+      "name": "Tap Pass",
+      "technique": "TapPass",
+      "description": "Tap the left flipper lightly to pop the cradled ball across the center gap to the right flipper.",
+      "ball_spawn_pos": [
+        0.178,
+        0.15,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.06,
+        -0.04,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.265,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.325,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.45,
+      "required_hold_s": 0.7,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_live_catch",
+      "name": "Live Catch",
+      "technique": "LiveCatch",
+      "description": "Time the flipper rise so the bat meets the fast descending ball at apex and absorbs its momentum.",
+      "ball_spawn_pos": [
+        0.19,
+        0.42,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        -0.04,
+        -1.75,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.15,
+        0.13,
+        0.0
+      ],
+      "target_zone_max": [
+        0.215,
+        0.19,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.18,
+      "required_hold_s": 1.0,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_drop_catch",
+      "name": "Drop Catch",
+      "technique": "DropCatch",
+      "description": "Hold the left flipper raised and release right at ball impact to kill bounce and settle the ball.",
+      "ball_spawn_pos": [
+        0.185,
+        0.38,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        -0.02,
+        -1.5,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.145,
+        0.125,
+        0.0
+      ],
+      "target_zone_max": [
+        0.215,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.14,
+      "required_hold_s": 1.0,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    },
+    {
+      "id": "drill_nudge_pass",
+      "name": "Nudge Pass",
+      "technique": "NudgePass",
+      "description": "Use a crisp lateral nudge to save a threatening center/outlane ball onto an active flipper.",
+      "ball_spawn_pos": [
+        0.215,
+        0.22,
+        0.0135
+      ],
+      "ball_spawn_vel": [
+        0.05,
+        -0.85,
+        0.0
+      ],
+      "ball_spawn_omega": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_zone_min": [
+        0.265,
+        0.12,
+        0.0
+      ],
+      "target_zone_max": [
+        0.335,
+        0.185,
+        0.04
+      ],
+      "max_exit_speed_mps": 0.5,
+      "required_hold_s": 0.6,
+      "timeout_s": 8.0,
+      "success_switch_ids": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc_coral_basic_flow",
+      "name": "Coral Drift Skill Shot, Drop Bank And Tidal Surge Multiball",
+      "tournament": false,
+      "num_players": 1,
+      "steps": [
+        {
+          "dt_ms": 50,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 100,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_shooter_lane",
+            "closed": false
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_top_lane_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_drop_1",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_drop_2",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 150,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_drop_3",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_tide_enter",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 250,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_tide_exit",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 200,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_spiral_enter",
+            "closed": true
+          }
+        },
+        {
+          "dt_ms": 250,
+          "action": {
+            "type": "Switch",
+            "switch_id": "sw_spiral_exit",
+            "closed": true
+          }
+        }
+      ],
+      "expectations": {
+        "min_score": 2500000,
+        "active_modes": [
+          "mode_reef_base",
+          "mode_tidal_surge"
+        ],
+        "inactive_modes": [
+          "mode_skill_shot"
+        ],
+        "flags_set": [
+          "reef_drops_complete",
+          "tidal_surge_lit"
+        ],
+        "counters": {
+          "pearl_drops_hit": 3.0
+        },
+        "balls_in_play": 4,
+        "current_ball": 1,
+        "current_player": 1
+      }
+    }
+  ]
+}

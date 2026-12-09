@@ -1,0 +1,728 @@
+{
+  "switches": [
+    {
+      "id": "sw_flip_l_eos",
+      "number": 1,
+      "name": "Left Flipper EOS",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_flip_r_eos",
+      "number": 2,
+      "name": "Right Flipper EOS",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_flip_upper_eos",
+      "number": 3,
+      "name": "Upper Right Flipper EOS",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_sling_l",
+      "number": 4,
+      "name": "Left Slingshot",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_sling_r",
+      "number": 5,
+      "name": "Right Slingshot",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_outlane_l",
+      "number": 6,
+      "name": "Left Outlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_inlane_l",
+      "number": 7,
+      "name": "Left Inlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_inlane_r",
+      "number": 8,
+      "name": "Right Inlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_outlane_r",
+      "number": 9,
+      "name": "Right Outlane",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_pop_1",
+      "number": 10,
+      "name": "Coral Pop Top",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_pop_2",
+      "number": 11,
+      "name": "Coral Pop Left",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_pop_3",
+      "number": 12,
+      "name": "Coral Pop Right",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_spinner_kelp",
+      "number": 13,
+      "name": "Kelp Spinner",
+      "debounce_ms": 1.0,
+      "latency_ms": 0.5,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_left_orbit",
+      "number": 14,
+      "name": "Left Reef Orbit",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_right_orbit",
+      "number": 15,
+      "name": "Right Reef Orbit",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_drop_1",
+      "number": 16,
+      "name": "Pearl Drop 1",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_drop_2",
+      "number": 17,
+      "name": "Pearl Drop 2",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_drop_3",
+      "number": 18,
+      "name": "Pearl Drop 3",
+      "debounce_ms": 3.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_captive_pearl",
+      "number": 19,
+      "name": "Captive Pearl",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_tide_enter",
+      "number": 20,
+      "name": "Tide Ramp Entry",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_tide_exit",
+      "number": 21,
+      "name": "Tide Ramp Exit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_spiral_enter",
+      "number": 22,
+      "name": "Reef Spiral Entry",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_spiral_exit",
+      "number": 23,
+      "name": "Reef Spiral Exit",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_top_lane_1",
+      "number": 24,
+      "name": "Top Reef Lane L",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_top_lane_2",
+      "number": 25,
+      "name": "Top Reef Lane R",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_shooter_lane",
+      "number": 26,
+      "name": "Shooter Lane",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_shooter_gate",
+      "number": 27,
+      "name": "Shooter Exit Gate",
+      "debounce_ms": 2.0,
+      "latency_ms": 1.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_jam",
+      "number": 28,
+      "name": "Trough Jam",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_1",
+      "number": 29,
+      "name": "Trough Slot 1",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_2",
+      "number": 30,
+      "name": "Trough Slot 2",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_3",
+      "number": 31,
+      "name": "Trough Slot 3",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    },
+    {
+      "id": "sw_trough_4",
+      "number": 32,
+      "name": "Trough Slot 4",
+      "debounce_ms": 5.0,
+      "latency_ms": 2.0,
+      "normally_closed": false
+    }
+  ],
+  "coils": [
+    {
+      "id": "coil_flip_l",
+      "number": 1,
+      "name": "Left Flipper",
+      "pulse_ms": 34.0,
+      "hold_pwm": 0.2,
+      "max_force": 45.0,
+      "min_off_ms": 5.0
+    },
+    {
+      "id": "coil_flip_r",
+      "number": 2,
+      "name": "Right Flipper",
+      "pulse_ms": 34.0,
+      "hold_pwm": 0.2,
+      "max_force": 45.0,
+      "min_off_ms": 5.0
+    },
+    {
+      "id": "coil_flip_upper_r",
+      "number": 3,
+      "name": "Upper Right Flipper",
+      "pulse_ms": 28.0,
+      "hold_pwm": 0.18,
+      "max_force": 36.0,
+      "min_off_ms": 5.0
+    },
+    {
+      "id": "coil_sling_l",
+      "number": 4,
+      "name": "Left Slingshot",
+      "pulse_ms": 22.0,
+      "hold_pwm": 0.0,
+      "max_force": 30.0,
+      "min_off_ms": 20.0
+    },
+    {
+      "id": "coil_sling_r",
+      "number": 5,
+      "name": "Right Slingshot",
+      "pulse_ms": 22.0,
+      "hold_pwm": 0.0,
+      "max_force": 30.0,
+      "min_off_ms": 20.0
+    },
+    {
+      "id": "coil_pop_1",
+      "number": 6,
+      "name": "Coral Pop Top",
+      "pulse_ms": 20.0,
+      "hold_pwm": 0.0,
+      "max_force": 34.0,
+      "min_off_ms": 25.0
+    },
+    {
+      "id": "coil_pop_2",
+      "number": 7,
+      "name": "Coral Pop Left",
+      "pulse_ms": 20.0,
+      "hold_pwm": 0.0,
+      "max_force": 34.0,
+      "min_off_ms": 25.0
+    },
+    {
+      "id": "coil_pop_3",
+      "number": 8,
+      "name": "Coral Pop Right",
+      "pulse_ms": 20.0,
+      "hold_pwm": 0.0,
+      "max_force": 34.0,
+      "min_off_ms": 25.0
+    },
+    {
+      "id": "coil_drop_reset",
+      "number": 9,
+      "name": "Pearl Drop Bank Reset",
+      "pulse_ms": 40.0,
+      "hold_pwm": 0.0,
+      "max_force": 28.0,
+      "min_off_ms": 60.0
+    },
+    {
+      "id": "coil_auto_plunge",
+      "number": 10,
+      "name": "Auto Plunger",
+      "pulse_ms": 32.0,
+      "hold_pwm": 0.0,
+      "max_force": 42.0,
+      "min_off_ms": 100.0
+    },
+    {
+      "id": "coil_trough_eject",
+      "number": 11,
+      "name": "Trough Eject",
+      "pulse_ms": 28.0,
+      "hold_pwm": 0.0,
+      "max_force": 28.0,
+      "min_off_ms": 100.0
+    }
+  ],
+  "lamps": [
+    {
+      "id": "lamp_tide_arrow",
+      "number": 1,
+      "name": "Tide Ramp Arrow",
+      "pos": [
+        0.13,
+        0.565,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.1,
+        0.9,
+        0.95
+      ]
+    },
+    {
+      "id": "lamp_spiral_arrow",
+      "number": 2,
+      "name": "Reef Spiral Arrow",
+      "pos": [
+        0.275,
+        0.61,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.45,
+        0.3
+      ]
+    },
+    {
+      "id": "lamp_orbit_l",
+      "number": 3,
+      "name": "Kelp Orbit Arrow",
+      "pos": [
+        0.025,
+        0.56,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.95,
+        0.55
+      ]
+    },
+    {
+      "id": "lamp_orbit_r",
+      "number": 4,
+      "name": "Current Orbit Arrow",
+      "pos": [
+        0.445,
+        0.64,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.2,
+        0.95,
+        0.55
+      ]
+    },
+    {
+      "id": "lamp_pearl_1",
+      "number": 5,
+      "name": "Pearl Drop 1",
+      "pos": [
+        0.085,
+        0.44,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.92,
+        0.65
+      ]
+    },
+    {
+      "id": "lamp_pearl_2",
+      "number": 6,
+      "name": "Pearl Drop 2",
+      "pos": [
+        0.089,
+        0.482,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.92,
+        0.65
+      ]
+    },
+    {
+      "id": "lamp_pearl_3",
+      "number": 7,
+      "name": "Pearl Drop 3",
+      "pos": [
+        0.093,
+        0.524,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        1.0,
+        0.92,
+        0.65
+      ]
+    },
+    {
+      "id": "lamp_captive_pearl",
+      "number": 8,
+      "name": "Captive Pearl Glow",
+      "pos": [
+        0.215,
+        0.45,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 8.0,
+      "default_color": [
+        0.95,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_dive_kelp",
+      "number": 9,
+      "name": "Kelp Dive Center",
+      "pos": [
+        0.215,
+        0.34,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 10.0,
+      "default_color": [
+        0.15,
+        0.9,
+        0.65
+      ]
+    },
+    {
+      "id": "lamp_dive_abyss",
+      "number": 10,
+      "name": "Abyss Run Center",
+      "pos": [
+        0.235,
+        0.375,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 10.0,
+      "default_color": [
+        0.2,
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_dive_biolum",
+      "number": 11,
+      "name": "Bioluminescence Center",
+      "pos": [
+        0.255,
+        0.34,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 10.0,
+      "default_color": [
+        0.35,
+        1.0,
+        0.95
+      ]
+    },
+    {
+      "id": "lamp_tidal_surge",
+      "number": 12,
+      "name": "Tidal Surge Multiball",
+      "pos": [
+        0.235,
+        0.415,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 10.0,
+      "default_color": [
+        1.0,
+        0.78,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_top_lane_1",
+      "number": 13,
+      "name": "Top Lane Left",
+      "pos": [
+        0.302,
+        0.945,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 6.0,
+      "default_color": [
+        0.2,
+        0.95,
+        0.9
+      ]
+    },
+    {
+      "id": "lamp_top_lane_2",
+      "number": 14,
+      "name": "Top Lane Right",
+      "pos": [
+        0.368,
+        0.945,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 6.0,
+      "default_color": [
+        0.2,
+        0.95,
+        0.9
+      ]
+    },
+    {
+      "id": "lamp_shoot_again",
+      "number": 15,
+      "name": "Shoot Again",
+      "pos": [
+        0.235,
+        0.195,
+        0.001
+      ],
+      "kind": "Insert",
+      "rise_ms": 10.0,
+      "default_color": [
+        1.0,
+        0.45,
+        0.15
+      ]
+    },
+    {
+      "id": "lamp_flash_lagoon",
+      "number": 16,
+      "name": "Lagoon Flasher",
+      "pos": [
+        0.335,
+        0.82,
+        0.045
+      ],
+      "kind": "Flasher",
+      "rise_ms": 5.0,
+      "default_color": [
+        0.2,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_flash_reef",
+      "number": 17,
+      "name": "Reef Crest Flasher",
+      "pos": [
+        0.13,
+        0.88,
+        0.065
+      ],
+      "kind": "Flasher",
+      "rise_ms": 5.0,
+      "default_color": [
+        1.0,
+        0.55,
+        0.25
+      ]
+    },
+    {
+      "id": "lamp_gi_lower_l",
+      "number": 18,
+      "name": "GI Lower Left",
+      "pos": [
+        0.08,
+        0.24,
+        0.055
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.75,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_lower_r",
+      "number": 19,
+      "name": "GI Lower Right",
+      "pos": [
+        0.39,
+        0.24,
+        0.055
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.75,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_upper_l",
+      "number": 20,
+      "name": "GI Upper Left",
+      "pos": [
+        0.11,
+        0.78,
+        0.06
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        0.7,
+        0.92,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp_gi_upper_r",
+      "number": 21,
+      "name": "GI Upper Right",
+      "pos": [
+        0.37,
+        0.78,
+        0.06
+      ],
+      "kind": "Gi",
+      "rise_ms": 15.0,
+      "default_color": [
+        1.0,
+        0.85,
+        0.75
+      ]
+    }
+  ],
+  "motors": [],
+  "shaker": {
+    "id": "shaker_main",
+    "number": 1,
+    "name": "Reef Rumble Shaker",
+    "max_amplitude": 0.9,
+    "frequency_hz": 22.0
+  }
+}
