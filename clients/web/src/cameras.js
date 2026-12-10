@@ -10,7 +10,7 @@ export class CameraRig {
     this.length = dimensions.length || 1.0668;
 
     this.preset = 'standing';
-    this.fov = 44;
+    this.fov = 38;
     this.eyeHeightM = 1.80;
     this.pitchOffsetDeg = 0;
 
@@ -77,7 +77,6 @@ export class CameraRig {
     this.orbitControls.enabled = preset === 'orbit';
 
     if (preset === 'orbit') {
-      // Seed orbit target gently near playfield center while preserving current view
       this.orbitControls.target.set(0, 0.02, 0.04);
       this.orbitControls.update();
     } else {
@@ -87,18 +86,17 @@ export class CameraRig {
   }
 
   _updatePresetPose() {
-    const W = this.width;
     const L = this.length;
     const pitchRad = THREE.MathUtils.degToRad(this.pitchOffsetDeg);
 
     if (this.preset === 'standing') {
-      // Cabinet drain edge is ~0.90 m off floor; eye sits behind drain at Z_3d > L/2
-      const eyeAbovePlayfield = Math.max(0.48, this.eyeHeightM - 0.88);
-      const standBackZ = L * 0.5 + 0.44;
+      // Tight arcade player stance: fills ~90% of viewport height from lockdown bar to upper arch
+      const eyeAbovePlayfield = Math.max(0.62, 0.90 + (this.eyeHeightM - 1.80) * 0.55);
+      const standBackZ = L * 0.5 + 0.45;
       this.perspCamera.up.set(0, 1, 0);
       this.perspCamera.position.set(0, eyeAbovePlayfield, standBackZ);
 
-      const baseTarget = new THREE.Vector3(0, 0.02, 0.04);
+      const baseTarget = new THREE.Vector3(0, 0.02, L * 0.115);
       const offset = baseTarget.clone().sub(this.perspCamera.position);
       const cosP = Math.cos(pitchRad);
       const sinP = Math.sin(pitchRad);
@@ -108,7 +106,7 @@ export class CameraRig {
       offset.z = rotZ;
       this.perspCamera.lookAt(this.perspCamera.position.clone().add(offset));
     } else if (this.preset === 'topdown') {
-      const halfSpan = (L * 0.56);
+      const halfSpan = L * 0.54;
       const fovRad = THREE.MathUtils.degToRad(this.fov);
       const dist = halfSpan / Math.tan(fovRad * 0.5);
       this.perspCamera.up.set(0, 0, -1);

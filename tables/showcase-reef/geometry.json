@@ -354,1835 +354,6 @@
       "layer_mask": 4294967295
     },
     {
-      "id": "col_upper_arch_z0_0",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.51835,
-          0.811125,
-          0.0135
-        ],
-        "b": [
-          0.516128,
-          0.845019,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_1",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.516128,
-          0.845019,
-          0.0135
-        ],
-        "b": [
-          0.509502,
-          0.878334,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_2",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.509502,
-          0.878334,
-          0.0135
-        ],
-        "b": [
-          0.498583,
-          0.910498,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_3",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.498583,
-          0.910498,
-          0.0135
-        ],
-        "b": [
-          0.48356,
-          0.940962,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_4",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.48356,
-          0.940962,
-          0.0135
-        ],
-        "b": [
-          0.464689,
-          0.969205,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_5",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.464689,
-          0.969205,
-          0.0135
-        ],
-        "b": [
-          0.442293,
-          0.994743,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_6",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.442293,
-          0.994743,
-          0.0135
-        ],
-        "b": [
-          0.416755,
-          1.017139,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_7",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.416755,
-          1.017139,
-          0.0135
-        ],
-        "b": [
-          0.388513,
-          1.03601,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_8",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.388513,
-          1.03601,
-          0.0135
-        ],
-        "b": [
-          0.358048,
-          1.051033,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_9",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.358048,
-          1.051033,
-          0.0135
-        ],
-        "b": [
-          0.325884,
-          1.061952,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_10",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.325884,
-          1.061952,
-          0.0135
-        ],
-        "b": [
-          0.292569,
-          1.068578,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_11",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.292569,
-          1.068578,
-          0.0135
-        ],
-        "b": [
-          0.258675,
-          1.0708,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_12",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.258675,
-          1.0708,
-          0.0135
-        ],
-        "b": [
-          0.224781,
-          1.068578,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_13",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.224781,
-          1.068578,
-          0.0135
-        ],
-        "b": [
-          0.191466,
-          1.061952,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_14",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.191466,
-          1.061952,
-          0.0135
-        ],
-        "b": [
-          0.159302,
-          1.051033,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_15",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.159302,
-          1.051033,
-          0.0135
-        ],
-        "b": [
-          0.128838,
-          1.03601,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_16",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.128838,
-          1.03601,
-          0.0135
-        ],
-        "b": [
-          0.100595,
-          1.017139,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_17",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.100595,
-          1.017139,
-          0.0135
-        ],
-        "b": [
-          0.075057,
-          0.994743,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_18",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.075057,
-          0.994743,
-          0.0135
-        ],
-        "b": [
-          0.052661,
-          0.969205,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_19",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.052661,
-          0.969205,
-          0.0135
-        ],
-        "b": [
-          0.03379,
-          0.940962,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_20",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.03379,
-          0.940962,
-          0.0135
-        ],
-        "b": [
-          0.018767,
-          0.910498,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_21",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.018767,
-          0.910498,
-          0.0135
-        ],
-        "b": [
-          0.007848,
-          0.878334,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_22",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.007848,
-          0.878334,
-          0.0135
-        ],
-        "b": [
-          0.001222,
-          0.845019,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z0_23",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.001222,
-          0.845019,
-          0.0135
-        ],
-        "b": [
-          -0.001,
-          0.811125,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_0",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.51835,
-          0.811125,
-          0.026
-        ],
-        "b": [
-          0.516128,
-          0.845019,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_1",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.516128,
-          0.845019,
-          0.026
-        ],
-        "b": [
-          0.509502,
-          0.878334,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_2",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.509502,
-          0.878334,
-          0.026
-        ],
-        "b": [
-          0.498583,
-          0.910498,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_3",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.498583,
-          0.910498,
-          0.026
-        ],
-        "b": [
-          0.48356,
-          0.940962,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_4",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.48356,
-          0.940962,
-          0.026
-        ],
-        "b": [
-          0.464689,
-          0.969205,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_5",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.464689,
-          0.969205,
-          0.026
-        ],
-        "b": [
-          0.442293,
-          0.994743,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_6",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.442293,
-          0.994743,
-          0.026
-        ],
-        "b": [
-          0.416755,
-          1.017139,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_7",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.416755,
-          1.017139,
-          0.026
-        ],
-        "b": [
-          0.388513,
-          1.03601,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_8",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.388513,
-          1.03601,
-          0.026
-        ],
-        "b": [
-          0.358048,
-          1.051033,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_9",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.358048,
-          1.051033,
-          0.026
-        ],
-        "b": [
-          0.325884,
-          1.061952,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_10",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.325884,
-          1.061952,
-          0.026
-        ],
-        "b": [
-          0.292569,
-          1.068578,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_11",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.292569,
-          1.068578,
-          0.026
-        ],
-        "b": [
-          0.258675,
-          1.0708,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_12",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.258675,
-          1.0708,
-          0.026
-        ],
-        "b": [
-          0.224781,
-          1.068578,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_13",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.224781,
-          1.068578,
-          0.026
-        ],
-        "b": [
-          0.191466,
-          1.061952,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_14",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.191466,
-          1.061952,
-          0.026
-        ],
-        "b": [
-          0.159302,
-          1.051033,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_15",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.159302,
-          1.051033,
-          0.026
-        ],
-        "b": [
-          0.128838,
-          1.03601,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_16",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.128838,
-          1.03601,
-          0.026
-        ],
-        "b": [
-          0.100595,
-          1.017139,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_17",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.100595,
-          1.017139,
-          0.026
-        ],
-        "b": [
-          0.075057,
-          0.994743,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_18",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.075057,
-          0.994743,
-          0.026
-        ],
-        "b": [
-          0.052661,
-          0.969205,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_19",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.052661,
-          0.969205,
-          0.026
-        ],
-        "b": [
-          0.03379,
-          0.940962,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_20",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.03379,
-          0.940962,
-          0.026
-        ],
-        "b": [
-          0.018767,
-          0.910498,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_21",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.018767,
-          0.910498,
-          0.026
-        ],
-        "b": [
-          0.007848,
-          0.878334,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_22",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.007848,
-          0.878334,
-          0.026
-        ],
-        "b": [
-          0.001222,
-          0.845019,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_upper_arch_z1_23",
-      "material_id": "mat_metal",
-      "role": "Arch",
-      "color_hint": [
-        0.1,
-        0.72,
-        0.78,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.001222,
-          0.845019,
-          0.026
-        ],
-        "b": [
-          -0.001,
-          0.811125,
-          0.026
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_apron_l_0",
-      "material_id": "mat_metal",
-      "role": "Apron",
-      "color_hint": [
-        0.55,
-        0.58,
-        0.64,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.003,
-          0.12,
-          0.0135
-        ],
-        "b": [
-          0.165,
-          0.035,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_apron_r_0",
-      "material_id": "mat_metal",
-      "role": "Apron",
-      "color_hint": [
-        0.55,
-        0.58,
-        0.64,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.467,
-          0.12,
-          0.0135
-        ],
-        "b": [
-          0.305,
-          0.035,
-          0.0135
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_apron_l_1",
-      "material_id": "mat_metal",
-      "role": "Apron",
-      "color_hint": [
-        0.55,
-        0.58,
-        0.64,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.003,
-          0.12,
-          0.024
-        ],
-        "b": [
-          0.165,
-          0.035,
-          0.024
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_apron_r_1",
-      "material_id": "mat_metal",
-      "role": "Apron",
-      "color_hint": [
-        0.55,
-        0.58,
-        0.64,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.467,
-          0.12,
-          0.024
-        ],
-        "b": [
-          0.305,
-          0.035,
-          0.024
-        ],
-        "radius": 0.004
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_l_vert_0",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.045,
-          0.36,
-          0.0135
-        ],
-        "b": [
-          0.045,
-          0.23,
-          0.0135
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_l_diag_0",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.045,
-          0.23,
-          0.0135
-        ],
-        "b": [
-          0.148,
-          0.16,
-          0.0135
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_r_vert_0",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.425,
-          0.36,
-          0.0135
-        ],
-        "b": [
-          0.425,
-          0.23,
-          0.0135
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_r_diag_0",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.425,
-          0.23,
-          0.0135
-        ],
-        "b": [
-          0.322,
-          0.16,
-          0.0135
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_l_vert_1",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.045,
-          0.36,
-          0.024
-        ],
-        "b": [
-          0.045,
-          0.23,
-          0.024
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_l_diag_1",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.045,
-          0.23,
-          0.024
-        ],
-        "b": [
-          0.148,
-          0.16,
-          0.024
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_r_vert_1",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.425,
-          0.36,
-          0.024
-        ],
-        "b": [
-          0.425,
-          0.23,
-          0.024
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_inlane_div_r_diag_1",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.78,
-        0.8,
-        0.85,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.425,
-          0.23,
-          0.024
-        ],
-        "b": [
-          0.322,
-          0.16,
-          0.024
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_post_inlane_top_l",
-      "material_id": "mat_rubber",
-      "role": "Post",
-      "color_hint": [
-        0.9,
-        0.25,
-        0.2,
-        1.0
-      ],
-      "shape": {
-        "type": "Cylinder",
-        "base": [
-          0.045,
-          0.362,
-          0.0
-        ],
-        "axis": [
-          0.0,
-          0.0,
-          1.0
-        ],
-        "height": 0.028,
-        "radius": 0.0065
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_post_inlane_top_r",
-      "material_id": "mat_rubber",
-      "role": "Post",
-      "color_hint": [
-        0.9,
-        0.25,
-        0.2,
-        1.0
-      ],
-      "shape": {
-        "type": "Cylinder",
-        "base": [
-          0.425,
-          0.362,
-          0.0
-        ],
-        "axis": [
-          0.0,
-          0.0,
-          1.0
-        ],
-        "height": 0.028,
-        "radius": 0.0065
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_orbit_guide_l_0",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.2,
-        0.82,
-        0.86,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.045,
-          0.36,
-          0.0135
-        ],
-        "b": [
-          0.045,
-          0.79,
-          0.0135
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
       "id": "col_upper_flip_feed_0",
       "material_id": "mat_metal",
       "role": "Rail",
@@ -2232,35 +403,6 @@
           0.425,
           0.52,
           0.0135
-        ],
-        "radius": 0.003
-      },
-      "is_sensor": false,
-      "switch_id": null,
-      "visible": true,
-      "layer_mask": 4294967295
-    },
-    {
-      "id": "col_orbit_guide_l_1",
-      "material_id": "mat_metal",
-      "role": "Rail",
-      "color_hint": [
-        0.2,
-        0.82,
-        0.86,
-        1.0
-      ],
-      "shape": {
-        "type": "Capsule",
-        "a": [
-          0.045,
-          0.36,
-          0.024
-        ],
-        "b": [
-          0.045,
-          0.79,
-          0.024
         ],
         "radius": 0.003
       },
@@ -3241,17 +1383,17 @@
           [
             0.0575,
             0.56,
-            0.019
+            0.034
           ],
           [
             0.0575,
             0.39,
-            0.007
+            0.034
           ],
           [
             0.0575,
             0.32,
-            0.002
+            0.034
           ]
         ],
         "path_b": [
@@ -3278,17 +1420,17 @@
           [
             0.0765,
             0.56,
-            0.019
+            0.034
           ],
           [
             0.0765,
             0.39,
-            0.007
+            0.034
           ],
           [
             0.0765,
             0.32,
-            0.002
+            0.034
           ]
         ],
         "wire_radius": 0.0025
@@ -3492,7 +1634,7 @@
         "b": [
           0.0495,
           0.56,
-          0.035
+          0.05
         ],
         "radius": 0.0022
       },
@@ -3521,7 +1663,7 @@
         "b": [
           0.0845,
           0.56,
-          0.035
+          0.05
         ],
         "radius": 0.0022
       },
@@ -3545,12 +1687,12 @@
         "a": [
           0.0495,
           0.56,
-          0.035
+          0.05
         ],
         "b": [
           0.0495,
           0.39,
-          0.023
+          0.05
         ],
         "radius": 0.0022
       },
@@ -3574,12 +1716,12 @@
         "a": [
           0.0845,
           0.56,
-          0.035
+          0.05
         ],
         "b": [
           0.0845,
           0.39,
-          0.023
+          0.05
         ],
         "radius": 0.0022
       },
@@ -3603,12 +1745,12 @@
         "a": [
           0.0495,
           0.39,
-          0.023
+          0.05
         ],
         "b": [
           0.0495,
           0.32,
-          0.018
+          0.05
         ],
         "radius": 0.0022
       },
@@ -3632,12 +1774,12 @@
         "a": [
           0.0845,
           0.39,
-          0.023
+          0.05
         ],
         "b": [
           0.0845,
           0.32,
-          0.018
+          0.05
         ],
         "radius": 0.0022
       },
@@ -4223,17 +2365,17 @@
           [
             0.420595,
             0.481338,
-            0.018
+            0.034
           ],
           [
             0.393632,
             0.381581,
-            0.007
+            0.034
           ],
           [
             0.3935,
             0.32,
-            0.002
+            0.034
           ]
         ],
         "path_b": [
@@ -4255,17 +2397,17 @@
           [
             0.439405,
             0.478662,
-            0.018
+            0.034
           ],
           [
             0.412368,
             0.378419,
-            0.007
+            0.034
           ],
           [
             0.4125,
             0.32,
-            0.002
+            0.034
           ]
         ],
         "wire_radius": 0.0025
@@ -4411,7 +2553,7 @@
         "b": [
           0.412534,
           0.481092,
-          0.034
+          0.05
         ],
         "radius": 0.0022
       },
@@ -4440,7 +2582,7 @@
         "b": [
           0.447466,
           0.478908,
-          0.034
+          0.05
         ],
         "radius": 0.0022
       },
@@ -4464,12 +2606,12 @@
         "a": [
           0.413105,
           0.484562,
-          0.034
+          0.05
         ],
         "b": [
           0.386105,
           0.384562,
-          0.023
+          0.05
         ],
         "radius": 0.0022
       },
@@ -4493,12 +2635,12 @@
         "a": [
           0.446895,
           0.475438,
-          0.034
+          0.05
         ],
         "b": [
           0.419895,
           0.375438,
-          0.023
+          0.05
         ],
         "radius": 0.0022
       },
@@ -4522,12 +2664,12 @@
         "a": [
           0.3855,
           0.38,
-          0.023
+          0.05
         ],
         "b": [
           0.3855,
           0.32,
-          0.018
+          0.05
         ],
         "radius": 0.0022
       },
@@ -4551,12 +2693,12 @@
         "a": [
           0.4205,
           0.38,
-          0.023
+          0.05
         ],
         "b": [
           0.4205,
           0.32,
-          0.018
+          0.05
         ],
         "radius": 0.0022
       },
@@ -4573,8 +2715,8 @@
       "shape": {
         "type": "Disk",
         "center": [
-          0.022,
-          0.25,
+          0.024,
+          0.245,
           0.001
         ],
         "normal": [
@@ -4598,8 +2740,8 @@
       "shape": {
         "type": "Disk",
         "center": [
-          0.067,
-          0.25,
+          0.07,
+          0.245,
           0.001
         ],
         "normal": [
@@ -4623,8 +2765,8 @@
       "shape": {
         "type": "Disk",
         "center": [
-          0.403,
-          0.25,
+          0.4,
+          0.245,
           0.001
         ],
         "normal": [
@@ -4648,8 +2790,8 @@
       "shape": {
         "type": "Disk",
         "center": [
-          0.448,
-          0.25,
+          0.446,
+          0.245,
           0.001
         ],
         "normal": [
@@ -4863,6 +3005,2214 @@
       "is_sensor": true,
       "switch_id": "sw_spiral_exit",
       "visible": false,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_0",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.513,
+          0.785,
+          0.0135
+        ],
+        "b": [
+          0.511819,
+          0.813716,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_1",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.511819,
+          0.813716,
+          0.0135
+        ],
+        "b": [
+          0.508298,
+          0.84194,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_2",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.508298,
+          0.84194,
+          0.0135
+        ],
+        "b": [
+          0.502495,
+          0.86919,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_3",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.502495,
+          0.86919,
+          0.0135
+        ],
+        "b": [
+          0.494512,
+          0.895,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_4",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.494512,
+          0.895,
+          0.0135
+        ],
+        "b": [
+          0.484483,
+          0.918928,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_5",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.484483,
+          0.918928,
+          0.0135
+        ],
+        "b": [
+          0.472581,
+          0.940563,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_6",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.472581,
+          0.940563,
+          0.0135
+        ],
+        "b": [
+          0.459009,
+          0.959538,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_7",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.459009,
+          0.959538,
+          0.0135
+        ],
+        "b": [
+          0.444,
+          0.975526,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_8",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.444,
+          0.975526,
+          0.0135
+        ],
+        "b": [
+          0.42781,
+          0.988253,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_9",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.42781,
+          0.988253,
+          0.0135
+        ],
+        "b": [
+          0.410717,
+          0.997504,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_10",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.410717,
+          0.997504,
+          0.0135
+        ],
+        "b": [
+          0.393013,
+          1.003118,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_11",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.393013,
+          1.003118,
+          0.0135
+        ],
+        "b": [
+          0.375,
+          1.005,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_12",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.375,
+          1.005,
+          0.0135
+        ],
+        "b": [
+          0.32,
+          1.012,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_13",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.32,
+          1.012,
+          0.0135
+        ],
+        "b": [
+          0.258,
+          1.016,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_14",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.258,
+          1.016,
+          0.0135
+        ],
+        "b": [
+          0.224716,
+          1.014024,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_15",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.224716,
+          1.014024,
+          0.0135
+        ],
+        "b": [
+          0.192001,
+          1.008129,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_16",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.192001,
+          1.008129,
+          0.0135
+        ],
+        "b": [
+          0.160416,
+          0.998416,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_17",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.160416,
+          0.998416,
+          0.0135
+        ],
+        "b": [
+          0.1305,
+          0.985052,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_18",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.1305,
+          0.985052,
+          0.0135
+        ],
+        "b": [
+          0.102766,
+          0.968265,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_19",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.102766,
+          0.968265,
+          0.0135
+        ],
+        "b": [
+          0.077688,
+          0.948342,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_20",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.077688,
+          0.948342,
+          0.0135
+        ],
+        "b": [
+          0.055695,
+          0.925624,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_21",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.055695,
+          0.925624,
+          0.0135
+        ],
+        "b": [
+          0.037164,
+          0.9005,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_22",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.037164,
+          0.9005,
+          0.0135
+        ],
+        "b": [
+          0.022411,
+          0.8734,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_23",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.022411,
+          0.8734,
+          0.0135
+        ],
+        "b": [
+          0.011689,
+          0.844787,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_24",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.011689,
+          0.844787,
+          0.0135
+        ],
+        "b": [
+          0.005182,
+          0.815152,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z0_25",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.005182,
+          0.815152,
+          0.0135
+        ],
+        "b": [
+          0.003,
+          0.785,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_0",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.513,
+          0.785,
+          0.024
+        ],
+        "b": [
+          0.511819,
+          0.813716,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_1",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.511819,
+          0.813716,
+          0.024
+        ],
+        "b": [
+          0.508298,
+          0.84194,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_2",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.508298,
+          0.84194,
+          0.024
+        ],
+        "b": [
+          0.502495,
+          0.86919,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_3",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.502495,
+          0.86919,
+          0.024
+        ],
+        "b": [
+          0.494512,
+          0.895,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_4",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.494512,
+          0.895,
+          0.024
+        ],
+        "b": [
+          0.484483,
+          0.918928,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_5",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.484483,
+          0.918928,
+          0.024
+        ],
+        "b": [
+          0.472581,
+          0.940563,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_6",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.472581,
+          0.940563,
+          0.024
+        ],
+        "b": [
+          0.459009,
+          0.959538,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_7",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.459009,
+          0.959538,
+          0.024
+        ],
+        "b": [
+          0.444,
+          0.975526,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_8",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.444,
+          0.975526,
+          0.024
+        ],
+        "b": [
+          0.42781,
+          0.988253,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_9",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.42781,
+          0.988253,
+          0.024
+        ],
+        "b": [
+          0.410717,
+          0.997504,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_10",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.410717,
+          0.997504,
+          0.024
+        ],
+        "b": [
+          0.393013,
+          1.003118,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_11",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.393013,
+          1.003118,
+          0.024
+        ],
+        "b": [
+          0.375,
+          1.005,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_12",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.375,
+          1.005,
+          0.024
+        ],
+        "b": [
+          0.32,
+          1.012,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_13",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.32,
+          1.012,
+          0.024
+        ],
+        "b": [
+          0.258,
+          1.016,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_14",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.258,
+          1.016,
+          0.024
+        ],
+        "b": [
+          0.224716,
+          1.014024,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_15",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.224716,
+          1.014024,
+          0.024
+        ],
+        "b": [
+          0.192001,
+          1.008129,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_16",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.192001,
+          1.008129,
+          0.024
+        ],
+        "b": [
+          0.160416,
+          0.998416,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_17",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.160416,
+          0.998416,
+          0.024
+        ],
+        "b": [
+          0.1305,
+          0.985052,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_18",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.1305,
+          0.985052,
+          0.024
+        ],
+        "b": [
+          0.102766,
+          0.968265,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_19",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.102766,
+          0.968265,
+          0.024
+        ],
+        "b": [
+          0.077688,
+          0.948342,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_20",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.077688,
+          0.948342,
+          0.024
+        ],
+        "b": [
+          0.055695,
+          0.925624,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_21",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.055695,
+          0.925624,
+          0.024
+        ],
+        "b": [
+          0.037164,
+          0.9005,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_22",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.037164,
+          0.9005,
+          0.024
+        ],
+        "b": [
+          0.022411,
+          0.8734,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_23",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.022411,
+          0.8734,
+          0.024
+        ],
+        "b": [
+          0.011689,
+          0.844787,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_24",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.011689,
+          0.844787,
+          0.024
+        ],
+        "b": [
+          0.005182,
+          0.815152,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_upper_arch_z1_25",
+      "material_id": "mat_metal",
+      "role": "Arch",
+      "color_hint": [
+        0.45,
+        0.5,
+        0.56,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.005182,
+          0.815152,
+          0.024
+        ],
+        "b": [
+          0.003,
+          0.785,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_top_baffle_l_0",
+      "material_id": "mat_rubber",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.255,
+          1.012,
+          0.0135
+        ],
+        "b": [
+          0.266,
+          0.962,
+          0.0135
+        ],
+        "radius": 0.0055
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_top_baffle_l_1",
+      "material_id": "mat_rubber",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.255,
+          1.012,
+          0.024
+        ],
+        "b": [
+          0.266,
+          0.962,
+          0.024
+        ],
+        "radius": 0.0055
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_l_0",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.003,
+          0.125,
+          0.0135
+        ],
+        "b": [
+          0.155,
+          0.035,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_l_1",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.003,
+          0.125,
+          0.024
+        ],
+        "b": [
+          0.155,
+          0.035,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_r_0",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.125,
+          0.0135
+        ],
+        "b": [
+          0.315,
+          0.035,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_apron_r_1",
+      "material_id": "mat_metal",
+      "role": "Apron",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.125,
+          0.024
+        ],
+        "b": [
+          0.315,
+          0.035,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_vert_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.046,
+          0.334,
+          0.0135
+        ],
+        "b": [
+          0.046,
+          0.214,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_vert_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.046,
+          0.334,
+          0.024
+        ],
+        "b": [
+          0.046,
+          0.214,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_diag_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.046,
+          0.214,
+          0.0135
+        ],
+        "b": [
+          0.138,
+          0.162,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_l_diag_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.046,
+          0.214,
+          0.024
+        ],
+        "b": [
+          0.138,
+          0.162,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_post_inlane_top_l",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        0.85,
+        0.85,
+        0.88,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.046,
+          0.336,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_vert_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.424,
+          0.334,
+          0.0135
+        ],
+        "b": [
+          0.424,
+          0.214,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_vert_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.424,
+          0.334,
+          0.024
+        ],
+        "b": [
+          0.424,
+          0.214,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_diag_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.424,
+          0.214,
+          0.0135
+        ],
+        "b": [
+          0.332,
+          0.162,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_inlane_div_r_diag_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.424,
+          0.214,
+          0.024
+        ],
+        "b": [
+          0.332,
+          0.162,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_post_inlane_top_r",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        0.85,
+        0.85,
+        0.88,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.424,
+          0.336,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_outlane_guard_l_0",
+      "material_id": "mat_rubber",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.003,
+          0.402,
+          0.0135
+        ],
+        "b": [
+          0.034,
+          0.37,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_outlane_guard_l_1",
+      "material_id": "mat_rubber",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.003,
+          0.402,
+          0.024
+        ],
+        "b": [
+          0.034,
+          0.37,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_post_outlane_guard_l",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.034,
+          0.37,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_outlane_guard_r_0",
+      "material_id": "mat_rubber",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.402,
+          0.0135
+        ],
+        "b": [
+          0.436,
+          0.37,
+          0.0135
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_outlane_guard_r_1",
+      "material_id": "mat_rubber",
+      "role": "Guide",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.467,
+          0.402,
+          0.024
+        ],
+        "b": [
+          0.436,
+          0.37,
+          0.024
+        ],
+        "radius": 0.004
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_post_outlane_guard_r",
+      "material_id": "mat_rubber",
+      "role": "Post",
+      "color_hint": [
+        0.95,
+        0.45,
+        0.3,
+        1.0
+      ],
+      "shape": {
+        "type": "Cylinder",
+        "base": [
+          0.436,
+          0.37,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "height": 0.028,
+        "radius": 0.006
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_orbit_guide_l_0",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.046,
+          0.455,
+          0.0135
+        ],
+        "b": [
+          0.046,
+          0.79,
+          0.0135
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
+      "layer_mask": 4294967295
+    },
+    {
+      "id": "col_orbit_guide_l_1",
+      "material_id": "mat_metal",
+      "role": "Rail",
+      "color_hint": [
+        0.75,
+        0.78,
+        0.82,
+        1.0
+      ],
+      "shape": {
+        "type": "Capsule",
+        "a": [
+          0.046,
+          0.455,
+          0.024
+        ],
+        "b": [
+          0.046,
+          0.79,
+          0.024
+        ],
+        "radius": 0.003
+      },
+      "is_sensor": false,
+      "switch_id": null,
+      "visible": true,
       "layer_mask": 4294967295
     }
   ]

@@ -69,6 +69,7 @@ async function bootWorkbenchApp() {
     rightFlip: document.getElementById('hud-right-flip'),
     action: document.getElementById('hud-action'),
     plunge: document.getElementById('hud-plunge'),
+    plunger: document.getElementById('hud-plunge'),
   };
 
   let ui = null;
@@ -77,6 +78,9 @@ async function bootWorkbenchApp() {
     bridge,
     onVisualInput: (key, active) => {
       hudPills[key]?.classList.toggle('active', active);
+      if (key === 'action') {
+        renderer3d.setActionPressed(active);
+      }
     },
     onUiAction: (action) => {
       if (action === 'keymapChanged') {
@@ -88,7 +92,6 @@ async function bootWorkbenchApp() {
         const players = Number(document.getElementById('players-select').value);
         const tournament = document.getElementById('preset-select').value === 'tournament';
         bridge.startGame(players, tournament);
-        bridge.pushInput('Start');
       } else if (action === 'escapeOrService') {
         if (ui?.clickPlaceMode) {
           document.getElementById('btn-click-place').click();
@@ -304,6 +307,9 @@ async function bootWorkbenchApp() {
   const telemSpin = document.getElementById('telem-spin');
   const telemGamepad = document.getElementById('telem-gamepad');
   const tiltWarnPill = document.getElementById('hud-tilt-warn');
+  const plungerGauge = document.getElementById('plunger-gauge');
+  const plungerGaugeFill = document.getElementById('plunger-gauge-fill');
+  const plungerGaugePct = document.getElementById('plunger-gauge-pct');
 
   const frame = (nowMs) => {
     requestAnimationFrame(frame);
@@ -331,6 +337,15 @@ async function bootWorkbenchApp() {
       }
     } else {
       input.pollPerFrame(rawDt, null);
+    }
+
+    // Live vertical plunger power gauge
+    const pull = input.getPlungerPull();
+    if (plungerGauge && plungerGaugeFill && plungerGaugePct) {
+      const pct = Math.round(pull * 100);
+      plungerGauge.classList.toggle('active', pull > 0.01);
+      plungerGaugeFill.style.height = `${pct}%`;
+      plungerGaugePct.textContent = `${pct}%`;
     }
 
     const tableName = bridge.currentTable?.meta?.name || 'PINBALL 10KHZ';

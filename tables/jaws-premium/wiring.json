@@ -669,7 +669,7 @@
       "name": "Machete 2X+",
       "pos": [
         0.235,
-        0.255,
+        0.252,
         0.001
       ],
       "kind": "Insert",
@@ -685,8 +685,8 @@
       "number": 3,
       "name": "Left Inlane",
       "pos": [
-        0.067,
-        0.275,
+        0.07,
+        0.268,
         0.001
       ],
       "kind": "Insert",
@@ -702,8 +702,8 @@
       "number": 4,
       "name": "Right Inlane",
       "pos": [
-        0.403,
-        0.275,
+        0.4,
+        0.268,
         0.001
       ],
       "kind": "Insert",
@@ -720,7 +720,7 @@
       "name": "Life Ring",
       "pos": [
         0.024,
-        0.335,
+        0.32,
         0.001
       ],
       "kind": "Insert",
@@ -736,8 +736,8 @@
       "number": 6,
       "name": "Flip-Lock 20s",
       "pos": [
-        0.405,
-        0.425,
+        0.402,
+        0.43,
         0.001
       ],
       "kind": "Insert",
@@ -753,8 +753,8 @@
       "number": 7,
       "name": "Quickshot Lane",
       "pos": [
-        0.446,
-        0.46,
+        0.442,
+        0.485,
         0.001
       ],
       "kind": "Insert",
@@ -770,8 +770,8 @@
       "number": 8,
       "name": "Quickshot Fin",
       "pos": [
-        0.23,
-        0.43,
+        0.235,
+        0.425,
         0.001
       ],
       "kind": "Insert",
@@ -787,8 +787,8 @@
       "number": 9,
       "name": "Chum Line",
       "pos": [
-        0.23,
-        0.455,
+        0.235,
+        0.452,
         0.001
       ],
       "kind": "Insert",
@@ -804,7 +804,7 @@
       "number": 10,
       "name": "Fin Jackpot",
       "pos": [
-        0.23,
+        0.235,
         0.508,
         0.001
       ],
@@ -822,7 +822,7 @@
       "name": "Barrel 1",
       "pos": [
         0.195,
-        0.315,
+        0.312,
         0.001
       ],
       "kind": "Insert",
@@ -839,7 +839,7 @@
       "name": "Barrel 2",
       "pos": [
         0.235,
-        0.315,
+        0.312,
         0.001
       ],
       "kind": "Insert",
@@ -856,7 +856,7 @@
       "name": "Barrel 3",
       "pos": [
         0.275,
-        0.315,
+        0.312,
         0.001
       ],
       "kind": "Insert",
@@ -872,8 +872,8 @@
       "number": 14,
       "name": "Night Swim",
       "pos": [
-        0.185,
-        0.355,
+        0.175,
+        0.352,
         0.001
       ],
       "kind": "Insert",
@@ -889,8 +889,8 @@
       "number": 15,
       "name": "Beach Panic",
       "pos": [
-        0.21,
-        0.37,
+        0.205,
+        0.368,
         0.001
       ],
       "kind": "Insert",
@@ -907,7 +907,7 @@
       "name": "Scars",
       "pos": [
         0.235,
-        0.382,
+        0.378,
         0.001
       ],
       "kind": "Insert",
@@ -923,8 +923,8 @@
       "number": 17,
       "name": "Pond Attack",
       "pos": [
-        0.26,
-        0.37,
+        0.265,
+        0.368,
         0.001
       ],
       "kind": "Insert",
@@ -940,8 +940,8 @@
       "number": 18,
       "name": "Raft Attack",
       "pos": [
-        0.285,
-        0.355,
+        0.295,
+        0.352,
         0.001
       ],
       "kind": "Insert",
@@ -957,8 +957,8 @@
       "number": 19,
       "name": "Bounty Mako",
       "pos": [
-        0.175,
-        0.415,
+        0.141443,
+        0.444682,
         0.001
       ],
       "kind": "Insert",
@@ -974,8 +974,8 @@
       "number": 20,
       "name": "Bounty Thresher",
       "pos": [
-        0.205,
-        0.425,
+        0.168479,
+        0.471696,
         0.001
       ],
       "kind": "Insert",
@@ -991,8 +991,8 @@
       "number": 21,
       "name": "Bounty Hammerhead",
       "pos": [
-        0.235,
-        0.405,
+        0.220321,
+        0.485399,
         0.001
       ],
       "kind": "Insert",
@@ -1008,8 +1008,8 @@
       "number": 22,
       "name": "Bounty Tiger",
       "pos": [
-        0.265,
-        0.425,
+        0.277636,
+        0.480682,
         0.001
       ],
       "kind": "Insert",
@@ -1025,8 +1025,8 @@
       "number": 23,
       "name": "Bounty Great White",
       "pos": [
-        0.295,
-        0.415,
+        0.319052,
+        0.459302,
         0.001
       ],
       "kind": "Insert",
@@ -1042,8 +1042,8 @@
       "number": 24,
       "name": "Amity Beach",
       "pos": [
-        0.165,
-        0.505,
+        0.150948,
+        0.459302,
         0.001
       ],
       "kind": "Insert",
@@ -1059,8 +1059,8 @@
       "number": 25,
       "name": "South Beach",
       "pos": [
-        0.185,
-        0.525,
+        0.192364,
+        0.480682,
         0.001
       ],
       "kind": "Insert",
@@ -1076,8 +1076,8 @@
       "number": 26,
       "name": "Harbor Beach",
       "pos": [
-        0.285,
-        0.525,
+        0.249679,
+        0.485399,
         0.001
       ],
       "kind": "Insert",
@@ -1093,8 +1093,8 @@
       "number": 27,
       "name": "Cove Beach",
       "pos": [
-        0.305,
-        0.505,
+        0.301521,
+        0.471696,
         0.001
       ],
       "kind": "Insert",
@@ -1110,8 +1110,8 @@
       "number": 28,
       "name": "Pier Beach",
       "pos": [
-        0.325,
-        0.485,
+        0.328557,
+        0.444682,
         0.001
       ],
       "kind": "Insert",
@@ -1127,8 +1127,8 @@
       "number": 29,
       "name": "Fish Finder 1",
       "pos": [
-        0.088,
-        0.442,
+        0.072,
+        0.455,
         0.001
       ],
       "kind": "Insert",
@@ -1144,8 +1144,8 @@
       "number": 30,
       "name": "Fish Finder 2",
       "pos": [
-        0.093,
-        0.482,
+        0.078,
+        0.495,
         0.001
       ],
       "kind": "Insert",
@@ -1161,8 +1161,8 @@
       "number": 31,
       "name": "Fish Finder 3",
       "pos": [
-        0.098,
-        0.522,
+        0.084,
+        0.535,
         0.001
       ],
       "kind": "Insert",
@@ -1178,8 +1178,8 @@
       "number": 32,
       "name": "Fish Finder Lit",
       "pos": [
-        0.446,
-        0.515,
+        0.442,
+        0.525,
         0.001
       ],
       "kind": "Insert",
@@ -1195,8 +1195,8 @@
       "number": 33,
       "name": "Left Orbit Arrow",
       "pos": [
-        0.024,
-        0.54,
+        0.054,
+        0.578,
         0.001
       ],
       "kind": "Insert",
@@ -1212,8 +1212,8 @@
       "number": 34,
       "name": "Harpoon Arrow",
       "pos": [
-        0.067,
-        0.61,
+        0.185,
+        0.518,
         0.001
       ],
       "kind": "Insert",
@@ -1229,8 +1229,8 @@
       "number": 35,
       "name": "Wave Ramp Arrow",
       "pos": [
-        0.11,
-        0.61,
+        0.12,
+        0.555,
         0.001
       ],
       "kind": "Insert",
@@ -1246,8 +1246,8 @@
       "number": 36,
       "name": "Chum Bucket Arrow",
       "pos": [
-        0.175,
-        0.545,
+        0.184,
+        0.568,
         0.001
       ],
       "kind": "Insert",
@@ -1263,7 +1263,7 @@
       "number": 37,
       "name": "Boat Bash Arrow",
       "pos": [
-        0.246,
+        0.282,
         0.56,
         0.001
       ],
@@ -1280,8 +1280,8 @@
       "number": 38,
       "name": "Center Ramp Arrow",
       "pos": [
-        0.195,
-        0.66,
+        0.228,
+        0.665,
         0.001
       ],
       "kind": "Insert",
@@ -1297,8 +1297,8 @@
       "number": 39,
       "name": "Reel Spinner Arrow",
       "pos": [
-        0.335,
-        0.495,
+        0.39,
+        0.876,
         0.001
       ],
       "kind": "Insert",
@@ -1314,8 +1314,8 @@
       "number": 40,
       "name": "Quint's Shack Arrow",
       "pos": [
-        0.405,
-        0.545,
+        0.352,
+        0.57,
         0.001
       ],
       "kind": "Insert",
@@ -1331,8 +1331,8 @@
       "number": 41,
       "name": "Right Orbit Arrow",
       "pos": [
-        0.446,
-        0.59,
+        0.44,
+        0.635,
         0.001
       ],
       "kind": "Insert",
@@ -1348,8 +1348,8 @@
       "number": 42,
       "name": "Great White Opto",
       "pos": [
-        0.162,
-        0.62,
+        0.244,
+        0.555,
         0.001
       ],
       "kind": "Insert",
@@ -1365,9 +1365,9 @@
       "number": 43,
       "name": "Orca Wheel",
       "pos": [
-        0.325,
+        0.156,
         0.81,
-        0.069
+        0.07100000000000001
       ],
       "kind": "Insert",
       "rise_ms": 8.0,
@@ -1382,9 +1382,9 @@
       "number": 44,
       "name": "Orca Radio",
       "pos": [
-        0.275,
-        0.885,
-        0.069
+        0.168,
+        0.902,
+        0.07100000000000001
       ],
       "kind": "Insert",
       "rise_ms": 8.0,
@@ -1399,9 +1399,9 @@
       "number": 45,
       "name": "Lookout Tower",
       "pos": [
-        0.335,
-        0.855,
-        0.069
+        0.08,
+        0.848,
+        0.07100000000000001
       ],
       "kind": "Insert",
       "rise_ms": 8.0,
@@ -1416,9 +1416,9 @@
       "number": 46,
       "name": "Quint Combo",
       "pos": [
-        0.385,
-        0.85,
-        0.069
+        0.118,
+        0.78,
+        0.07100000000000001
       ],
       "kind": "Insert",
       "rise_ms": 8.0,
@@ -1433,8 +1433,8 @@
       "number": 47,
       "name": "Top Lane L",
       "pos": [
-        0.284,
-        0.945,
+        0.282,
+        0.906,
         0.001
       ],
       "kind": "Insert",
@@ -1450,8 +1450,8 @@
       "number": 48,
       "name": "Top Lane R",
       "pos": [
-        0.346,
-        0.945,
+        0.328,
+        0.906,
         0.001
       ],
       "kind": "Insert",
@@ -1467,7 +1467,7 @@
       "number": 49,
       "name": "Wizard 4th Of July",
       "pos": [
-        0.195,
+        0.19,
         0.28,
         0.001
       ],
@@ -1484,7 +1484,7 @@
       "number": 50,
       "name": "Wizard Great White",
       "pos": [
-        0.215,
+        0.22,
         0.28,
         0.001
       ],
@@ -1501,7 +1501,7 @@
       "number": 51,
       "name": "Wizard Super Cast",
       "pos": [
-        0.255,
+        0.25,
         0.28,
         0.001
       ],
@@ -1518,7 +1518,7 @@
       "number": 52,
       "name": "Wizard Say Ah",
       "pos": [
-        0.275,
+        0.28,
         0.28,
         0.001
       ],
@@ -1535,9 +1535,9 @@
       "number": 53,
       "name": "Boat Flasher",
       "pos": [
-        0.246,
-        0.695,
-        0.045
+        0.282,
+        0.706,
+        0.05
       ],
       "kind": "Flasher",
       "rise_ms": 5.0,
@@ -1552,8 +1552,8 @@
       "number": 54,
       "name": "Fin Flasher",
       "pos": [
-        0.23,
-        0.49,
+        0.235,
+        0.488,
         0.045
       ],
       "kind": "Flasher",
@@ -1569,9 +1569,9 @@
       "number": 55,
       "name": "Quint's Shack Flasher",
       "pos": [
-        0.415,
-        0.72,
-        0.125
+        0.356,
+        0.745,
+        0.128
       ],
       "kind": "Flasher",
       "rise_ms": 5.0,
@@ -1586,7 +1586,7 @@
       "number": 56,
       "name": "Orca Beacon Flasher",
       "pos": [
-        0.335,
+        0.11,
         0.96,
         0.125
       ],
@@ -1603,8 +1603,8 @@
       "number": 57,
       "name": "GI Lower Left",
       "pos": [
-        0.08,
-        0.24,
+        0.085,
+        0.245,
         0.055
       ],
       "kind": "Gi",
@@ -1620,8 +1620,8 @@
       "number": 58,
       "name": "GI Lower Right",
       "pos": [
-        0.39,
-        0.24,
+        0.385,
+        0.245,
         0.055
       ],
       "kind": "Gi",
@@ -1637,8 +1637,8 @@
       "number": 59,
       "name": "GI Mid Left",
       "pos": [
-        0.08,
-        0.56,
+        0.085,
+        0.545,
         0.055
       ],
       "kind": "Gi",
@@ -1654,8 +1654,8 @@
       "number": 60,
       "name": "GI Mid Right",
       "pos": [
-        0.39,
-        0.56,
+        0.395,
+        0.545,
         0.055
       ],
       "kind": "Gi",
@@ -1671,9 +1671,9 @@
       "number": 61,
       "name": "GI Upper Left",
       "pos": [
-        0.11,
+        0.115,
         0.82,
-        0.06
+        0.045
       ],
       "kind": "Gi",
       "rise_ms": 15.0,
@@ -1688,9 +1688,9 @@
       "number": 62,
       "name": "GI Upper Right",
       "pos": [
-        0.38,
-        0.82,
-        0.06
+        0.432,
+        0.828,
+        0.068
       ],
       "kind": "Gi",
       "rise_ms": 15.0,
@@ -1705,8 +1705,8 @@
       "number": 63,
       "name": "GI Orca Deck",
       "pos": [
-        0.33,
-        0.85,
+        0.115,
+        0.86,
         0.125
       ],
       "kind": "Gi",
@@ -1723,7 +1723,7 @@
       "name": "GI Apron",
       "pos": [
         0.235,
-        0.08,
+        0.085,
         0.045
       ],
       "kind": "Gi",

@@ -63,73 +63,73 @@ export class LcdDisplay {
     }
 
     // 2. Top Status Strip
-    ctx.fillStyle = 'rgba(20, 27, 36, 0.9)';
-    ctx.fillRect(0, 0, W, 40);
-    ctx.strokeStyle = 'rgba(56, 72, 92, 0.55)';
+    ctx.fillStyle = 'rgba(20, 27, 36, 0.94)';
+    ctx.fillRect(0, 0, W, 46);
+    ctx.strokeStyle = 'rgba(56, 72, 92, 0.6)';
     ctx.lineWidth = 1;
     ctx.beginPath();
-    ctx.moveTo(0, 40.5);
-    ctx.lineTo(W, 40.5);
+    ctx.moveTo(0, 46.5);
+    ctx.lineTo(W, 46.5);
     ctx.stroke();
 
-    ctx.font = '700 15px "JetBrains Mono", monospace';
+    ctx.font = '700 20px "JetBrains Mono", monospace';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillStyle = '#e2e8f0';
-    ctx.fillText(tableName.toUpperCase(), 18, 20);
+    ctx.fillStyle = '#f1f5f9';
+    ctx.fillText(tableName.toUpperCase(), 18, 23);
 
     // Game phase pill
     const phaseLabel = String(state.game_state || 'Attract').toUpperCase();
-    ctx.font = '700 13px "JetBrains Mono", monospace';
-    const phaseW = ctx.measureText(phaseLabel).width + 20;
-    ctx.fillStyle = isShowcase ? 'rgba(34, 211, 238, 0.16)' : 'rgba(245, 158, 11, 0.16)';
+    ctx.font = '700 16px "JetBrains Mono", monospace';
+    const phaseW = ctx.measureText(phaseLabel).width + 26;
+    ctx.fillStyle = isShowcase ? 'rgba(34, 211, 238, 0.18)' : 'rgba(245, 158, 11, 0.18)';
     ctx.strokeStyle = accent;
-    this._roundRect(ctx, W * 0.5 - phaseW * 0.5, 8, phaseW, 24, 4, true, true);
+    this._roundRect(ctx, W * 0.5 - phaseW * 0.5, 9, phaseW, 28, 5, true, true);
     ctx.textAlign = 'center';
     ctx.fillStyle = accent;
-    ctx.fillText(phaseLabel, W * 0.5, 20);
+    ctx.fillText(phaseLabel, W * 0.5, 23);
 
     // Right status: Ball counter + Ball Save + Tilt warnings
     ctx.textAlign = 'right';
-    ctx.fillStyle = '#cbd5e1';
-    ctx.font = '700 15px "JetBrains Mono", monospace';
+    ctx.fillStyle = '#e2e8f0';
+    ctx.font = '700 20px "JetBrains Mono", monospace';
     ctx.fillText(
       `BALL ${state.current_ball || 1} / ${state.balls_per_game || 3}`,
       W - 18,
-      20
+      23
     );
 
     if ((state.ball_save_remaining_s || 0) > 0) {
       const blink = Math.floor(now / 180) % 2 === 0;
       ctx.fillStyle = blink ? '#10b981' : '#065f46';
-      this._roundRect(ctx, W - 265, 8, 132, 24, 4, true, false);
+      this._roundRect(ctx, W - 310, 9, 150, 28, 5, true, false);
       ctx.textAlign = 'center';
       ctx.fillStyle = '#ecfdf5';
-      ctx.font = '700 12px "JetBrains Mono", monospace';
-      ctx.fillText(`SAVE ${state.ball_save_remaining_s.toFixed(1)}s`, W - 199, 20);
+      ctx.font = '700 15px "JetBrains Mono", monospace';
+      ctx.fillText(`SAVE ${state.ball_save_remaining_s.toFixed(1)}s`, W - 235, 23);
     }
 
     if ((cabinet.tilt_warnings || 0) > 0 && !cabinet.tilted) {
       ctx.fillStyle = 'rgba(245, 158, 11, 0.2)';
       ctx.strokeStyle = '#f59e0b';
-      this._roundRect(ctx, 250, 8, 116, 24, 4, true, true);
+      this._roundRect(ctx, 290, 9, 132, 28, 5, true, true);
       ctx.textAlign = 'center';
       ctx.fillStyle = '#fbbf24';
-      ctx.font = '700 12px "JetBrains Mono", monospace';
-      ctx.fillText(`WARN x${cabinet.tilt_warnings}`, 308, 20);
+      ctx.font = '700 15px "JetBrains Mono", monospace';
+      ctx.fillText(`WARN x${cabinet.tilt_warnings}`, 356, 23);
     }
 
     // 3. Tilted Full Override
     if (cabinet.tilted) {
       ctx.fillStyle = 'rgba(127, 29, 29, 0.25)';
-      ctx.fillRect(0, 41, W, H - 41);
+      ctx.fillRect(0, 47, W, H - 47);
       ctx.textAlign = 'center';
       ctx.fillStyle = '#ef4444';
-      ctx.font = '800 76px "JetBrains Mono", monospace';
-      ctx.fillText('T I L T', W * 0.5, H * 0.52);
+      ctx.font = '800 84px "JetBrains Mono", monospace';
+      ctx.fillText('T I L T', W * 0.5, H * 0.54);
       ctx.fillStyle = '#fca5a5';
-      ctx.font = '600 18px "Inter", sans-serif';
-      ctx.fillText('FLIPPERS & COILS LOCKED UNTIL BALL DRAIN', W * 0.5, H * 0.72);
+      ctx.font = '700 22px "Inter", sans-serif';
+      ctx.fillText('FLIPPERS & COILS LOCKED UNTIL BALL DRAIN', W * 0.5, H * 0.76);
       return;
     }
 
@@ -146,124 +146,125 @@ export class LcdDisplay {
 
     // Left / Center Primary Score Block
     const hasSidePanel = (state.active_modes?.length || 0) > 0 || (state.counters?.length || 0) > 0;
-    const scoreAreaW = hasSidePanel ? W * 0.62 : W;
+    const scoreAreaW = hasSidePanel ? W * 0.60 : W;
 
-    // Active Player Hero Score
+    // Active Player Hero Score (shifts cleanly below callout ribbon when a banner is active)
     const activeScore = scores[currPlayer - 1] ?? 0;
+    const hasBanner = Boolean(state.banner_title);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#94a3b8';
-    ctx.font = '700 14px "JetBrains Mono", monospace';
-    ctx.fillText(`PLAYER ${currPlayer}`, scoreAreaW * 0.5, 76);
+    ctx.font = '700 18px "JetBrains Mono", monospace';
+    ctx.fillText(`PLAYER ${currPlayer}`, scoreAreaW * 0.5, hasBanner ? 112 : 80);
 
     ctx.fillStyle = accent;
     ctx.shadowColor = isShowcase ? 'rgba(34, 211, 238, 0.45)' : 'rgba(245, 158, 11, 0.45)';
     ctx.shadowBlur = 18;
-    ctx.font = '700 72px "JetBrains Mono", monospace';
-    ctx.fillText(Number(activeScore).toLocaleString('en-US'), scoreAreaW * 0.5, 142);
+    ctx.font = hasBanner ? '700 72px "JetBrains Mono", monospace' : '700 82px "JetBrains Mono", monospace';
+    ctx.fillText(Number(activeScore).toLocaleString('en-US'), scoreAreaW * 0.5, hasBanner ? 174 : 152);
     ctx.shadowBlur = 0;
 
     // Multi-player score footer bar
-    const slotW = Math.min(180, (scoreAreaW - 48) / numPlayers);
+    const slotW = Math.min(220, (scoreAreaW - 44) / numPlayers);
     const startX = scoreAreaW * 0.5 - (slotW * numPlayers) * 0.5;
     for (let i = 0; i < numPlayers; i++) {
       const sx = startX + i * slotW;
       const isCur = i + 1 === currPlayer;
-      ctx.fillStyle = isCur ? 'rgba(255, 255, 255, 0.08)' : 'rgba(15, 23, 42, 0.55)';
-      ctx.strokeStyle = isCur ? accent : 'rgba(71, 85, 105, 0.45)';
-      this._roundRect(ctx, sx + 4, H - 64, slotW - 8, 48, 5, true, true);
+      ctx.fillStyle = isCur ? 'rgba(255, 255, 255, 0.09)' : 'rgba(15, 23, 42, 0.55)';
+      ctx.strokeStyle = isCur ? accent : 'rgba(71, 85, 105, 0.48)';
+      this._roundRect(ctx, sx + 4, H - 64, slotW - 8, 50, 5, true, true);
 
       ctx.textAlign = 'left';
-      ctx.fillStyle = isCur ? accent : '#64748b';
-      ctx.font = '700 11px "JetBrains Mono", monospace';
-      ctx.fillText(`P${i + 1}`, sx + 12, H - 48);
+      ctx.fillStyle = isCur ? accent : '#94a3b8';
+      ctx.font = '700 15px "JetBrains Mono", monospace';
+      ctx.fillText(`P${i + 1}`, sx + 14, H - 46);
 
       ctx.textAlign = 'right';
-      ctx.fillStyle = isCur ? '#f8fafc' : '#94a3b8';
-      ctx.font = '600 15px "JetBrains Mono", monospace';
-      ctx.fillText(Number(scores[i] ?? 0).toLocaleString('en-US'), sx + slotW - 12, H - 29);
+      ctx.fillStyle = isCur ? '#f8fafc' : '#cbd5e1';
+      ctx.font = '700 20px "JetBrains Mono", monospace';
+      ctx.fillText(Number(scores[i] ?? 0).toLocaleString('en-US'), sx + slotW - 14, H - 27);
     }
 
     // Attract hint if idle
     if (phaseLabel === 'ATTRACT' || phaseLabel === 'GAMEOVER') {
       ctx.textAlign = 'center';
-      ctx.fillStyle = '#94a3b8';
-      ctx.font = '600 14px "JetBrains Mono", monospace';
+      ctx.fillStyle = '#cbd5e1';
+      ctx.font = '700 17px "JetBrains Mono", monospace';
       const pulse = 0.55 + 0.45 * Math.sin(now * 0.005);
       ctx.globalAlpha = pulse;
-      ctx.fillText('PRESS START [1] TO PLAY · PLUNGE [ENTER]', scoreAreaW * 0.5, 212);
+      ctx.fillText('PRESS START [1] TO PLAY · PLUNGE [ENTER / ↓]', scoreAreaW * 0.5, 224);
       ctx.globalAlpha = 1.0;
     }
 
     // 6. Right Telemetry Column: Active Modes + Timers + Counters (e.g. Boss HP bars)
     if (hasSidePanel) {
       const panelX = scoreAreaW + 8;
-      const panelW = W - panelX - 18;
-      ctx.fillStyle = 'rgba(15, 23, 35, 0.72)';
-      ctx.strokeStyle = 'rgba(56, 72, 92, 0.55)';
-      this._roundRect(ctx, panelX, 54, panelW, H - 70, 6, true, true);
+      const panelW = W - panelX - 16;
+      ctx.fillStyle = 'rgba(15, 23, 35, 0.78)';
+      ctx.strokeStyle = 'rgba(56, 72, 92, 0.6)';
+      this._roundRect(ctx, panelX, 56, panelW, H - 68, 6, true, true);
 
-      let cursorY = 74;
+      let cursorY = 78;
       ctx.textAlign = 'left';
       ctx.fillStyle = '#94a3b8';
-      ctx.font = '700 11px "JetBrains Mono", monospace';
+      ctx.font = '700 14px "JetBrains Mono", monospace';
       ctx.fillText('ACTIVE MODES & PROGRESS', panelX + 14, cursorY);
-      cursorY += 20;
+      cursorY += 22;
 
       const timerByMode = new Map();
       for (const t of state.mode_timers || []) {
         timerByMode.set(t.mode_id, t.remaining_s);
       }
 
-      for (const modeId of (state.active_modes || []).slice(0, 4)) {
+      for (const modeId of (state.active_modes || []).slice(0, 3)) {
         const rem = timerByMode.get(modeId);
-        ctx.fillStyle = 'rgba(30, 41, 59, 0.85)';
+        ctx.fillStyle = 'rgba(30, 41, 59, 0.88)';
         ctx.strokeStyle = secondary;
-        this._roundRect(ctx, panelX + 12, cursorY, panelW - 24, 26, 4, true, true);
+        this._roundRect(ctx, panelX + 12, cursorY, panelW - 24, 30, 4, true, true);
 
         ctx.textAlign = 'left';
         ctx.fillStyle = '#f8fafc';
-        ctx.font = '600 12px "JetBrains Mono", monospace';
-        ctx.fillText(modeId.replace(/_/g, ' ').toUpperCase(), panelX + 22, cursorY + 13);
+        ctx.font = '700 15px "JetBrains Mono", monospace';
+        ctx.fillText(modeId.replace(/_/g, ' ').toUpperCase(), panelX + 22, cursorY + 15);
 
         if (rem !== undefined) {
           ctx.textAlign = 'right';
           ctx.fillStyle = rem < 5 ? '#f87171' : accent;
-          ctx.fillText(`${rem.toFixed(1)}s`, panelX + panelW - 22, cursorY + 13);
+          ctx.fillText(`${rem.toFixed(1)}s`, panelX + panelW - 22, cursorY + 15);
         }
-        cursorY += 32;
+        cursorY += 36;
       }
 
       for (const ctr of (state.counters || []).slice(0, 4)) {
-        if (cursorY > H - 40) break;
+        if (cursorY > H - 44) break;
         const maxV = Math.max(1e-5, ctr.max || 100);
         const ratio = Math.max(0, Math.min(1, (ctr.value || 0) / maxV));
 
         ctx.textAlign = 'left';
-        ctx.fillStyle = '#cbd5e1';
-        ctx.font = '600 11px "JetBrains Mono", monospace';
-        ctx.fillText(ctr.id.replace(/_/g, ' ').toUpperCase(), panelX + 14, cursorY + 6);
+        ctx.fillStyle = '#e2e8f0';
+        ctx.font = '700 14px "JetBrains Mono", monospace';
+        ctx.fillText(ctr.id.replace(/_/g, ' ').toUpperCase(), panelX + 14, cursorY + 8);
 
         ctx.textAlign = 'right';
         ctx.fillStyle = accent;
         ctx.fillText(
           `${Math.round(ctr.value || 0)} / ${Math.round(maxV)}`,
           panelX + panelW - 14,
-          cursorY + 6
+          cursorY + 8
         );
 
-        const barY = cursorY + 16;
+        const barY = cursorY + 20;
         const barW = panelW - 28;
         ctx.fillStyle = '#0f172a';
-        this._roundRect(ctx, panelX + 14, barY, barW, 10, 3, true, false);
+        this._roundRect(ctx, panelX + 14, barY, barW, 12, 3, true, false);
         ctx.fillStyle = ratio > 0.5 ? '#10b981' : ratio > 0.25 ? '#f59e0b' : '#ef4444';
         if (ratio > 0) {
-          this._roundRect(ctx, panelX + 14, barY, Math.max(6, barW * ratio), 10, 3, true, false);
+          this._roundRect(ctx, panelX + 14, barY, Math.max(6, barW * ratio), 12, 3, true, false);
         }
-        cursorY += 34;
+        cursorY += 40;
       }
     }
 
-    // 7. Animated Callout Banner Overlay
+    // 7. Sleek Dedicated Callout Ribbon (NEVER obscures the main player score!)
     if (state.banner_title) {
       const key = `${state.banner_title}|${state.banner_subtitle || ''}`;
       if (key !== this.lastBannerKey) {
@@ -271,32 +272,43 @@ export class LcdDisplay {
         this.bannerStartMs = now;
       }
       const age = (now - this.bannerStartMs) / 1000;
-      const scale = age < 0.14 ? 0.88 + (age / 0.14) * 0.12 : 1.0;
+      const slideIn = Math.min(1, age / 0.14);
+
+      const stripH = 42;
+      const stripY = 52 - (1 - slideIn) * 14;
+      const stripX = 16;
+      const stripW = hasSidePanel ? scoreAreaW - 28 : W - 32;
 
       ctx.save();
-      ctx.translate(W * 0.5, H * 0.54);
-      ctx.scale(scale, scale);
-
-      const bw = Math.min(W - 80, 680);
-      const bh = state.banner_subtitle ? 112 : 84;
-      ctx.fillStyle = 'rgba(7, 11, 16, 0.92)';
+      ctx.globalAlpha = 0.96 * slideIn;
+      const ribGrad = ctx.createLinearGradient(stripX, stripY, stripX + stripW, stripY);
+      ribGrad.addColorStop(0, 'rgba(12, 22, 34, 0.94)');
+      ribGrad.addColorStop(0.5, 'rgba(20, 34, 52, 0.96)');
+      ribGrad.addColorStop(1, 'rgba(12, 22, 34, 0.94)');
+      ctx.fillStyle = ribGrad;
       ctx.strokeStyle = accent;
       ctx.lineWidth = 2;
-      this._roundRect(ctx, -bw * 0.5, -bh * 0.5, bw, bh, 8, true, true);
+      this._roundRect(ctx, stripX, stripY, stripW, stripH, 5, true, true);
 
-      ctx.textAlign = 'center';
+      const titleText = state.banner_title.toUpperCase();
+      const subText = state.banner_subtitle ? `  ·  ${state.banner_subtitle}` : '';
+      ctx.textBaseline = 'middle';
+      ctx.font = '800 20px "JetBrains Mono", monospace';
+      const titleW = ctx.measureText(titleText).width;
+      ctx.font = '600 16px "Inter", sans-serif';
+      const subW = subText ? ctx.measureText(subText).width : 0;
+      const totalW = titleW + subW;
+      const startTextX = stripX + stripW * 0.5 - totalW * 0.5;
+
+      ctx.textAlign = 'left';
       ctx.fillStyle = '#ffffff';
-      ctx.font = '800 32px "JetBrains Mono", monospace';
-      ctx.fillText(
-        state.banner_title.toUpperCase(),
-        0,
-        state.banner_subtitle ? -16 : 0
-      );
+      ctx.font = '800 20px "JetBrains Mono", monospace';
+      ctx.fillText(titleText, startTextX, stripY + stripH * 0.5);
 
-      if (state.banner_subtitle) {
+      if (subText) {
         ctx.fillStyle = accent;
-        ctx.font = '600 17px "Inter", sans-serif';
-        ctx.fillText(state.banner_subtitle, 0, 22);
+        ctx.font = '600 16px "Inter", sans-serif';
+        ctx.fillText(subText, startTextX + titleW, stripY + stripH * 0.5);
       }
       ctx.restore();
     } else {

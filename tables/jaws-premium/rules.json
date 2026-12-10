@@ -5849,8 +5849,8 @@
       "technique": "Cradle",
       "description": "Hold the left flipper raised and trap the rolling inlane ball cleanly at the base.",
       "ball_spawn_pos": [
-        0.066,
-        0.31,
+        0.07,
+        0.315,
         0.0135
       ],
       "ball_spawn_vel": [
@@ -5864,13 +5864,13 @@
         0.0
       ],
       "target_zone_min": [
-        0.145,
+        0.135,
         0.13,
         0.0
       ],
       "target_zone_max": [
-        0.2,
-        0.185,
+        0.205,
+        0.195,
         0.04
       ],
       "max_exit_speed_mps": 0.06,
@@ -5884,12 +5884,12 @@
       "technique": "DeadFlip",
       "description": "Leave the left flipper down so the incoming ball dead-bounces smoothly across to the right flipper.",
       "ball_spawn_pos": [
-        0.27,
+        0.268,
         0.37,
         0.0135
       ],
       "ball_spawn_vel": [
-        -0.48,
+        -0.46,
         -1.25,
         0.0
       ],
@@ -5900,12 +5900,12 @@
       ],
       "target_zone_min": [
         0.255,
-        0.12,
+        0.115,
         0.0
       ],
       "target_zone_max": [
-        0.325,
-        0.185,
+        0.335,
+        0.19,
         0.04
       ],
       "max_exit_speed_mps": 0.45,
@@ -5919,8 +5919,8 @@
       "technique": "PostPass",
       "description": "Softly bounce the ball off a lower rubber post across to the opposite flipper.",
       "ball_spawn_pos": [
-        0.172,
-        0.158,
+        0.165,
+        0.16,
         0.0135
       ],
       "ball_spawn_vel": [
@@ -5934,13 +5934,13 @@
         0.0
       ],
       "target_zone_min": [
-        0.265,
-        0.12,
+        0.26,
+        0.115,
         0.0
       ],
       "target_zone_max": [
-        0.325,
-        0.185,
+        0.335,
+        0.19,
         0.04
       ],
       "max_exit_speed_mps": 0.5,
@@ -5954,8 +5954,8 @@
       "technique": "TapPass",
       "description": "Tap the left flipper lightly to pop the cradled ball across the center gap to the right flipper.",
       "ball_spawn_pos": [
-        0.178,
-        0.15,
+        0.172,
+        0.152,
         0.0135
       ],
       "ball_spawn_vel": [
@@ -5969,13 +5969,13 @@
         0.0
       ],
       "target_zone_min": [
-        0.265,
-        0.12,
+        0.26,
+        0.115,
         0.0
       ],
       "target_zone_max": [
-        0.325,
-        0.185,
+        0.335,
+        0.19,
         0.04
       ],
       "max_exit_speed_mps": 0.45,
@@ -5989,7 +5989,7 @@
       "technique": "LiveCatch",
       "description": "Time the flipper rise so the bat meets the fast descending ball at apex and absorbs its momentum.",
       "ball_spawn_pos": [
-        0.19,
+        0.184,
         0.42,
         0.0135
       ],
@@ -6004,13 +6004,13 @@
         0.0
       ],
       "target_zone_min": [
-        0.15,
-        0.13,
+        0.14,
+        0.125,
         0.0
       ],
       "target_zone_max": [
         0.215,
-        0.19,
+        0.195,
         0.04
       ],
       "max_exit_speed_mps": 0.18,
@@ -6024,7 +6024,7 @@
       "technique": "DropCatch",
       "description": "Hold the left flipper raised and release right at ball impact to kill bounce and settle the ball.",
       "ball_spawn_pos": [
-        0.185,
+        0.18,
         0.38,
         0.0135
       ],
@@ -6039,13 +6039,13 @@
         0.0
       ],
       "target_zone_min": [
-        0.145,
+        0.138,
         0.125,
         0.0
       ],
       "target_zone_max": [
         0.215,
-        0.185,
+        0.195,
         0.04
       ],
       "max_exit_speed_mps": 0.14,
@@ -6059,12 +6059,12 @@
       "technique": "NudgePass",
       "description": "Use a crisp lateral nudge to save a threatening center/outlane ball onto an active flipper.",
       "ball_spawn_pos": [
-        0.215,
         0.22,
+        0.225,
         0.0135
       ],
       "ball_spawn_vel": [
-        0.05,
+        0.04,
         -0.85,
         0.0
       ],
@@ -6074,13 +6074,13 @@
         0.0
       ],
       "target_zone_min": [
-        0.265,
-        0.12,
+        0.26,
+        0.115,
         0.0
       ],
       "target_zone_max": [
-        0.335,
-        0.185,
+        0.338,
+        0.19,
         0.04
       ],
       "max_exit_speed_mps": 0.5,

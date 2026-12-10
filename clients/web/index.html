@@ -107,15 +107,15 @@
             type="button"
             class="btn-instrument"
             id="toggle-drawer-btn"
-            aria-expanded="true"
+            aria-expanded="false"
             title="Collapse or Expand Workbench Drawer"
           >
-            Workbench ▸
+            ◂ Workbench
           </button>
         </div>
       </header>
 
-      <!-- Main Workspace: >= 75% Playfield Stage + Collapsible Workbench Drawer -->
+      <!-- Main Workspace: Full-Width Playfield Stage + Collapsible Workbench Drawer -->
       <div class="workspace" id="workspace">
         <section class="playfield-stage" id="playfield-stage">
           <!-- Integrated Backbox LCD Display Dock -->
@@ -159,6 +159,32 @@
               CLICK PLAYFIELD TO PLACE BALL · DRAG TO SET VELOCITY VECTOR · ESC TO CANCEL
             </div>
 
+            <!-- Vertical Plunger Force Gauge Overlay -->
+            <div class="plunger-gauge" id="plunger-gauge" aria-label="Plunger Power Gauge">
+              <span class="plunger-gauge-title mono">PLUNGE</span>
+              <div class="plunger-gauge-track">
+                <div class="plunger-gauge-tick soft" title="Soft Skill Shot"><span>S</span></div>
+                <div class="plunger-gauge-tick med" title="Medium Skill Shot"><span>M</span></div>
+                <div class="plunger-gauge-tick full" title="Full Plunge"><span>F</span></div>
+                <div class="plunger-gauge-fill" id="plunger-gauge-fill"></div>
+              </div>
+              <span class="plunger-gauge-pct mono" id="plunger-gauge-pct">0%</span>
+            </div>
+
+            <!-- Dismissible Control Hint Strip -->
+            <div class="controls-hint-bar mono" id="controls-hint-bar">
+              <span>← / L-Shift: Left Flipper · → / R-Shift: Right Flipper · ↓ / Enter: Plunger · Space: Action · Z / X / ↑: Nudge</span>
+              <button
+                type="button"
+                class="controls-hint-close"
+                id="controls-hint-dismiss"
+                title="Hide controls hint"
+                aria-label="Hide controls hint"
+              >
+                ×
+              </button>
+            </div>
+
             <!-- Bottom Overlay HUD: Live Inputs & Quick Camera/Pause Controls -->
             <div class="viewport-hud">
               <div class="hud-inputs" id="hud-input-pills">
@@ -193,8 +219,8 @@
           </div>
         </section>
 
-        <!-- Collapsible Right Workbench Drawer -->
-        <aside class="workbench-drawer" id="workbench-drawer">
+        <!-- Collapsible Right Workbench Drawer (collapsed by default for immersive playfield) -->
+        <aside class="workbench-drawer collapsed" id="workbench-drawer">
           <nav class="drawer-tabs" role="tablist" aria-label="Workbench Sections">
             <button type="button" class="tab-btn active" role="tab" data-tab="play" id="tab-play">
               Play
@@ -224,8 +250,8 @@
                 <div class="form-row">
                   <label for="table-select">Table Package</label>
                   <select id="table-select" class="ctrl-select">
+                    <option value="jaws-premium" selected>Maritime Premium (jaws-premium)</option>
                     <option value="showcase-reef">Coral Drift (showcase-reef)</option>
-                    <option value="jaws-premium">Greybox Reference (jaws-premium)</option>
                     <option value="test-bench">Test Bench (test-bench)</option>
                   </select>
                 </div>
@@ -507,9 +533,9 @@
                 <div class="slider-row">
                   <div class="slider-header">
                     <label for="cam-fov">Field of View (FOV)</label>
-                    <span class="mono val-readout" id="cam-fov-val">44°</span>
+                    <span class="mono val-readout" id="cam-fov-val">38°</span>
                   </div>
-                  <input type="range" id="cam-fov" min="30" max="75" step="1" value="44" />
+                  <input type="range" id="cam-fov" min="30" max="75" step="1" value="38" />
                 </div>
                 <div class="slider-row">
                   <div class="slider-header">
@@ -524,6 +550,14 @@
                     <span class="mono val-readout" id="cam-pitch-val">0.0°</span>
                   </div>
                   <input type="range" id="cam-pitch" min="-15" max="15" step="0.5" value="0" />
+                </div>
+
+                <div class="form-row">
+                  <label for="render-style-select">Playfield Visual Style</label>
+                  <select id="render-style-select" class="ctrl-select">
+                    <option value="detailed" selected>Detailed Arcade PBR (Procedural)</option>
+                    <option value="greybox">Engineering Greybox Blueprint</option>
+                  </select>
                 </div>
 
                 <label class="check-row">

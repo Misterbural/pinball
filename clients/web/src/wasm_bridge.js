@@ -9,14 +9,14 @@ export const MAX_FRAME_DT_S = 0.033;
 
 export const TABLE_CATALOG = [
   {
+    id: 'jaws-premium',
+    fallbackLabel: 'Maritime Premium (jaws-premium)',
+    url: '/tables/jaws-premium/bundle.json',
+  },
+  {
     id: 'showcase-reef',
     fallbackLabel: 'Coral Drift (showcase-reef)',
     url: '/tables/showcase-reef/bundle.json',
-  },
-  {
-    id: 'jaws-premium',
-    fallbackLabel: 'Greybox Reference (jaws-premium)',
-    url: '/tables/jaws-premium/bundle.json',
   },
   {
     id: 'test-bench',

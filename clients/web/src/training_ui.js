@@ -148,6 +148,34 @@ export class InputController {
     return Boolean(this.bridge.lastSnapshot?.lcd?.video_mode?.active);
   }
 
+  getPlungerPull() {
+    return Math.max(this.plungerPull || 0, this.gpState.plungerVal || 0);
+  }
+
+  _matchesAction(action, code) {
+    if (code === this.keymap[action]) return true;
+    if (action === 'leftFlipper') {
+      return code === 'ShiftLeft' || code === 'ArrowLeft' || code === 'KeyA';
+    }
+    if (action === 'rightFlipper') {
+      return code === 'ShiftRight' || code === 'ArrowRight' || code === 'KeyD';
+    }
+    if (action === 'plunger') {
+      return code === 'Enter' || code === 'ArrowDown';
+    }
+    if (action === 'nudgeForward') {
+      return code === 'KeyC' || code === 'ArrowUp';
+    }
+    return false;
+  }
+
+  _isAnyKeyHeldFor(action) {
+    for (const c of this.pressedCodes) {
+      if (this._matchesAction(action, c)) return true;
+    }
+    return false;
+  }
+
   _bindKeyboard() {
     window.addEventListener('keydown', (e) => {
       if (this.listeningAction) {
@@ -168,29 +196,37 @@ export class InputController {
       // Never suppress distinct rapid taps; only ignore OS key auto-repeat (UX-1)
       if (e.repeat) {
         if (
-          e.code === this.keymap.plunger ||
-          e.code === this.keymap.action ||
-          e.code === this.keymap.leftFlipper ||
-          e.code === this.keymap.rightFlipper
+          this._matchesAction('plunger', e.code) ||
+          this._matchesAction('action', e.code) ||
+          this._matchesAction('leftFlipper', e.code) ||
+          this._matchesAction('rightFlipper', e.code) ||
+          this._matchesAction('nudgeForward', e.code)
         ) {
           e.preventDefault();
         }
         return;
       }
 
+      const wasLeftHeld = this._isAnyKeyHeldFor('leftFlipper');
+      const wasRightHeld = this._isAnyKeyHeldFor('rightFlipper');
+      const wasPlungerHeld = this._isAnyKeyHeldFor('plunger');
       this.pressedCodes.add(e.code);
 
-      if (e.code === this.keymap.leftFlipper) {
+      if (this._matchesAction('leftFlipper', e.code)) {
         e.preventDefault();
-        this.bridge.pushInput({ LeftFlipper: true });
-        if (this.isVideoModeActive()) this.bridge.pushInput({ VideoLeft: true });
-        this.onVisualInput?.('leftFlip', true);
-      } else if (e.code === this.keymap.rightFlipper) {
+        if (!wasLeftHeld) {
+          this.bridge.pushInput({ LeftFlipper: true });
+          if (this.isVideoModeActive()) this.bridge.pushInput({ VideoLeft: true });
+          this.onVisualInput?.('leftFlip', true);
+        }
+      } else if (this._matchesAction('rightFlipper', e.code)) {
         e.preventDefault();
-        this.bridge.pushInput({ RightFlipper: true });
-        if (this.isVideoModeActive()) this.bridge.pushInput({ VideoRight: true });
-        this.onVisualInput?.('rightFlip', true);
-      } else if (e.code === this.keymap.action) {
+        if (!wasRightHeld) {
+          this.bridge.pushInput({ RightFlipper: true });
+          if (this.isVideoModeActive()) this.bridge.pushInput({ VideoRight: true });
+          this.onVisualInput?.('rightFlip', true);
+        }
+      } else if (this._matchesAction('action', e.code)) {
         e.preventDefault();
         this.spaceDownAt = performance.now();
         this.spaceLongTriggered = false;
@@ -200,25 +236,28 @@ export class InputController {
           this.onUiAction?.('videoFire');
         }
         this.onVisualInput?.('action', true);
-      } else if (e.code === this.keymap.plunger) {
+      } else if (this._matchesAction('plunger', e.code)) {
         e.preventDefault();
-        this.plungerHeld = true;
-        this.onVisualInput?.('plunger', true);
-      } else if (e.code === this.keymap.nudgeLeft) {
+        if (!wasPlungerHeld) {
+          this.plungerHeld = true;
+          this.onVisualInput?.('plunger', true);
+        }
+      } else if (this._matchesAction('nudgeLeft', e.code)) {
         this.bridge.pushInput({ Nudge: { fx: -this.nudgeStrength, fy: 0.25 * this.nudgeStrength } });
-      } else if (e.code === this.keymap.nudgeRight) {
+      } else if (this._matchesAction('nudgeRight', e.code)) {
         this.bridge.pushInput({ Nudge: { fx: this.nudgeStrength, fy: 0.25 * this.nudgeStrength } });
-      } else if (e.code === this.keymap.nudgeForward) {
+      } else if (this._matchesAction('nudgeForward', e.code)) {
+        e.preventDefault();
         this.bridge.pushInput({ Nudge: { fx: 0.0, fy: this.nudgeStrength } });
-      } else if (e.code === this.keymap.start) {
+      } else if (this._matchesAction('start', e.code)) {
         this.onUiAction?.('startGame');
-      } else if (e.code === this.keymap.extraBall) {
+      } else if (this._matchesAction('extraBall', e.code)) {
         this.bridge.pushInput('ExtraBall');
-      } else if (e.code === this.keymap.service) {
+      } else if (this._matchesAction('service', e.code)) {
         this.onUiAction?.('escapeOrService');
-      } else if (e.code === this.keymap.pause) {
+      } else if (this._matchesAction('pause', e.code)) {
         this.onUiAction?.('togglePause');
-      } else if (e.code === this.keymap.debugOverlay) {
+      } else if (this._matchesAction('debugOverlay', e.code)) {
         e.preventDefault();
         this.onUiAction?.('toggleDebug');
       }
@@ -226,24 +265,26 @@ export class InputController {
 
     window.addEventListener('keyup', (e) => {
       this.pressedCodes.delete(e.code);
-      if (e.code === this.keymap.leftFlipper) {
+      if (this._matchesAction('leftFlipper', e.code) && !this._isAnyKeyHeldFor('leftFlipper')) {
         this.bridge.pushInput({ LeftFlipper: false });
         if (this.isVideoModeActive()) this.bridge.pushInput({ VideoLeft: false });
         this.onVisualInput?.('leftFlip', false);
-      } else if (e.code === this.keymap.rightFlipper) {
+      } else if (this._matchesAction('rightFlipper', e.code) && !this._isAnyKeyHeldFor('rightFlipper')) {
         this.bridge.pushInput({ RightFlipper: false });
         if (this.isVideoModeActive()) this.bridge.pushInput({ VideoRight: false });
         this.onVisualInput?.('rightFlip', false);
-      } else if (e.code === this.keymap.action) {
+      } else if (this._matchesAction('action', e.code)) {
         this.spaceDownAt = 0;
         this.bridge.pushInput({ ActionButton: false });
         if (this.isVideoModeActive()) this.bridge.pushInput({ VideoFire: false });
         this.onVisualInput?.('action', false);
-      } else if (e.code === this.keymap.plunger) {
-        this.plungerHeld = false;
-        this.plungerPull = 0;
-        this.bridge.pushInput('PlungerRelease');
-        this.onVisualInput?.('plunger', false);
+      } else if (this._matchesAction('plunger', e.code) && !this._isAnyKeyHeldFor('plunger')) {
+        if (this.plungerHeld) {
+          this.plungerHeld = false;
+          this.plungerPull = 0;
+          this.bridge.pushInput('PlungerRelease');
+          this.onVisualInput?.('plunger', false);
+        }
       }
     });
 
@@ -265,9 +306,9 @@ export class InputController {
   }
 
   pollPerFrame(dtSec, snap) {
-    // 1. Progressive keyboard plunger pull
+    // 1. Progressive keyboard plunger pull (smooth 0% -> 100% over 0.9s)
     if (this.plungerHeld) {
-      this.plungerPull = Math.min(1.0, this.plungerPull + dtSec * 1.15);
+      this.plungerPull = Math.min(1.0, this.plungerPull + dtSec * 1.11);
       this.bridge.pushInput({ PlungerPull: this.plungerPull });
     }
 
@@ -457,10 +498,17 @@ export class TrainingWorkbenchUI {
       this.onRequestLoadTable?.(tableSelect.value);
     });
 
+    const hintBar = document.getElementById('controls-hint-bar');
+    const hintDismiss = document.getElementById('controls-hint-dismiss');
+    if (hintBar && hintDismiss) {
+      hintDismiss.addEventListener('click', () => {
+        hintBar.classList.add('hidden');
+      });
+    }
+
     document.getElementById('btn-start-game').addEventListener('click', () => {
       this.audio.ensureUnlocked();
       this.bridge.startGame(Number(playersSelect.value), presetSelect.value === 'tournament');
-      this.bridge.pushInput('Start');
     });
 
     document.getElementById('btn-extra-ball').addEventListener('click', () => {
@@ -840,6 +888,13 @@ export class TrainingWorkbenchUI {
       pitchVal.textContent = `${v.toFixed(1)}°`;
       this.cameraRig.setPitchOffset(v);
     });
+
+    const renderStyleSel = document.getElementById('render-style-select');
+    if (renderStyleSel) {
+      renderStyleSel.addEventListener('change', () => {
+        this.renderer3d.setRenderStyle(renderStyleSel.value);
+      });
+    }
 
     const glassReflChk = document.getElementById('render-glass-reflections');
     glassReflChk.addEventListener('change', () => {
